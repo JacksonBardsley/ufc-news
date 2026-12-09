@@ -1,6 +1,735 @@
 {
- "updated": 1796792886,
+ "updated": 1796842393,
  "items": [
+  {
+   "id": "a19b1e5b822178fe",
+   "title": "Diego Lopes backed by Sean O’Malley to win BMF title at UFC 335: “He’s in his prime”",
+   "summary": "And New?",
+   "link": "https://www.bjpenn.com/mma-news/ufc/diego-lopes-backed-by-sean-omalley-to-win-bmf-title-at-ufc-335-hes-in-his-prime/?utm_source=rss&utm_medium=rss&utm_campaign=diego-lopes-backed-by-sean-omalley-to-win-bmf-title-at-ufc-335-hes-in-his-prime",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1796842129
+  },
+  {
+   "id": "8eceb17cc83d3b85",
+   "title": "UFC 335: Oliveira vs. Lopes Odds, Picks, Predictions and Best Bets - VSiN",
+   "summary": "UFC 335: Oliveira vs. Lopes Odds, Picks, Predictions and Best Bets VSiN",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUhZekdYb18wa19CaXBONHZtYkpJMHBmR2lWVkVaWnFWcUw5Y29CSGsyTl8xSV9JVXZwMHA4cWFDU1QwcVYxOGdzWVRGMS1xZ0xlNmU4cVN5WW5yNld0OGgwQ000Q2lld3J4YjRpMmpEX0VPM0xXTWZJUGVTVVpkN2xhcFNUdV9OaV9oYQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796841814
+  },
+  {
+   "id": "c11350cff271ddc4",
+   "title": "Dana White plans White House visit before Fury-Joshua fight & UFC 335",
+   "summary": "Dana White says a White House engagement and a packed fight-week schedule shaped his travel plans for Tyson Fury ’s heavyweight showdown with Anthony Joshua in Cardiff, Wales.",
+   "link": "https://www.sherdog.com/news/news/Dana-White-plans-White-House-visit-before-FuryJoshua-fight-UFC-335-203927",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1796841532
+  },
+  {
+   "id": "ec9804c593fa75a2",
+   "title": "Alex Pereira, UFC Freedom 250/White House media day interview - The Lufkin Daily News",
+   "summary": "Alex Pereira, UFC Freedom 250/White House media day interview The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQW1aZDVaY2JWSDNVbUpWdk9lcWc4bzBmY3k0aGU0ZDFGQVN4Z0F3Mzl6TUVvYWhRUDdEamJyRWRUMnkzNGVBMktPLVl2UU9SSXAtUWV6d2VKREF3eXlhcHVtbEFzdDRXNEdhV244dEhFbWdHYUZ0MEZWMnVxREdZMzhjMnRMblhZOGRFOER1czJJX1ZUM2RiNVpmNmNRVTR6UkdWY0FDTE5TQ3l0YTBfZ3Qya19PWnFscGdKM1NNc2J1X3BUSHd5SzZIdEozajIxTFdkaDU5NEFRdjNsN0NXN2lsU3NSakc1andlZ2RaMA?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796841150
+  },
+  {
+   "id": "0ad18f0fbc23fc2d",
+   "title": "UFC 335 media day video",
+   "summary": "UFC 335 media day features the biggest stars at UFC’s event in Las Vegas on Saturday night. In the main event, Charles Oliveira puts his BMF title on the line against Diego Lopes. Former two-division UFC champion Alex Pereira faces another top heavyweight in Sergei Pavlovich in…",
+   "link": "https://www.mmafighting.com/ufc/525254/ufc-335-media-day-video",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1796841000
+  },
+  {
+   "id": "d4010f78adb841f0",
+   "title": "Cody Garbrandt To Take On 39-Year-Old In His Retirement Bout At UFC Cleveland - LowKickMMA.com",
+   "summary": "Cody Garbrandt To Take On 39-Year-Old In His Retirement Bout At UFC Cleveland LowKickMMA.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUzduM0J5Q3c5WExOMlpBMkFGRE5wd0k3NERoUXJ6ZTdmV3FzY0dCVGJtVmprVlE0cUFob3BwejhXTUk1WjBnd2hYb1c5NWVJWExpaUhSZFdJRWZ0X0p0MUs1ckFFSGpMcU85QmozUlFpWW8tbmtyYVpDU2YxY0RHYg?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796840911
+  },
+  {
+   "id": "4f1be6bed8e993d6",
+   "title": "Cody Garbrandt to face Carlos Vera in retirement fight at UFC Cleveland",
+   "summary": "Cody Garbrandt will make one final Octagon appearance in his home state of Ohio before retiring from mixed martial arts.",
+   "link": "https://www.sherdog.com/news/news/Cody-Garbrandt-to-face-Carlos-Vera-in-retirement-fight-at-UFC-Cleveland-203926",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1796840487
+  },
+  {
+   "id": "c9ceab234e835243",
+   "title": "Video: 'UFC 335: Oliveira vs. Lopes' media day live stream - MMA Junkie",
+   "summary": "Video: 'UFC 335: Oliveira vs. Lopes' media day live stream MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2RlcUI4LU5EOEU0emFjU0syam5BdDl4NmNrejhRQV9NNU9mZ0NiSGY5Qy15ZUhkLWVPaFVVSVY0T0xCYjg1Q05VTVhMZDRyQWdMZWNpcnBoTTRlODhXeE9wN2hGMUZzd2FrUldDUUV0MnZoT1VPSm9ONVljZkpCU3VGbF9OVmxmRGRmRnFWVlR4TWc3ZFRKRXBlN1d6Z1ZLSTVMRnZYdzRFSlQ3TDJqMTQwQ1EzanFWWmxGWWF5Sm90VHNONG54cmNRR3hJRnZoUF9hdThDSQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796840100
+  },
+  {
+   "id": "c94a1ed2d44f7135",
+   "title": "UFC vet puts positive spin on Israel Adesanya's losing slide - MMA Sucka",
+   "summary": "UFC vet puts positive spin on Israel Adesanya's losing slide MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcFBBcG4xeGQ1MHFGM1VkWm0wM3VsM3lhVUV3OHotRlJmaG1KZkoyVWZVZ1hJc2NHeFc1QTdkdVdUUk95ci1yVzF2OWpkLXQ2NzNNRjRGSHlwM01XWVBLSVRwNHJFdzBYTEhoUjVQMDJPYjRnXzFib2plUnR2eTBOa1lxbzQ4aFJpaVJjMDIwWWxMdW5QQWFBSWhzTmdFZkRuenF0OQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796839934
+  },
+  {
+   "id": "8f00b69b83ae31f3",
+   "title": "\"He’s a Cr**tch Sniffer\" - Fans Slam Belal Muhammad for Giving Charles Oliveira Boring Advice Ahead of UFC 335 - MMA Sucka",
+   "summary": "\"He’s a Cr**tch Sniffer\" - Fans Slam Belal Muhammad for Giving Charles Oliveira Boring Advice Ahead of UFC 335 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbzdQYU5uNVN1bElvdDdLQXZmMFZmN0tBZTMtZ0R0TUExVWt3TldENXg4Q3YyZ3daQ0tqNXdTaVJrcS16cTFqdnZENVBCOUdjUnFhUnByX09XelQ3c1ZzT3FQS0s4azhDdm5nOHZVN2tsZWJCVmxZOUNqM0V6VmJUSlQ0UlJtTVYxcjBReWxwenRCd3RkdzVTTFJQaU5QbDFVZ0pid3NjX1RGSFhWX0tV?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796839764
+  },
+  {
+   "id": "1f7c8fbcb32a5f1d",
+   "title": "UFC 335 DraftKings Picks & DFS Preview: Oliveira vs. Lopes - RotoWire",
+   "summary": "UFC 335 DraftKings Picks & DFS Preview: Oliveira vs. Lopes RotoWire",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVVuUi1DNUFzQzFDVzlNOExMb19XdXR1UWRYeHlzaTB0ZVkzWE90ZHdnaUxxMkhfaHRHbE1zbmFCeXBDVHFuMXNaR0UteVlnLWNZZjJ4cGNhZjhUQ0Q1Um1pMFd1eEQxY2hKWkRnZlRSd241ZE5Fc1JYa2dLaEhiTzJoalN4Q2E1NDFGYw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796839320
+  },
+  {
+   "id": "df9addac03dee7e8",
+   "title": "Felipe Franco vs. Damian Piwowarczyk Reportedly Set for UFC Vegas 125 - MMA Sucka",
+   "summary": "Felipe Franco vs. Damian Piwowarczyk Reportedly Set for UFC Vegas 125 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNTYwQTNScFhud0tkMlNjeFdxeTBSdHU0WXV2YWhkanZBR2JKV1pka0ZOVWc0d0xIWEZNQnJ2b1l5TUNBQjRzWHUzcUFpSnpkODBiN0lTV2RCNk1FN1VkOXAzZXlTU25HaFRIaFhiSmNlNjNwNDhUZC11TklnamtKeUFjeDA1RGNtOFBkU3ZnOXF6Y2RwRVBnN21WOA?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796839315
+  },
+  {
+   "id": "338868051f27deb0",
+   "title": "Ethyn Ewing reveals names who turned him down before Kyler Phillips finally said ‘yes’",
+   "summary": "Ethyn Ewing was hoping a return to the scene of the crime. The highly touted bantamweight prospect had to delay his return to action due to a hand injury but his timeline for another fight was right on track for UFC 334 in New York. That would have put him right back to where he…",
+   "link": "https://www.mmafighting.com/ufc/525091/ethyn-ewing-reveals-names-who-turned-him-down-before-kyler-phillips-finally-said-yes",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1796839200
+  },
+  {
+   "id": "5b251d84c731507a",
+   "title": "UFC vet explains Israel Adesanya's decline as a fighter - MMA Sucka",
+   "summary": "UFC vet explains Israel Adesanya's decline as a fighter MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNW1lZ3N0Rk9RZWhpcmpLcVZtekhMZFJqVDhOMWNPcXoyOTJGdF81M0hfRUhUdUpndm56Y0ZRMGRXMVRHSmNzQ0ZFMFRwWk9ybnJsWmp2aWFIa1FZRnIxSHlWZDlqUE4zNnlQMXZFaEJOZnhsNUViLTlqczhiRWhUVFUyRjJ0djBpeFNIQTJEd0owcGloN3VhMFFBLUNFWlZ4dVhpdnpMWUxib0p2TnI0SzJmbw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838701
+  },
+  {
+   "id": "3831e8cf463866f4",
+   "title": "UFC 335 Preliminary Card Betting Tips and Props to Watch - MMA Sucka",
+   "summary": "UFC 335 Preliminary Card Betting Tips and Props to Watch MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTV9nVG5KZTVPOXNRa1lWaWZ5TUNkOThmNnBFQ1FSa1NLZHFOLUVLbGdXemNlN1dXV0ZlSjloaFdXZjlZVk1ZbVBQamVNeEs5bXBKU091U0hXRl93Z2VSNC02TXVNYzdVajFDdWhjWmFWeGE5VWdMMlNwZ3hQR2gwN0NDTGNIQnBGWGdia2pIVFJmYTBE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838700
+  },
+  {
+   "id": "05bab8cd3242c884",
+   "title": "Israel Adesanya is ‘not the same guy’ following UFC Saudi Arabia loss: “He just can’t take a shot anymore”",
+   "summary": "Not The Same",
+   "link": "https://www.bjpenn.com/mma-news/ufc/israel-adesanya-is-not-the-same-guy-following-ufc-saudi-arabia-loss-he-just-cant-take-a-shot-anymore/?utm_source=rss&utm_medium=rss&utm_campaign=israel-adesanya-is-not-the-same-guy-following-ufc-saudi-arabia-loss-he-just-cant-take-a-shot-anymore",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1796838677
+  },
+  {
+   "id": "6ddf56b07ed5be37",
+   "title": "Charles Oliveira Has No Problem With UFC Taking Away His BMF Title - MMA Sucka",
+   "summary": "Charles Oliveira Has No Problem With UFC Taking Away His BMF Title MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTQyc3hqdnVoUUxjYmw3T2x0VDZuRjVnZnpMSzlvSnVyZ0loSkVKZVpBWW1nVVZNV0VnQzRzTmNhWkZ3dU0xZHREcnFmUzROZDQ5ZHo3Q0UyRkZRVXdVM0IzdGV0b2JsLXdYLS05ZncxNnNkTkFsRnJGcXEyMmhQZk5LWE5UemZ5VDd3SHctTkVXRFdBVnVWZw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838270
+  },
+  {
+   "id": "5d24e2c23045896d",
+   "title": "Diego Lopes Reveals He Would Defend the BMF Title Across Three UFC Weight Classes - MMA Sucka",
+   "summary": "Diego Lopes Reveals He Would Defend the BMF Title Across Three UFC Weight Classes MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaVcySjVNQ0xfZGd4Yl9ZMEhkZ3BrYnJyaHFvR1NyUEhkdHJzM0pKU05ES2s3ZDJPUkJ6bXJJZG9rY3lpTTFNTWYxLWcyalQ5cE5fcjdSdEJxdVZLYzhYVFlwYU9Ya3lCQ0RVSUhnbzZUY1F0c1U5R2hTa1VkMkZxUEwtcXBBY0ZkSXMydk0tMnEzaVoyYmtqYWY5OFFURGJJUFRkQVQ2QWJYQnJk?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838270
+  },
+  {
+   "id": "8ecfd8d8749bb360",
+   "title": "Mairon Santos Details Unsettling Night Before UFC Riyadh: \"I Was Super Nervous\" - MMA Sucka",
+   "summary": "Mairon Santos Details Unsettling Night Before UFC Riyadh: \"I Was Super Nervous\" MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTNOSkxUTUpCZDBoODUzZVQ5aW1IQVhLYXFaa2pWVGxhQ1NXOWJsMER5QzJ3elVJRkhDUFFkSXk1aXRXUXpNU0R5bWZkWEx5LXdST21hS3VWUjBydWFTRGNuYmJwNDdpR0hoTG9HSDI1QXRJQ0tBSEMxZmpGR0lPcV9xZ0Q2MFlHcE9ZUURPQ2ctOXVXWWhVV3FpbTUxdURPa2pfOGxB?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838269
+  },
+  {
+   "id": "61e81eb62e7f78bc",
+   "title": "UFC Analyst Alan Jouban Pushes Back on the Proposed Oblique Kick Ban - MMA Sucka",
+   "summary": "UFC Analyst Alan Jouban Pushes Back on the Proposed Oblique Kick Ban MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbU92VzJQaG5TMjliOW1EWHdZdTdXaF90UXBpX0kxbWdGMTdRLVcydnpXR2c5ZnpNdmpNQTVJLUhNSGZmby1TQ0VFY1JBMlh3Vmk5dGNCRDVBdVZLb3V3Tl9nS0dzMUFPR3NnZ3JuWW1HRWd6R0p6aE93OEFRUW9ObEhxaWhhRHMyLWZQNUpYS0FnX05oMjloU3dwNA?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838268
+  },
+  {
+   "id": "6a05e866b9da52b5",
+   "title": "From Fighter to Analyst: Stephen Thompson Achieves a Long-Time UFC Dream - MMA Sucka",
+   "summary": "From Fighter to Analyst: Stephen Thompson Achieves a Long-Time UFC Dream MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkgzTGlyUnVqRGFLMXJfT25BcjB1dXctd0lIWDJDaHdPNGR5Y2F2NHlQV1FwM0YyVjRpQnlIcEtOc0JId3psOXAtREQ3WnhwZnVsZnVuLWRxdFJYQ1BIRlU0cVM3UjA1TTlTSEZzTWw2OUxPNmlobXFsLUctdGJld05jQi1lOFN0Z1FDaDRTUVhuakMyQU9KSGlRbGpJUTg?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838181
+  },
+  {
+   "id": "251668f01236dbd3",
+   "title": "Promising Amateur MMA Prospect Andrew DeVito talks APFC Debut and UFC Dreams - MMA Sucka",
+   "summary": "Promising Amateur MMA Prospect Andrew DeVito talks APFC Debut and UFC Dreams MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdW05dXNpZ2NmZmFzTDV0MmtaWW5udkF1ZjFBWEVTSHppbFFGZ0ttSzVkdG91bmN0b2llZ29MMXRudDZ3VmR0MlJCTlpCcXBoNnZJeFBjZTJza1R3Rll4b0JRUkZQY0pTSHRmbTFzTGhiN2k3RHZrbGhiMV9jR2NmTmdpQWF4RkVsZ2dSdHdvYnhHTGtGa21lUzFLMlZEd1l5LWsxRldNU2tSLVFtX0E?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796838103
+  },
+  {
+   "id": "dc954a5e5926a9e1",
+   "title": "Does 'Poatan' Deserve LHW Title Shot If He Loses at UFC 335? - MMA Sucka",
+   "summary": "Does 'Poatan' Deserve LHW Title Shot If He Loses at UFC 335? MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPalVKNi00c3IteVhTVzRjUVZLYm55RVpsdU44cWlQRmNCRkNLQU5tRGRTOTM2Z19Hd3JiQmdHOTRKUHVicjJBcFNBOHpHSnNtT0ExSVJoWW1DcEpIRmt4Rm9CQWV2NXJ0QmlRSGxFd0VFUzRUU29RX1RTeUwwRUJQejMxcXZhekV0a0ZTdVoyenI2THhVWEJmaFdEMUhZUDMxMTRJQVV0azdoWlhCYkZReThoZmZjZzkzdlNYaDJOVVlSTjlmNmtWdA?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796837521
+  },
+  {
+   "id": "6c79805defba5c26",
+   "title": "Cody Garbrandt retirement bout set for Feb. 13 UFC Cleveland card - POST Wrestling",
+   "summary": "Cody Garbrandt retirement bout set for Feb. 13 UFC Cleveland card POST Wrestling",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVNnNTd1aFBiOW5JbXdhLTJDOTdGQko2cHQtUHB5ZXk0Z0g2NUJNUUxqdjF3Uzc0VVN1TTR0b2JyZ3o0ZzBRZVU2TEdoTWhKTEhBNzBRSWVucGVJY2xsQ003TWxOUU1ZVFZTZEVibXNzZ1piV3hyS2o3Uml6U2VKdmJnckp3Z2lCWW5UZDB5YlQ3ZFJrbmFVUzJ2bW8tbkVnTXNqXzktZmJodw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796837438
+  },
+  {
+   "id": "ae9f4dd0218ef91d",
+   "title": "UFC 335: Alex Pereira, Damian Pinas and Ethyn Ewing in undercard fights to watch this weekend - CBS Sports",
+   "summary": "UFC 335: Alex Pereira, Damian Pinas and Ethyn Ewing in undercard fights to watch this weekend CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWZIWExKMHBPMWtlREpKZmQxM0MwYmd1cnVIN3hQWlRXTm5QemJOOUdCdUJDR1RJRHlsR3hyZVZqdFZvVjk5RWVMamVaVWxnRG1NSjZKckpONGFwR0ltN1BJS1V1TjFfbWZ3ZEstMVU1SjVvZWhjaDBMWU5UUFl4V2VOMjEwV3dLT0g4LWJTT3VUNWRSVWFB?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796837109
+  },
+  {
+   "id": "fb6bb206991a3506",
+   "title": "UFC BMF Title Explained: History, Rules & Champions - news.bet365.com",
+   "summary": "UFC BMF Title Explained: History, Rules & Champions news.bet365.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWm5ZNllERkg1cGp6Z01iSFRuZ25veWdSbEloR2c0cWxSRVJ5U1hVN2FnVl85ZW41b0JlZW5BZjd0QUctTFZZSk9KeU1mb3o1ajJ4S1V6V3R4ZkpIUVR5YjZKQkRuUlZZV3lhbGhaWUNxdmhraXBnS1dNRlFkT1Nyb2lnWVVmU09JTUtwLW1pdGYtWTU2ZU5KX2pKVDdiX25meldrVVBTYUpyYzBrcVE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796836279
+  },
+  {
+   "id": "64639f72ffb1912f",
+   "title": "Ex-UFC champ still disses Ian Machado Garry for fighting 'safe' even after TKO win",
+   "summary": "Ian Machado Garry silenced some doubters with his UFC Saudi Arabia win – but not T.J. Dillashaw, who was \"ready to turn it off\" before the tinish.",
+   "link": "https://sports.yahoo.com/mma/articles/ex-ufc-champ-still-disses-171028076.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796836228
+  },
+  {
+   "id": "c3e86e3c356f523f",
+   "title": "Shanelle Dyer Aiming to Finish Year One in Style",
+   "summary": "Strawweight Finisher Talks Rookie Campaign, Clash With Angela Hill This Weekend At UFC 335 In Las Vegas Read the Full Article Here",
+   "link": "https://www.ufc.com/news/shanelle-dyer-aiming-finish-year-one-style-ufc-335",
+   "source": "UFC.com",
+   "kind": "news",
+   "ts": 1796835986
+  },
+  {
+   "id": "dee58907ca6738e4",
+   "title": "Charles Oliveira has ‘no problem’ with UFC taking BMF belt from him if he gets his wish - Yahoo",
+   "summary": "Charles Oliveira has ‘no problem’ with UFC taking BMF belt from him if he gets his wish Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMzBNbW9SMkV1WG5lZVh1NnlfYS1tVmg5LWtnZ1VxbEF0SEpVZjBib2Zma0xPNG9MTmpoM2FxLUJWU2JZczdvX0RTSHN6bUEzcWlDbzNBWHl5a2cxa09YSS1Nd0tsNzFYS1ExZDN6cVlXdThPVS1aSUIwV2xoc19qb0lyZ01XZw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796835959
+  },
+  {
+   "id": "3850f872fdd45425",
+   "title": "Paramount+ Plaza hosting free UFC 335 fan shows, weigh-ins and concert - KSNV",
+   "summary": "Paramount+ Plaza hosting free UFC 335 fan shows, weigh-ins and concert KSNV",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ3pyUEtVMjlzejB1SXZPTGo0TnRCNWxhcmdQSWE4Mk9HWFRtLWFfM3hmeFUxQ2NWY3lOUVR5NlZXeXk2N2tSUjNST0U5MEl3NXRvMVRKODBQR2Fpbk5uRHlodE9CS1hnVXloY3ZkbXJNS0FCUWtZby1ac3NTaU5yZFdreUNnR0lKSDl1Q3FCcmNYeVRxWUdUUV9HVjdTYnFuZl94d192a0Uwa01NYnZWOU5yUndoc1pfODNNRDVwVnFiX0xHUHl1N2t3?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796834943
+  },
+  {
+   "id": "50cf897e5160d668",
+   "title": "UFC 335 Embedded | Episode 3 - UFC.com",
+   "summary": "UFC 335 Embedded | Episode 3 UFC.com",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jeE1iaUk4Z1pRdlAxZEtNZHhXZ3F1aFhCVFRid1pwcWt3N1Zhd0gwTXFKend0bzZHSmdFc1JlalE5WjF2Uk80?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796834686
+  },
+  {
+   "id": "93eeb75d747e5145",
+   "title": "Josh Hokit put Dana White in an embarrassing position but the UFC boss still found a reason to praise him - MARCA",
+   "summary": "Josh Hokit put Dana White in an embarrassing position but the UFC boss still found a reason to praise him MARCA",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTnQxRmhXYTRmZ2hqZFIybkxKSVU2TjY1cGI5bkJYblZWM2t0Z2JUR1E4YXZWMHkwTDJoS2FjSXhFLUFIZS1Na29JT2lmbW1BNU4tRWFYSGRLNlNQZU9wZDRBN2lMYUR3M3c3ak52MXdkbkdTWmNUY1lueHltVHBwNkRoUDBsNjdabTg2eG9mVTgxMFRJRnJ3aTVibEZfWV8xNzl1QWFCbEJVRlU1bGNVcnBGQzh2alFrQ2c5ZzlhVUdmelhJdzQ4emFhX04zOUxFVFdYQmthZDBXSWU0NXFNVTZn0gHiAUFVX3lxTE9Xb2dSTUJoNXh5ZUI1U0xOeEdDUHY1NjhaeG8zWU95c0NtZzhZdW1zZHVreXNqVGdhN0xiOUlKa1lKNGwzUlh3cE80dnRVZVpmQ3hZYUFWVEdiTGV2Z2hpdVlMS1lTaDFFMnhMZU9vMGFmUE9pUmlXbnE3ejQ0WVREOHFLV0JrbWk5WUVFT0dUYURrSGJSMlBNZDhSUTBlRFdVQW9IOEE1emV5cGFXWE4zMzd2ejQtLTdGZUtQLUJkRDlDYWFTM2xPV2swZFppc2tFVmJPZTVnQzN3THVBOWw0Snc?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796833460
+  },
+  {
+   "id": "71c76ebdad6059cb",
+   "title": "UFC analyst 'takes no satisfaction' in being brutally honest about Israel Adesanya - MMA Junkie",
+   "summary": "UFC analyst 'takes no satisfaction' in being brutally honest about Israel Adesanya MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTNhakREZk9VeXZUZUYtRGVmWlc1aWtzeHFpaDRSZUNaVHNfeTNjdHRRMHVFcWZtSzlLdkZYaDFKT3dsMFBPM1FNTURQV20yUzNZYmFsYW96aWNBZ3BPa0xPMFJodV9ocHlaWDJQTHVtZW53NEc3bjliZTREM2VLbWNSZjFVUkpSeF90eklISlRRUlR3am5ZQUE2SWlidktNckFEMFZQTmdVYTlHelAzRFpOSzBHSXYzX1dLNzJPUkxEdVNWaGROeE84TQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796833200
+  },
+  {
+   "id": "19d035739283c594",
+   "title": "Victor Pasillas | Hungry Like The Wolf",
+   "summary": "American Contender Plans To Put The Best In The World At 130 Pounds To The Test, Starting With Hayato Tsutsumi In Cardiff. Watch Live Only On Netflix December 11. Read the Full Article Here",
+   "link": "https://www.ufc.com/news/victor-pasillas-hungry-wolf",
+   "source": "UFC.com",
+   "kind": "news",
+   "ts": 1796832000
+  },
+  {
+   "id": "433e69bf486e27f7",
+   "title": "Video: Tommy McMillen tosses Death Sentence around in spar with Sean O’Malley in opposing corner",
+   "summary": "Tommy McMillen reminded popular influencer fighter Death Sentence that there’s a difference between playing around in MMA and the real thing. Death Sentence was recently welcomed to train at coach Tim Welch’s Red Hawk Academy in Arizona, along with former UFC bantamweight champi…",
+   "link": "https://www.mmafighting.com/ufc/525179/video-tommy-mcmillen-tosses-death-sentence-around-in-spar-with-sean-omalley-in-opposing-corner",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1796832000
+  },
+  {
+   "id": "0e04e1b78547cf1c",
+   "title": "Cody Garbrandt's retirement fight opponent revealed for UFC Cleveland - MMA Junkie",
+   "summary": "Cody Garbrandt's retirement fight opponent revealed for UFC Cleveland MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVMtZ0ptenBodnJTSjk0bU8wendmMGNiT1F3b25WR3BVZkRHQkZSNXF5bFZxM1ctb0taeDhqOHJOU1hDRUhOTmp2dWNXV0tsSFRFQjVMdXhDczF4WElzeWpHeS15RUpUOGx2Z3pOb3AxYWxWaUI4LUhmRExNVFY5cElYWVpPdnNwQS1hZTJ6a3VkdmNhU0tpcEhaeU0yMlZ2S1hOX1NrUVJwTmhISmlrY3Q0SjM0STZzYUxhUkhPVm1SOWo3S1Z1QWhhbnExdw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796831880
+  },
+  {
+   "id": "c017230c4e6c4d30",
+   "title": "Fury vs Joshua Final Press Conference - UFC.com",
+   "summary": "Fury vs Joshua Final Press Conference UFC.com",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vel9ncERxaDRIUFowZm96enZXMksxRnUzRnBHZmNlY09GVVRyTnJtYXNZb0NmUVZaM29pMFgtQmxwV0VYcUpF?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796830983
+  },
+  {
+   "id": "bb8ee039387c524a",
+   "title": "Cody Garbrandt retirement bout announced for UFC Cleveland",
+   "summary": "Cody Garbrandt has his final fight set. The UFC announced Wednesday that the former bantamweight champion is scheduled to fight Carlos Vera (12-4) in his retirement bout at UFC Cleveland, which takes place at Rocket Arena on Feb. 13. The MMA Matchmaker was first to report the ma…",
+   "link": "https://www.mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1796830825
+  },
+  {
+   "id": "f651b3dc45fbb602",
+   "title": "Former bantamweight champion’s retirement bout announced for UFC Cleveland",
+   "summary": "Cody Garbrandt retires in February",
+   "link": "https://sports.yahoo.com/mma/articles/former-bantamweight-champion-retirement-bout-154025250.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796830825
+  },
+  {
+   "id": "00553e42a93c00a6",
+   "title": "UFC president apologized to Obamas after fighter's comment - FOX6 News Milwaukee",
+   "summary": "UFC president apologized to Obamas after fighter's comment FOX6 News Milwaukee",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZU4yMVpucjNHOXpmM20walBqWkRXUXVOakxZUWZCenRtVXBqRDNCNkpFS3o4NUh6QjNkUG9haVotZm1jSTd5MF9KZFBCVDdWMWJvcDBEU0lCVXNVYWdYYVZ4VWRCaGpmU0tjRWxXNDFsTXhMWi0zMXVrb0VOTkFyeDJTcFdZTXlHSFIw0gGQAUFVX3lxTE5RUWQwWWc4TDU5YkI4Wmh4QXRVcGdLVUNENTZGR2N1QUZaZGFUMjhCZ3ZjU1VHVDZUaEstSmRxeTdxLWVuanJaQzFNbzhlc3VZR21hSUMwcXE3MU1LYXVPMFNwaFJHbTJIbEhINXp5U1piNUtDamRLYVVNNTRxQmFsUm1wR3pqaFpUY0xFMHZFeQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796830467
+  },
+  {
+   "id": "ea94552f6304dfe0",
+   "title": "Henry Cejudo pitches Kamaru Usman on surprising next UFC fight - MMA Junkie",
+   "summary": "Henry Cejudo pitches Kamaru Usman on surprising next UFC fight MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNHNpaHREM3hJLTFvNjVwLXZUbVE1aGMwWC1BU0x0eG5EMTZteG9Wa1l1UGd3dEZ6b005akFpVmJvUDdaS1lpQlVEeVkyLXdTNFpUbXh2eGNFbzVNcEVDTFItNVVFb1dxYWtSczZLYXo3WWp3LUg5Zjc3MlNxX0dGM28za08tYkhseUJpZ1RCSV9QZ3hwekpNalFyUllERUpQZU5pXzlFcUtlQmV1ZnhZRGw3NFJWaEpQSDZGd3RjdEZtUm9PYTBJeUhXTlpCcDV5cXh2bWRwWTdwYWJUcEE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796830200
+  },
+  {
+   "id": "694112f9c8a5a918",
+   "title": "Sean King III vs. Ollie Schmid joins UFC Cleveland lineup - MMA Junkie",
+   "summary": "Sean King III vs. Ollie Schmid joins UFC Cleveland lineup MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHJ1NTFzdmYxNTZ6ckxzZkZBeFZkMUZ3M21tMjEwRWhnZ3lUYnpORUs4Z1ZkSXVSN0dfTzctT3BLZ2l2bmZzRC11NFUxZjBBcGtBN1ZzR1ZwbjR4ZFFPMUhSV1FkeTVKb3ZHQXBrLWpHeVByd0lsYkJSYWlqU1Z6OFgxM2lXaGU3bWZSSWRSamRnVVJlZFZ5T0JYYmlFVlhkWnE5LVFLcC1FMGJtdS1EZkdiMWc0aFFYbTJtLUNQTQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796829480
+  },
+  {
+   "id": "389d6626096f4a5c",
+   "title": "Rising Middleweight Clash Between (#6) Joe Pyfer And (#13) Bo Nickal Headlines UFC Return To Cleveland",
+   "summary": "Featured Bout: Cody Garbrandt vs Carlos Vera | UFC Fight Night: Pyfer vs Nickal Tickets On Sale Friday, December 11 Read the Full Article Here",
+   "link": "https://www.ufc.com/news/rising-middleweight-clash-between-6-joe-pyfer-and-13-bo-nickal-headlines-ufc-return-cleveland",
+   "source": "UFC.com",
+   "kind": "news",
+   "ts": 1796828400
+  },
+  {
+   "id": "c47e893201ffb5ae",
+   "title": "“Didn’t Get Here by Chance”: Diego Lopes Vows to Leave No Doubt Against Charles Oliveira at UFC 335 - MMA Sucka",
+   "summary": "“Didn’t Get Here by Chance”: Diego Lopes Vows to Leave No Doubt Against Charles Oliveira at UFC 335 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbjZuTmJBeVM3V0JKYmtSWDQ1UWRfUFc5TWNiZkhWellIRkNKWlE3LWwxR01kUlktSHNGUW9zeTRGclZ0QXRETGQ3Z2UyaTduSVpoYUJKdGdiYlIydXFtWHktRUU3bGVuRmt4SDl0dTBBbUZDMHZoaFF6eXYtMllvSVA2dmtxQ0dVNThYVzhNZjVKdHV1amgyU3MxaWtvR052V25aanNtc05fYWxmSXJwSW1sRkxfVmVQODR1cnV6VQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796827600
+  },
+  {
+   "id": "4e7ad775e4c097ec",
+   "title": "Mahammadali Osmanli points to 'bad luck' for rough UFC start, vows to become champ - MMA Junkie",
+   "summary": "Mahammadali Osmanli points to 'bad luck' for rough UFC start, vows to become champ MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ083LUV1Nkg1Rl9aZ01LLUlHaGt0aHBKNFVWdWw5cUhyVDlFYmR5dTYtc19GVGIwTTAyQ0kxQ1ZyNXM1MGE4bzhwSUJaVFZzblRTdjdVcjhRaWhSbnFWbTdVYjdra0lNMHd5TXF5YnpjVWJiQ1BQLXpoTVdicmRUQ0FpeTVHWFpiLTNWNUtWUTV0UHZjaUJ0d2JZc2FHRENiSzlXQVB2Z25VdG0zMDhTWDVSWFdOVGF6NTFNY1RZY2hnTXpDbGhzeg?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796827200
+  },
+  {
+   "id": "1498921671569b64",
+   "title": "UFC 335 | Pro fighters make their picks for Sergei Pavlovich vs. Alex Pereira",
+   "summary": "Fighter picks",
+   "link": "https://www.bjpenn.com/mma-news/sergey-pavlovich/ufc-335-pro-fighters-make-their-picks-for-sergei-pavlovich-vs-alex-pereira/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-pro-fighters-make-their-picks-for-sergei-pavlovich-vs-alex-pereira",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1796827001
+  },
+  {
+   "id": "8faf026e4324193f",
+   "title": "Dana White Says He Called Barack Obama and Apologized After UFC Star’s Offensive Remarks About Michelle - People.com",
+   "summary": "Dana White Says He Called Barack Obama and Apologized After UFC Star’s Offensive Remarks About Michelle People.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORUlTS1Npc1JEbUJteTJjaVZJV1ZvYTBjOEt2QmF3bUJiMmV0LXNWamE0RDZua3l2ay1CdnlCYng2eF84RzE5RmVaSmZkTVdYX2xZN0xNWm44eWYweV9OTDByR1VSOE1QOEpwWC1ZRXJYQ090aWVXTXNOVTBoNTFZM0JNaktQZTFWUDZEMEpSSm43Sm5LMHQ1TTBtclotN3FPclI2OHFnT1ZSbzZNbEhvUjQxMThpM09xYUV3dXlic1RFbHRIMWxwQnZ5UQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796826430
+  },
+  {
+   "id": "604c1e45421eb9ce",
+   "title": "Moses Jolly | All The World’s A Stage",
+   "summary": "Welsh Heavyweight Moses Jolly Loves To Entertain, And He’s Planning To Deliver A Show-Stealing Performance In Cardiff. Watch Live Only On Netflix December 11. Read the Full Article Here",
+   "link": "https://www.ufc.com/news/moses-jolly-all-worlds-stage",
+   "source": "UFC.com",
+   "kind": "news",
+   "ts": 1796825058
+  },
+  {
+   "id": "9e397c9101bd8f83",
+   "title": "UFC 335 Odds, Picks: Oliveira Vs Lopes, Pereira Vs Pavlovich - RG.org",
+   "summary": "UFC 335 Odds, Picks: Oliveira Vs Lopes, Pereira Vs Pavlovich RG.org",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzlqYnNiV2FGVDFJYmY3MGxzUzFhYVRvcVFpS05CeV9YVTNnNEw1SlRmWDBLYnBfLXowSXpWeHdUXzVuRmUtT2ZhQ0kxVXo0TTdSaENVR0I4ZDJCcVVadlVwa0tYVHRqM0tXUHZTUWtXcjF6Q2x4d1VrNnl6WWQ3Q0JwRkxOVUVo?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796825023
+  },
+  {
+   "id": "25914a9894ab9b56",
+   "title": "Israel Adesanya Falls in Latest UFC Rankings Update After UFC Saudi Arabia - Sports Illustrated",
+   "summary": "Israel Adesanya Falls in Latest UFC Rankings Update After UFC Saudi Arabia Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQV9FTjh0Qm1HYUpHeHZoVWRZT1ZDYm8yZ2FLalotRm9XQjZNeG1YN0JxNlVNanVLWU40NzNjeFo2VE9ockt6Zk1IbDF3STRiYmNwcTh4N3JMZWJCcHcwRlFGTGFrN3JEM20xQnFVQUJxaVZQTEE1NllkZUxSN3Q5YlRwVDhabEZFczMydFFkQ1Y1aHpDNUxCN2c2WTRsYzNHa0tXTzZn?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796824743
+  },
+  {
+   "id": "d0d7c53fc328652f",
+   "title": "Brandon Moreno vs. Charles Johnson: Odds, full fight preview and prediction | UFC 335",
+   "summary": "Ultimate Fighting Championship (UFC) Flyweight veterans Brandon Moreno vs. Charles Johnson will throw down this weekend (Sat., Dec. 12, 2026) inside T-Mobile Arena in Las Vegas, Nevada, for UFC 335. Since losing his Flyweight crown for the second time, Moreno’s career has been p…",
+   "link": "https://www.mmamania.com/ufc-events-ppv/490741/brandon-moreno-vs-charles-johnson-odds-full-fight-preview-and-prediction-ufc-335",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1796824500
+  },
+  {
+   "id": "a9e9c5061e56ffa1",
+   "title": "UFC analyst: Diego Lopes received 'pretty hard draw' with Charles Oliveira fight - MMA Junkie",
+   "summary": "UFC analyst: Diego Lopes received 'pretty hard draw' with Charles Oliveira fight MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnB5SXZyU3k5d2ZhaEJJU0VIbkxYbUo1c1RMc05TOGVhZC1hdnZ3cjAxLTBDQWkxbzU4NnZocUNvNnZTSDU1X1NTY3pPWGkzZmxGZVFUMTRjOENIWHppaDVMUHpTV1lhQ3hvSUJSM0hEeF9ZRVZHZm82VmgwTGl6di10cFBQQkszUXdBQTZnbERJWDNGMThnTk9PanBCQWtLeFRhRW16WV9WMk0yTUpMSWlSUjU5RVpTQkhn?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796824200
+  },
+  {
+   "id": "e0592fac9bb502f4",
+   "title": "Multi-division champion Alex Pereira's career suddenly in balance at UFC 335 - Sportsnet.ca",
+   "summary": "Multi-division champion Alex Pereira's career suddenly in balance at UFC 335 Sportsnet.ca",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTNGX1JnUkFMdERiVjVtWGFDTnZXNlNrQ3NYOFJtWnQzdTBibDJKdmlsWDVHWVdHNHlqdF8zbnRXdjA3VFNqTl9wQkI5RktrVHFtRWRMQlRzUEVOVTFwS2U5ZW9xTkJacVI3NlgxajZvVFZHc0xrVjNCZWVPa3l5QkpPT0lpWDJ4MGNSYVE0aTJCLU91TlNOQUpqZ0pHZzljbVFMNXRKWTBJQ2JZQ3VvUmMwcw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796823240
+  },
+  {
+   "id": "e902187df61b3008",
+   "title": "UFC Fighter's Hilarious Plan to End Israel Adesanya's Skid - MMA Sucka",
+   "summary": "UFC Fighter's Hilarious Plan to End Israel Adesanya's Skid MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVpBcWFMWHI1NFRXT2FtamNPYVJzTldaWWdsY1U2YzEzZnZKRmJ6X3BrSXVKOUZYaFJEVWRfd3FFOXl3NTE5TUdMajdFZE1JV2g0LVpVRldPbzR2RllzcTE1NXR6SzNXZjBDQ0JWb1c5Y1VwNkYxcW9iTlFYR3FPM2ZZTlFCR1dsTVVtSkFzcnVzY1NSbG13WVlyQlRNLW84eExzOVNtdk4wcVYwU3Ewcnd4bmQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796822797
+  },
+  {
+   "id": "02e3417456e4f856",
+   "title": "Michael Bisping questions Alex Pereira’s reaction to UFC Freedom 250 defeat",
+   "summary": "Do you agree?",
+   "link": "https://www.bjpenn.com/mma-news/michael-bisping/michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat/?utm_source=rss&utm_medium=rss&utm_campaign=michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1796822318
+  },
+  {
+   "id": "4eeb1d108061b071",
+   "title": "Vic Pasillas: 'Wherever We Go, We Bring That Trouble' - UFC.com",
+   "summary": "Vic Pasillas: 'Wherever We Go, We Bring That Trouble' UFC.com",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xRkpxLTJTWkZnbm1vQklPdzNxZElLdEdrV05fYm9XcjhWc0V2OGNtdFAxVmE5RElKYlNGMHh6U2dibThrV1Zz?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796822306
+  },
+  {
+   "id": "32879b82848ac596",
+   "title": "Igor Adiel Macedo Wants To Level Up In Cardiff",
+   "summary": "Brazilian Heavyweight Wants To Take His Career To New Heights With Victory On The Fury-Joshua Undercard In Cardiff. Watch Live Only On Netflix December 11. Read the Full Article Here",
+   "link": "https://www.ufc.com/news/igor-adiel-macedo-wants-level-cardiff",
+   "source": "UFC.com",
+   "kind": "news",
+   "ts": 1796822281
+  },
+  {
+   "id": "0b9272c53b8b9024",
+   "title": "Dana White Reveals He Apologized to the Obamas for UFC Fighter Who Made Inappropriate Joke About Michelle Obama - The Source Magazine",
+   "summary": "Dana White Reveals He Apologized to the Obamas for UFC Fighter Who Made Inappropriate Joke About Michelle Obama The Source Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRWxFRlh2bjhLcHktOHRhNUVRU0tWRU9ZZXV6QkRCWUJNc1UtUVBPa0pydlRmZFZ3cEptNUZCRndKVkVZU0V4WGs2VngydzhwQ3pCbFc4bWd0WGZlNTJvQ3U1bURXT05DVVdjbldILUVoV1BfNlJNcVB1eng5RXpyZEk0R3lEbkFOT0Nma1ZISHAwWHBwVUdhLWlsMktZdHc3bUhleVY5V3NkZHZjOThNZjQxRW4wUF9yT0d1M2xsdjZLMXlDY0RSWHFFbWJTSkI5czRBU1pLMWtqb2FyWVE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796821738
+  },
+  {
+   "id": "1c20c0245796df5d",
+   "title": "Top-Ranked UFC Contender Announces MMA Retirement After 15-Fight UFC Run",
+   "summary": "Top-ranked UFC women's bantamweight contender Macy Chiasson has announced her retirement following a fourth-straight loss at UFC 334 last month.",
+   "link": "https://sports.yahoo.com/mma/articles/top-ranked-ufc-contender-announces-130220733.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796821340
+  },
+  {
+   "id": "abfa68b74041e15e",
+   "title": "An Tuan Ho still hopes to carry Vietnamese flag to peak of UFC mountain",
+   "summary": "An Tuan Ho isn't deterred by coming up short in two opportunities on Dana White's Contender Series.",
+   "link": "https://sports.yahoo.com/mma/articles/tuan-ho-still-hopes-carry-130100605.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796821260
+  },
+  {
+   "id": "ab69635659bb3f56",
+   "title": "Morning Report | Sean O’Malley picks Diego Lopes to win BMF title: ‘Diego Lopes is STARVING’",
+   "summary": "Sean O’Malley believes we’ll hear ‘And new!’ this weekend. On Saturday, Charles Oliveira defends his BMF title against Diego Lopes in the main event of UFC 335. Lopes earned his shot at the title with a thrilling knockout win at UFC White House this summer, but that bout came at…",
+   "link": "https://www.mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1796821200
+  },
+  {
+   "id": "9701ec8948f9e96c",
+   "title": "Moses Jolly: 'Excite The People Of Wales...And The World!' - UFC.com",
+   "summary": "Moses Jolly: 'Excite The People Of Wales...And The World!' UFC.com",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GNVpUMi1XdEhEbHpXb1VjU3pST0RkZXV1aDI3MWxmZ1R5ZjZhRFZGNjNsVTNKYkxEc2pKQWRyZXpBaHUtYmMw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796820816
+  },
+  {
+   "id": "cc24ac6d38bad46a",
+   "title": "The BMF belt needs a makeover; here are 5 ideas for new UFC titles - ESPN",
+   "summary": "The BMF belt needs a makeover; here are 5 ideas for new UFC titles ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS0ZnaEpKNldkWkxvanJvVlRzX3p4WlQwQkU0X09taHRFOS1aUHJaRDVIT2FGT2h0OGNKY3dkaFh3aGg5Z2trdV80SkVxcW54WHQ0MV8yaldaX0lhdjhDQTB1dk94ZXh4QnowMTBtTFpDZVNRXzgxcmYtRlJPMldGYXlLRGh0NjFCNTJGams1Nms?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796820720
+  },
+  {
+   "id": "a7bee50c707b17f7",
+   "title": "Dana White Apologizes to Obama Over UFC Fighter’s Insult - saobserver.com",
+   "summary": "Dana White Apologizes to Obama Over UFC Fighter’s Insult saobserver.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmhCOXpjajhEbXJhYndKVDYxNlBhVml6b3VMd040YmtiQlM4RV9hNzlJTVpSN0RKTEFIZTlGOV96YlNOWnV4NjFGNG9Nb21BMUhnT3d0Q3lFX0o5d0N1SUw4MGM3eTFiZGRHLWhCSHBGWnpuOHNuOFFyVUQ4cmRoWm9IMnd4dw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796820377
+  },
+  {
+   "id": "ed8bddf6e6686719",
+   "title": "Fact check! Matchroom says Anthony Joshua turned down $20 million to keep Tyson Fury fight in UK",
+   "summary": "There’s a big fight coming up between Tyson Fury and Anthony Joshua this Friday, December 11th, but the promoters for the bout are already scrapping hard. Eddie Hearn runs Matchroom Boxing and also manages Anthony Joshua. He’s got an ongoing feud with Dana White, the CEO of UFC…",
+   "link": "https://www.mmamania.com/boxing/490861/fact-check-matchroom-says-anthony-joshua-turned-down-20-million-to-keep-tyson-fury-fight-in-uk",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1796819934
+  },
+  {
+   "id": "cfadc2b8f428d25b",
+   "title": "UFC 6 Brings PRIDE FC Back With New Rules, Brutal Gameplay and a Tournament Worth Mastering - Upcomer",
+   "summary": "UFC 6 Brings PRIDE FC Back With New Rules, Brutal Gameplay and a Tournament Worth Mastering Upcomer",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdlY1UldpMy1zV2stRGNTQnJfNWFvLWR2b3ZaQUkwTzA3UHllX2YxY193b2U5b0Z0UTVqUWs1YVVrcGJ1SjNXUU9hNTZIR3cyT3pjSGFEOEJHUHI1ck8tMWdBLU1FOF9OVHpYblFJYXBtMlZIOTctZGNYbkktUW1qM2p3UDc3SF8wd1E?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796818260
+  },
+  {
+   "id": "e3793697697d0c2c",
+   "title": "UFC Chief Says He Called Obama to Say Sorry for Insult - Newser",
+   "summary": "UFC Chief Says He Called Obama to Say Sorry for Insult Newser",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2VydERDeUF2T0g1TjRWRUk4NEJuLVZsdk5iMl9nMVJqQjRTd1FUQmQySWNqRmNkY1lOU2V0aGYzWWdiOUUxRU5ST2JvZ1N1VXppNWdmTlRxc2IteUxrS3B5elRzMTBNaVZxVnpzVDQtampQeGhkUzVtb1FPNW5sSTBkbl9ELUtwQkJ1SC1iTkV2aGpTbHcyVEd3?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796818136
+  },
+  {
+   "id": "020b3637249257b9",
+   "title": "Martin Bakole: 'I Will Stop Him In The First Round. He Knows That.' - UFC.com",
+   "summary": "Martin Bakole: 'I Will Stop Him In The First Round. He Knows That.' UFC.com",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sM2FiMVNsXzZsVFJneHl6dzFXRTBpcDczaVN1TGsyYW1nZUtKUHhrbzBSaG1mVlVLQTFYTUNTYXdhdEQyT2ZJ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796817877
+  },
+  {
+   "id": "523d80173d28c190",
+   "title": "Da'Mazion Vanhouter Wants To Finish 2026 On A High",
+   "summary": "Live Only On Netflix: Rising Star Meets Michael Essomba On The Fury vs Joshua Main Card December 11 Read the Full Article Here",
+   "link": "https://www.ufc.com/news/damazion-vanhouter-wants-finish-2026-high",
+   "source": "UFC.com",
+   "kind": "news",
+   "ts": 1796816018
+  },
+  {
+   "id": "0be0b550c926203d",
+   "title": "Khamzat details extensive injuries prior to Sean Strickland loss: ‘I couldn’t use my legs’",
+   "summary": "Khamzat Chimaev trains hard. The former champion is known for destroying his opposition in the gym, and for a while, he found that exact same success in the Octagon without issue. It’s now been more than six years since Khamzat first burst onto the scene, however, and much has c…",
+   "link": "https://www.mmamania.com/latest-news/490833/khamzat-details-extensive-injuries-prior-to-sean-strickland-loss-i-couldnt-use-my-legs",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1796803200
+  },
+  {
+   "id": "e3053f7ce9100d97",
+   "title": "Shocker! Injured Khamzat ‘Couldn’t Use My Legs’ In Strickland Loss",
+   "summary": "Khamzat Chimaev trains hard. The former champion is known for destroying his opposition in the gym, and for a while, he found that exact same success in the Octagon without issue. It’s now been more than six years since Khamzat first burst onto the scene, however, and much has c…",
+   "link": "https://sports.yahoo.com/mma/articles/shocker-injured-khamzat-couldn-t-080000096.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796803200
+  },
+  {
+   "id": "5f28cc194d0886a4",
+   "title": "Henry Cejudo Calls Kamaru Usman The “Biggest Kryptonite” To Islam Makhachev",
+   "summary": "Henry Cejudo believes Kamaru Usman could still beat Islam Makhachev and wants him to call out Ian Machado Garry, but Usman says the UFC would never sign off.",
+   "link": "https://www.mmanews.com/article/henry-cejudo-calls-kamaru-usman-biggest-kryptonite-islam",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1796802705
+  },
+  {
+   "id": "1a2953006c8a5b5a",
+   "title": "Dana White Expected Former UFC Champion To Retire After Latest Loss",
+   "summary": "Dana White admits he expected Israel Adesanya to retire on the spot after losing to Roman Kopylov, and he wonders what is left for him besides a paycheck.",
+   "link": "https://www.mmanews.com/article/dana-white-expected-former-ufc-champion-retire-after-latest",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1796802693
+  },
+  {
+   "id": "1ca1aae043c71c41",
+   "title": "Charles Oliveira Warns Fans They May Not Like His UFC 335 Fight - Yahoo Sports",
+   "summary": "Charles Oliveira Warns Fans They May Not Like His UFC 335 Fight Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVltRV9aWXVTdjcyQ05uY3ZoWmtfSGlJOG94SVRJUllRRW9TU2lNQWo2ZGZFWE9BZ3ZnOWI2T3ZtTGFqWTREOHctN0lxTEkwSlhuT3EzT3FRUC16X0NkYkYycW9zVndVQW9qc25mZnA3VW1ZdUdsMmo1bkdUdmRNY0VUZUIzWUcxVnJUVw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796801160
+  },
+  {
+   "id": "e59d78abd30b8e11",
+   "title": "Alex Pereira Makes His Three-Division Championship Ambitions Clear Ahead of Sergei Pavlovich Fight",
+   "summary": "Alex Pereira reveals why it is important for him to win a third UFC belt ahead of his heavyweight contest against Sergei Pavlovich.",
+   "link": "https://sports.yahoo.com/mma/articles/alex-pereira-makes-three-division-061141554.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796796701
+  },
+  {
+   "id": "0c2ef842b0189503",
+   "title": "Khamzat Chimaev Reveals Who He Thinks Is the Better Fighter Between Khabib Nurmagomedov and Islam Makhachev",
+   "summary": "Khamzat Chimaev believes Islam Makhachev has achieved more than Khabib Nurmagomedov in his UFC career.",
+   "link": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-reveals-thinks-better-055309339.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796795589
+  },
+  {
+   "id": "164d8c5de699ded9",
+   "title": "UFC 335: Oliveira vs. Lopes — Date, Time, How to Watch - Yahoo Sports",
+   "summary": "UFC 335: Oliveira vs. Lopes — Date, Time, How to Watch Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWg4VFhSb3JNX0xYMVFfUWxTeFdZbE4talZvXzVueldsUnBPRFZxZEJGZmZSempqTG5veC12a2xKV0JOMzRrelh4VFZaV0U3bFhKSG5NalJNeDJXZ25CcGg3RDVhMC16dzZKSVMyT0xjOHZMRWJ0eFNPSDVQN3h1TzVrN1Q?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796795160
+  },
+  {
+   "id": "1e370732f330ac4f",
+   "title": "Khamzat Chimaev Reveals Injuries Before Sean Strickland Fight",
+   "summary": "Former UFC middleweight champion Khamzat Chimaev revealed that he had serious injuries before he fought Sean Strickland at UFC 328.Chimaev lost his belt by split decision to Strickland in a back-and-forth war between the two middleweights back in May at UFC 328.Now, seven months…",
+   "link": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-reveals-injuries-sean-050316837.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796792596
+  },
+  {
+   "id": "44648d846bdf7e96",
+   "title": "Dana White Weighs In on Israel Adesanya’s Future After UFC Saudi Arabia Loss - Yahoo Sports",
+   "summary": "Dana White Weighs In on Israel Adesanya’s Future After UFC Saudi Arabia Loss Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTYyQmRUYTlJZ3U4NTR3Qkc1ZVNMM0ZEZnBGY0o1c2JtT0RHTC02RU9nVG5KQ1c3OG9jaGZRdHgxZHZZaFQxMkdJUC0xMVl5TmFxNGRyS1pEd0NBUUxTbFZyZExlT3djaldSRWJiMEdrdGZ1QXloaGVsYXlraFdUc0gxM2lkNlVJZkwtdm5UYw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796792580
+  },
+  {
+   "id": "6de0ee547c4c51f6",
+   "title": "Tyson Fury ‘won’t be upset’ if beaten by Anthony Joshua: ‘Shake the man’s hand and go for a beer’",
+   "summary": "Welcome to Midnight Mania! Let’s start the night off by taking a look back over the three biggest stories of Tuesday, Dec. 8, 2026. Insomnia Interesting response from Tyson Fury … but do you buy it? I haven’t seen him accept a loss yet! Reminder: The UFC doesn’t have to operate…",
+   "link": "https://www.mmamania.com/boxing/490773/tyson-fury-wont-be-upset-if-beaten-by-anthony-joshua-shake-the-mans-hand-and-go-for-a-beer",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1796792340
+  },
+  {
+   "id": "564e0e6055756663",
+   "title": "Dana White Reacts to Israel Adesanya Losing at UFC Saudi Arabia",
+   "summary": "UFC president Dana White shared his reaction to Israel Adesanya suffering yet another loss at UFC Saudi Arabia. The post Dana White Reacts to Israel Adesanya Losing at UFC Saudi Arabia appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/dana-white-reacts-israel-adesanya-045227825.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1796791947
+  },
   {
    "id": "3c8704a716168384",
    "title": "'Nothing happened': Charles Oliveira plays down UFC 335 cut talk - Yahoo Sports",
@@ -774,6 +1503,15 @@
    "source": "MMA Fighting",
    "kind": "news",
    "ts": 1796756400
+  },
+  {
+   "id": "c08708d4c1950346",
+   "title": "UFC's White says he apologized to Obamas for Hokit insult - ESPN",
+   "summary": "UFC's White says he apologized to Obamas for Hokit insult ESPN",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTRsemVVazI4ZHo5VXNMV0ZMOU84YzhqdzBZQldHNE5Bc25udGtQV0VqZkx1Y3dlSkN0NmNBRnVxQm1scDg5YmxhRkxVUjlsS1g4bEZfdERLNkZFZEswZjQ4ZG5RMDE4eXZnV2JvcDBneWxQOXlreDhXb29oQXdTQzN5QnZwVE1SQlNza2o2VzhYVEhh?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1796756340
   },
   {
    "id": "63e60a1c72ccdeb7",
@@ -2862,744 +3600,6 @@
    "source": "Sherdog",
    "kind": "news",
    "ts": 1796591119
-  },
-  {
-   "id": "167973f5d2e8f986",
-   "title": "Usman Nurmagomedov appears to mock Israel Adesanya over painted nails",
-   "summary": "Usman Nurmagomedov appeared to mock Israel Adesanya after the former Ultimate Fighting Championship middleweight champion suffered his fifth consecutive defeat at UFC Saudi Arabia .",
-   "link": "https://www.sherdog.com/news/news/Usman-Nurmagomedov-appears-to-mock-Israel-Adesanya-over-painted-nails-203881",
-   "source": "Sherdog",
-   "kind": "news",
-   "ts": 1796590380
-  },
-  {
-   "id": "d3840fa224147a5c",
-   "title": "Israel Adesanya Reveals Possible Broken Foot After UFC Saudi Arabia Loss to Roman Kopylov - 懂球帝",
-   "summary": "Israel Adesanya Reveals Possible Broken Foot After UFC Saudi Arabia Loss to Roman Kopylov 懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1Tk5VMHd5YmpfUHVRa0NNb2xTR1JxcFJCem9YQVkxS05JbFNqVEkxeGNybjNFd3hBOF9rTnpfOGNRU1d4TjlsZ3A5V216MUU?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796590080
-  },
-  {
-   "id": "68a1933d7d913a66",
-   "title": "Roman Kopylov sets sights on UFC gold after beating Israel Adesanya - Yahoo Sports",
-   "summary": "Roman Kopylov sets sights on UFC gold after beating Israel Adesanya Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1BzemlHY2RBLTNfY1BCcHB3eGlBYXZ1NW83MG03VjZTWk5KTzk4a1RlV2ZHVWZqUm9PVTV4QU9PU1VpczJpMmlfZW1tSFZ0T3FRLUVSR3FJcTlfaGlMVkJObmZQWXJBeFQwWGI5a2Q0bk5MOVlrMzlueWp5VzZvdUs4TTNKZ0ZQakE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796589775
-  },
-  {
-   "id": "8aa0a90968f7cb97",
-   "title": "The Scorecard | UFC Fight Night: Adesanya vs Kopylov",
-   "summary": "Highlighting The Biggest Winners From UFC Fight Night: Adesanya vs Kopylov in Riyadh, Saudi Arabia on December 5, 2026 Read the Full Article Here",
-   "link": "https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia",
-   "source": "UFC.com",
-   "kind": "news",
-   "ts": 1796589679
-  },
-  {
-   "id": "7da4c6bdc3a05d16",
-   "title": "Diego Lopes promises to deliver real BMF title against Charles Oliveira at UFC 335: “That’s the idea”",
-   "summary": "Real BMF Fight",
-   "link": "https://www.bjpenn.com/mma-news/ufc/diego-lopes-promises-to-deliver-real-bmf-title-against-charles-oliveira-at-ufc-335-thats-the-idea/?utm_source=rss&utm_medium=rss&utm_campaign=diego-lopes-promises-to-deliver-real-bmf-title-against-charles-oliveira-at-ufc-335-thats-the-idea",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1796589510
-  },
-  {
-   "id": "45929f2d3712d4d7",
-   "title": "Israel Adesanya Opens Up On Painful UFC Saudi Arabia Loss, Reveals Injury - LowKickMMA.com",
-   "summary": "Israel Adesanya Opens Up On Painful UFC Saudi Arabia Loss, Reveals Injury LowKickMMA.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVgwT05PdEFfTzdYSXlyUWxCVHN5WE1FdVhRUFpTTk9JZjJLcnBUb2hoZkZRNHBDYlBZMDVGUm5HUjlJdHdrRHFQN3hJVkgtRHdEMmVaNUZuMDhDZWtuYVRwcmlGNmpNUy1WYndIelpMNTdLS2tJZ3FKZGc5UjlUVjZLYUtqWm5WaVgyU1NiY2lmdERmVzhJNU9sNUs5NlRzZXc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796589499
-  },
-  {
-   "id": "a197abaea66dbc98",
-   "title": "Mairon Santos drilled the head kick that ended a prospect's unbeaten run",
-   "summary": "Mairon Santos credited his preparation after stopping previously unbeaten Akbar Abdullaev at UFC Saudi Arabia .",
-   "link": "https://www.sherdog.com/news/news/Mairon-Santos-drilled-the-head-kick-that-ended-a-prospects-unbeaten-run-203879",
-   "source": "Sherdog",
-   "kind": "news",
-   "ts": 1796589167
-  },
-  {
-   "id": "8f63417fd3e51353",
-   "title": "Akbar Abdullaev considering featherweight drop after UFC Saudi Arabia KO - MMA Junkie",
-   "summary": "Akbar Abdullaev considering featherweight drop after UFC Saudi Arabia KO MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcHp1bzNHQ0lyLU5LbDQwQm14NVZHd2ZKdlIxTVZFRDZraGpLS20wNW05bkdQUEJuQlNKTjFneTNvUXN5UmtCbVJJQkN6OGdudDBYdGlwSzREVm1iWERwXzB5dS1PZllTbF9iUG9adE9nNFBkV3JNdnpMWllGQ3FRQTN1S0JVZTNHOXBlU01vX2g4aF9rMjNtUzgwQWoxbndiLUQzaXBxQkNVcWRob0tUZVQwNHJ5Vno3Y3BuOUZUMFZLXzduRVZHUmNn?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796589000
-  },
-  {
-   "id": "c6567ebfa2ae3a3f",
-   "title": "Ian Garry fires back at Dana White's 'killer instinct' criticism after TKO",
-   "summary": "Ian Garry delivered an emphatic response to Dana White ’s criticism of his aggression.",
-   "link": "https://www.sherdog.com/news/news/Ian-Garry-fires-back-at-Dana-Whites-killer-instinct-criticism-after-TKO-203878",
-   "source": "Sherdog",
-   "kind": "news",
-   "ts": 1796588627
-  },
-  {
-   "id": "c57078793fc48a02",
-   "title": "Luke Riley unloads on booing crowd after improving to 15-0 at UFC Saudi Arabia",
-   "summary": "Luke Riley fired back at the crowd after his unanimous decision victory over Gabriel Santos at UFC Saudi Arabia was met with boos.",
-   "link": "https://www.sherdog.com/news/news/Luke-Riley-unloads-on-booing-crowd-after-improving-to-150-at-UFC-Saudi-Arabia-203877",
-   "source": "Sherdog",
-   "kind": "news",
-   "ts": 1796587965
-  },
-  {
-   "id": "75652f1efda59497",
-   "title": "Ian Garry offers to step in for interim UFC title fight in Toronto",
-   "summary": "Ian Garry plans to attend the interim welterweight title fight between Carlos Prates and Michael Morales and has offered to step in if needed.",
-   "link": "https://www.sherdog.com/news/news/Ian-Garry-offers-to-step-in-for-interim-UFC-title-fight-in-Toronto-203876",
-   "source": "Sherdog",
-   "kind": "news",
-   "ts": 1796587318
-  },
-  {
-   "id": "895749676546b55a",
-   "title": "Kennedy Blades defends RAF title against Aspen Ladd at RAF 18",
-   "summary": "Kennedy Blades has her next RAF title defense lined up. Over the weekend, Real American Freestyle announced that Blades will defend her RAF middleweight title against former PFL and UFC fighter Aspen Ladd at RAF 18 in February. Blades is one of the faces of RAF, having won the i…",
-   "link": "https://www.mmafighting.com/ufc/524589/kennedy-blades-defends-raf-title-against-aspen-ladd-at-raf-18",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1796587200
-  },
-  {
-   "id": "a65d45f71a78a8ec",
-   "title": "UFC 335: Diego Lopes promises to \"make BMF great again\" - Yahoo Sports",
-   "summary": "UFC 335: Diego Lopes promises to \"make BMF great again\" Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0ZVNm1XckI4QVhiN0RDV2xoV1JWU01WMjlBbEU3ZDF3U0RRQUNxYXJCbmhvNHByZ3pHSjY1NUFlc014OWp1aFpORWV0VDJZc1pLLWUzMGJHR2hyb241SXFrUDZYalh3bTViQzkyazYtQ2phbXZQQ296b3NDSFpXRHpfVlFuUkc1NmVj?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796586180
-  },
-  {
-   "id": "c05ffd18ea32e5ff",
-   "title": "Charles Oliveira vs. Diego Lopes, UFC 335 first press conference faceoff - The Lufkin Daily News",
-   "summary": "Charles Oliveira vs. Diego Lopes, UFC 335 first press conference faceoff The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYThGemJBVm14YW9EdnFZNHc5MHNYcU50R0xhMnoyWHFKTVFJQmNGTjJ4T1lSbm1xN2tCandrS19MUHdZYkZ5ckUwX1FKaWUwTC1HWWVXWklJWldCWEFsSkdGWU1CRlh3a2xoaVlzVEh2YUhpOVV6M3hpdGNqU3pPVTQ4bWhZcXRKRXNBZThnNjFKSGdoNmtheGphQkVYMzcxNTNaY01yVVlwalNyRmw5VWhqVjBRemlXcTBpcTJJdWhwTmRveFlORFN6dFNWeHZWZzJyVHUzV0Jkb0FZTV9YSUtGMjltNmJUMlVyYkN0b1JVMndQb0NuOERSdFI?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796586025
-  },
-  {
-   "id": "f0b9cb1448166506",
-   "title": "Diego Lopes reacts to Charles Oliveira's cut before UFC 335, aims to 'make BMF great again' - MMA Junkie",
-   "summary": "Diego Lopes reacts to Charles Oliveira's cut before UFC 335, aims to 'make BMF great again' MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2xUVjZRbC1qalVBV2w4elBUZ29zQm1DSmhOSjZURTIwT2hGXzM0dTN4RHp5bktVLVI0a2pWWXBDZlAzRDgxTHVlU0dfX1Fyc1cwVHVXZkc4c2dkclNJY3FZWHppQk93QTVrbTAxbGJXWW96a2dRNWRyX1dSa0s2QmZ2TE1JT1N0Ymg5UkozUVp2b0pzLXpKc0d6QmNjMFpjX1JPZUk4cHRlLWt6QzVTWkVZY01CU3ppdlFkYW1RU2YtaVI0M0hvVmFpdTQ4bmRi?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796586000
-  },
-  {
-   "id": "26aa09ff9429ced9",
-   "title": "Charles Johnson Is The Most Game UFC Flyweight Ever - MMA Sucka",
-   "summary": "Charles Johnson Is The Most Game UFC Flyweight Ever MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVA2V18xRFZYNko3SmlGYk84SV9RcWxrYTlYdlV6V2FnaXNXeF9PNVZsX3RUZUh4YWplMUpTazFULTliM0NDWVpDNmxwS2xuTHBHTmZwV2c3MkFZcW5Nbjk4d25VNWZ4aVNZcUVKQnpCWDIyWDU4cnU2N1Z5R0tseTVZNUFGQ1E3a3BWWE5kNA?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796583697
-  },
-  {
-   "id": "2508bf16bbd0ef64",
-   "title": "What Did Ian Machado Garry Tell Hunter Campbell After His UFC Riyadh Knockout? - MMA Sucka",
-   "summary": "What Did Ian Machado Garry Tell Hunter Campbell After His UFC Riyadh Knockout? MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONC1VTkpTd2Z4ZmJCcm1DTWlMREVqUVFCdTZwZDhsYTNlUEN6M2phS1A3cG5keUJhRm1EUFc1SG5qdHZaajB4VWlxd3luZmhYMlQ3MkVxcEtCc0tkTmpFby1RaUNIR2FxY2hCeEFjdHROb1R6RmNUbWJaZGNsV0JhcXlVSVVLQjdvNDI0dDlNVHM0bEhmNjJQRHdWRV9nVTN4WFptWlNoQQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796583091
-  },
-  {
-   "id": "cec75c30e541625e",
-   "title": "UFC champ Joshua Van honored with day in his name in Houston - Yahoo",
-   "summary": "UFC champ Joshua Van honored with day in his name in Houston Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHpWY21jdjFvdWdzNW1IbWtSaGNVand2dDU3OFRIaFdmSUxqbEtIZVlWekNBaTloSGRSeURMNXZrVlplVkl4bE8tMUdaeEY4cGhwODZnamItUVJERnBPUVFKaTk1SktKZUJhS0d1aExKTWNSWlNadkdhUXpKWG5IMmZB?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796583032
-  },
-  {
-   "id": "873801a906616205",
-   "title": "“If He Doesn't Get a Finish, He Doesn't Like It”: Paddy Pimblett on Luke Riley's Decision Win at UFC Riyadh - MMA Sucka",
-   "summary": "“If He Doesn't Get a Finish, He Doesn't Like It”: Paddy Pimblett on Luke Riley's Decision Win at UFC Riyadh MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmU4Tmt6RkstT2xwcGNnYmdwS1VpQWc0VFVoaTBxanRFLXo2cno4QVBMRENPdG1uSGYxY2tCdHNSUm5yTXdpb3NGMm9QdUtwc290TXF5TXVOTTh4Rk04V19NUDg1elNOcno2dld0Q2l5MDVOQmhZa2lqX21HYy0tSXZGcDk0a29YUUxPamRzT21ZaUFGN2dtWmZRVTJPWEFfRko1Sm1PRE5maDlPRGU1MW1KV1pSWXAwQThiYWp4TGRRa1l1dVE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796582791
-  },
-  {
-   "id": "ccc8e16dfd2bf191",
-   "title": "Ian Machado Garry Calls Out Shavkat Rakhmonov for Rematch in Kazakhstan After UFC Riyadh Win - MMA Sucka",
-   "summary": "Ian Machado Garry Calls Out Shavkat Rakhmonov for Rematch in Kazakhstan After UFC Riyadh Win MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQzRZQUprSzl4QzRWN19Vc1JtcG03R0E0QjN0T3ctdFJQMU1Fa2hwM3RZSlFGLW5YSzhrSmRoWDZuTUh3eWNrS21yWW1hZE10dW9wcWxUejJFQ2lFcG4xblNKWlFhODFfanV1QkxJVUQ5OWUwWGVjRi1RRGlyYlNXNmdRVTZyZklTeU5oNlZfS19ha3owWFYwMER4T3BUeHlOV1JCamE0NXA1UG5fMW0xVzlxanlLWVlwNy04?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796582687
-  },
-  {
-   "id": "532c52a930a4f3df",
-   "title": "“I'm Sick of This Division”: Ian Machado Garry Slams Welterweight Inactivity and Eyes Quick UFC Return - MMA Sucka",
-   "summary": "“I'm Sick of This Division”: Ian Machado Garry Slams Welterweight Inactivity and Eyes Quick UFC Return MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1VpdVl2TUF0RGNfZVgtdTBUbF9ENHhTOFBvS3ZNVldWZlhreGE4YkxtYU9vczBTOTROZDNPQ0poakRYTlBHaFJJT01Cam5vaU5rejE2a1EtTllnZGJkMVBaUExfZy1iSjJLX00tRTBKMEY1b29ha2ZZV3FIUHpxdk1JYnpqUTlwUlp6U0o5MXJGaWlYaFZENWNOM1JFTXlWcEc3Q3ZGLXRaRF9zbHhQTlN6dUdzZFp2MDliRVZFTEszQQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796582192
-  },
-  {
-   "id": "3593f121b9c98be5",
-   "title": "Ian Machado Garry blasts ‘sensitive’ welterweights who refuse to fight him amid emphatic UFC Saudi Arabia win",
-   "summary": "Who's Talking Now?",
-   "link": "https://www.bjpenn.com/mma-news/ufc/ian-machado-garry-blasts-sensitive-welterweights-who-refuse-to-fight-him-amid-emphatic-ufc-saudi-arabia-win/?utm_source=rss&utm_medium=rss&utm_campaign=ian-machado-garry-blasts-sensitive-welterweights-who-refuse-to-fight-him-amid-emphatic-ufc-saudi-arabia-win",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1796581905
-  },
-  {
-   "id": "5d0bcdc9e4ed5618",
-   "title": "Ian Machado Garry Invites Wife and Son to UFC Press Conference After Emotional Victory - MMA Sucka",
-   "summary": "Ian Machado Garry Invites Wife and Son to UFC Press Conference After Emotional Victory MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2kwVEdmVHNwSUN4YVFBTEd2RGk4SldwanhlRFNHQm5HQUhiM0paOUtCN2dLZjlnelhWdV9Td2VJNGZ5UHVJbDBSVWdOcFBNZTRwOUlqVlFwMFNsd1ZOanl0RUVKSG5HM2lxLUpGdXNVNmtKOW5xUXpZSFB1cVlmV1Q4dmx3NWZnc0dkS25XZ0hra24wQlZuczRhQ1BhaUF0U3U0TnVtNVF5NjdUbVhtNXdWVQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796581887
-  },
-  {
-   "id": "39c65fa85f53031f",
-   "title": "5 Pure Fun Israel Adesanya Fight Ideas After UFC Saudi Arabia Loss, Including Versus Mike Perry",
-   "summary": "The toughest part about being a UFC fan is watching one’s heroes slowly decline. Long-time supporters of middleweight legend Israel […]",
-   "link": "https://sports.yahoo.com/mma/articles/5-pure-fun-israel-adesanya-182657309.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796581617
-  },
-  {
-   "id": "74336177429ef758",
-   "title": "UFC Vet Says Amosov \"Didn't Get Exposed\" by Ian Garry - MMA Sucka",
-   "summary": "UFC Vet Says Amosov \"Didn't Get Exposed\" by Ian Garry MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVUJuc043SFMwUDNHcjhvb1hDZUY3UzA2V2ZuMTY4MTJGb2pqZnhTNUs2Z0wyTE1IbndEZEt4Z3B6dEpxRThoVWxVSlhBMzQxOHU3SmlKRlpud0dZSThfaWI0WE1ZZEM5aE5IUGc4YTNNVzNSN21yTlllZTBxMnhUQTBwUWlDTlhlSmMzLTllQnl5bnFXRUJRSkpHZkxoemdkQ0E?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796581608
-  },
-  {
-   "id": "d5e366d9596abb90",
-   "title": "UFC Saudi Arabia Highlights: Israel Adesanya vs Roman Kopylov - BVM Sports",
-   "summary": "UFC Saudi Arabia Highlights: Israel Adesanya vs Roman Kopylov BVM Sports",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVE5waGpOTERmTjdZNEVuYmE3RUQ3V1dJY0Q2VzRwb0Q5ejBrYWJwWmpDbjc0cEVnaEF4UVY4em1iRkZrMzJ1dVhJUUE5MUxiQUp1XzBiYU1zQzNuOENNaGVyNGpPQWNxLVIwcEo4NzczMVNySVQ1dDZoYmQwcWdOYUxMMlRRVklYbldvN0JLNEp2c2xPcXFkSG5B?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796581598
-  },
-  {
-   "id": "21022bf307abfb71",
-   "title": "UFC Flyweight Champion Joshua Van Honored with Own Day - MMA Sucka",
-   "summary": "UFC Flyweight Champion Joshua Van Honored with Own Day MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMi0yY3NURDFzMUl6RmFnU2gwb0JVZzc3NkdQVzY4TmxReUxOZmJTaERUZl9JNUh2cVI1cDlVNjJiZ0FDcW8yZ1d3THliWHdMcFFpMjJDaTdjaUFPcENlSlZVME1GSklnd0x6ZE95dkVtTnhzdmdMbDJzMFY0NXFOUnVmdlV5OXZUTFZDRVRYcTlIdHNUekl1SUdmY0ZLVnRiblFXdWxybzdQNUY1WktKSmpfaXVoMFU?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796580684
-  },
-  {
-   "id": "29b9a59031ffda11",
-   "title": "UFC Fight Night 295 post-event facts: Ian Machado Garry breaks Conor McGregor record",
-   "summary": "Ian Machado Garry is now the winningest Irish fighter in octagon history after his UFC Saudi Arabia win.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-fight-night-295-post-180100171.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796580060
-  },
-  {
-   "id": "56be9e59793a9cec",
-   "title": "Totally safe! 10 minute tape delay added to UFC Saudi Arabia ‘in case something happens’",
-   "summary": "Sports bettors looking to indulge in a little live wagering during Saturday afternoon’s UFC Saudi Arabia event were not happy after real time odds were shut down for the event due to a 10 minute tape delay. The reason for that delay? The potential of a cruise missile or drone at…",
-   "link": "https://www.mmamania.com/ufc-news/490433/totally-safe-10-minute-tape-delay-added-to-ufc-saudi-arabia-in-case-something-happens",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796580000
-  },
-  {
-   "id": "d87e00f1abaddb47",
-   "title": "After shutting down Israel Adesanya, Roman Kopylov hopes to fight for UFC gold in 2027: “The idea is to get closer to the dream”",
-   "summary": "Road to Gold",
-   "link": "https://www.bjpenn.com/mma-news/ufc/after-shutting-down-israel-adesanya-roman-kopylov-hopes-to-fight-for-ufc-gold-in-2027-the-idea-is-to-get-closer-to-the-dream/?utm_source=rss&utm_medium=rss&utm_campaign=after-shutting-down-israel-adesanya-roman-kopylov-hopes-to-fight-for-ufc-gold-in-2027-the-idea-is-to-get-closer-to-the-dream",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1796579285
-  },
-  {
-   "id": "28919bad478abb81",
-   "title": "UFC Saudi Arabia Highlights: Ian Machado Garry vs Yaroslav Amosov - Yahoo Sports",
-   "summary": "UFC Saudi Arabia Highlights: Ian Machado Garry vs Yaroslav Amosov Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd29hTGRweU9MVnlVeEpWWlRJQVQxOEl6LVpVazJEc2NKTEJWbEdFTHpRUjBHRXdFclZGRFJwZmxJc3AyX3h6amtib21TdGRab1JKSWpNNWR3NllQUXZQZzZTZ0NsLTRRN2VtTGFVdzh3OWU4TjhLZHlUVkQ2eHdQSXI0c3RWSUoyb3RPTw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796578548
-  },
-  {
-   "id": "cd9baabedfdd4525",
-   "title": "Marc-Andre Barriault - UFC.com",
-   "summary": "Marc-Andre Barriault UFC.com",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FanNiOWo2Ul9UVEJlbmV3NktwUjdYUzVZTjYtRE4yRG5fQllJX2tmY0lBYkdfcFVxUm1XS0RsR3RXa1MyenZ5cHo3dy04UWRkRW5Ram5PdzBtQkh1?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796577559
-  },
-  {
-   "id": "c17f8e854d1bf6d7",
-   "title": "Israel Adesanya doesn’t regret camp change amid fifth straight loss at UFC Saudi Arabia: “I had the right people in my corner”",
-   "summary": "No Regrets",
-   "link": "https://www.bjpenn.com/mma-news/ufc/israel-adesanya-doesnt-regret-camp-change-amid-fifth-straight-loss-at-ufc-saudi-arabia-i-had-the-right-people-in-my-corner/?utm_source=rss&utm_medium=rss&utm_campaign=israel-adesanya-doesnt-regret-camp-change-amid-fifth-straight-loss-at-ufc-saudi-arabia-i-had-the-right-people-in-my-corner",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1796577382
-  },
-  {
-   "id": "7a0d3cc465142ccd",
-   "title": "Coach: Israel Adesanya ‘re-found the heart of a champion’ in UFC Saudi Arabia loss",
-   "summary": "Israel Adesanya’s coach has come out with a message of support for the struggling fighter less than 24 hours after his 5th loss in a row. Adesanya looked offensively weak and defensively slow during his decision loss to late replacement Roman Kopylov at Saturday’s UFC Fight Nigh…",
-   "link": "https://www.mmamania.com/ufc-news/490429/coach-israel-adesanya-re-found-the-heart-of-a-champion-in-ufc-saudi-arabia-loss",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796576400
-  },
-  {
-   "id": "5cd1a82ba1ffc1e7",
-   "title": "What's Next For Ian Machado Garry after UFC Saudi Arabia? - MMA Sucka",
-   "summary": "What's Next For Ian Machado Garry after UFC Saudi Arabia? MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBWFpiSm1ROTYxZUZTTUJJZFQweFE2NDlMVW1VRG5vaFJ0VFU5VnpZRkFlLUhSMmJpLUJocmZFRmk2YllEYjBDb3lNaW0ybk5VQ1ZZTmZJZ292bC1TZGJaSFppT1g3WEZTRHlyNTk1TQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796574683
-  },
-  {
-   "id": "e1a296182b584d09",
-   "title": "Marwan Rahiki recounts hellacious UFC contract KO that took Dana White out of seat - Yahoo Sports",
-   "summary": "Marwan Rahiki recounts hellacious UFC contract KO that took Dana White out of seat Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREhDdG5uTlkwaVY2NUVYczFxM2tISy1oNkFodFFoeDhfZkRfc1UtTEtrdVhJNXM2dFBLSERLME5vZGpDQWExTTJOdVhUcExPLWlPT3RRbkRZcW40Z0JzcVhsc3h5RWtoV3F1eW45TTVZaW55SHlwRnNnanRla0VObTVxaWwxWENEV0tyNURtbnl1TnB6eDFoUWdEbmY?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796574019
-  },
-  {
-   "id": "f3e9bba8c874b0db",
-   "title": "Israel Adesanya issues statement following fifth consecutive UFC loss",
-   "summary": "Former champion Israel Adesanya reacts to his loss to Roman Kolpylov at Saturday's UFC Saudi Arabia.",
-   "link": "https://sports.yahoo.com/mma/articles/israel-adesanya-issues-statement-following-161900870.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796573940
-  },
-  {
-   "id": "b205a06bc0663b57",
-   "title": "Josh Hokit makes peace with Alex Pereira until after UFC 335 but promises ‘I’m going to take everything from him’",
-   "summary": "Josh Hokit isn’t done with Alex Pereira but he’ll call a peace treaty long enough to allow the Brazilian to focus on his upcoming fight against Sergei Pavlovich at UFC 335. The always outspoken heavyweight took to social media to match Pereira’s energy when it comes to their riv…",
-   "link": "https://www.mmafighting.com/ufc/524641/josh-hokit-makes-peace-with-alex-pereira-until-after-ufc-335-but-promises-im-going-to-take-everything-from-him",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1796572800
-  },
-  {
-   "id": "31c3dfd3bc73e25f",
-   "title": "MMA Junkie Radio #3724: Andrei Arlovski interview, UFC Saudi Arabia, more",
-   "summary": "Check out the latest episode of MMA Junkie Radio with \"Gorgeous\" George and \"Goze.\"",
-   "link": "https://sports.yahoo.com/mma/articles/mma-junkie-radio-3724-andrei-155807288.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796572687
-  },
-  {
-   "id": "1e978688a4c35695",
-   "title": "Israel Adesanya Hasn't Won Since 2023 — and the Man He Beat Fights at UFC 335",
-   "summary": "Israel Adesanya has lost five straight fights since defeating Alex Pereira, who returns to the Octagon against Sergei Pavlovich at UFC 335.",
-   "link": "https://sports.yahoo.com/mma/articles/israel-adesanya-hasnt-won-since-153609418.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796571369
-  },
-  {
-   "id": "cbf08cf03fcdb406",
-   "title": "Israel Adesanya breaks silence after fifth straight UFC loss: Injury revealed as retirement questions intensify - MyMMANews",
-   "summary": "Israel Adesanya breaks silence after fifth straight UFC loss: Injury revealed as retirement questions intensify MyMMANews",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbm5EZEp3cnA1R2NqdnV0VE5XVGc1bWJ1WHg3WVhhNWdiU01DWE9qLTNpQnBmdGlZWmhsNXJUR3ZQMFItSFRGWmVsdzJCc3FmNGg2WGV0V2hHaV9QcE9FN002NkdtT2w1SGljdWUzWWhBaDJKVFBYY29JTXYzVUI4U08telZPdmpLM09CZVNpdFJjTFhOMUkyd0ExbUVMU05NUEhQRGV4cUlmdlBFRDVjeDhZdkFjOC00VWxVcnpGeF9kRFdscEpyNUhQbzBmQQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796571007
-  },
-  {
-   "id": "035afb15bb00c827",
-   "title": "UFC Saudi Arabia, The Morning After: Eugene Bareman vindicated by Israel Adesanya’s accelerating decline",
-   "summary": "Israel Adesanya looked awful at UFC Saudi Arabia in a way that cannot be easily explained away. How much can we blame his performance on the short-notice opponent swap? I don’t give that idea much credence. Adesanya — the incredibly experienced kickboxer — went from facing Shara…",
-   "link": "https://www.mmamania.com/ufc-results/490327/ufc-saudi-arabia-the-morning-after-eugene-bareman-vindicated-by-israel-adesanyas-accelerating-decline",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796571000
-  },
-  {
-   "id": "6f0ac471a5d498c7",
-   "title": "Mairon Santos: 'I am the biggest prospect in the UFC' - MMA Junkie",
-   "summary": "Mairon Santos: 'I am the biggest prospect in the UFC' MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamtRTE82R00xNmRnZWdZdUFzRlRqQWI1UVlxLVJDV0xNQzA1b05panNXOGdtbzFLSnViejdjd3ROOW1uSkNMbDdQVktxZXk1WGF5TklPa1AtUzRiOGhGd1ZxcVFlYmU4ZU8tQ3p0Z2VENU1ndnN1X3hqRGJENnBlWm9FbGFyNWRBdDhQcFFnWXYzNXFoQWtjZzlsUHZMTE9DeHdWbDdVWVhaWEtTbTZtUGxsb1NRZ21WZVplNk56M3FOdGtoT0djUUln?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796571000
-  },
-  {
-   "id": "ebc198f73fd13379",
-   "title": "Ian Machado Garry expected Yaroslav Amosov to try and ‘smother’ him: ‘On the feet, I’m untouchable’",
-   "summary": "Ian Machado Garry returned to the win column at UFC Saudi Arabia on Saturday afternoon, surviving a wrestling onslaught from Yaroslav Amosov before burying the tough Ukrainian fighter with body shots in the fourth round. Garry was ahead on two of the judges’ scorecards heading i…",
-   "link": "https://www.mmamania.com/ufc-news/490421/ian-machado-garry-expected-yaroslav-amosov-to-try-and-smother-him-on-the-feet-im-untouchable",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796570327
-  },
-  {
-   "id": "82e43c33ff574c49",
-   "title": "Mick Maynard's Shoes: What's next for Israel Adesanya after UFC Saudi Arabia loss? - MMA Junkie",
-   "summary": "Mick Maynard's Shoes: What's next for Israel Adesanya after UFC Saudi Arabia loss? MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTVVQld0UXF1NG4xNzZNcHgtMVRrVWVqZWtHNkx4Y2t1OXFqQXlEbmhjcXFyQUs4djdvTl9vYVR6NjBaMHdDcVVBVkFxb2ZDQmxEbTlrNS15WTZnSlliWHFybWduNkt5QnVXNVBOYTEweUF4WVo2SXdGdTA2TW1kbF9fMkhBZnZSZkxFSkZjNWp3aFRlM29QcElxUDBLRDhRN3pmd1dBZVFNWXB3MnZ1UTFra3FVNTkxUmxKY2U3V0NkZllrcEJjYlE2cnRNMzZuaEVaV0RJMEdlY0F6bHc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796568000
-  },
-  {
-   "id": "f0c2de1c6b618147",
-   "title": "Kenny Florian cites MAJOR error Israel Adesanya makes, \"blueprint\" to beat the UFC legend - MMA Sucka",
-   "summary": "Kenny Florian cites MAJOR error Israel Adesanya makes, \"blueprint\" to beat the UFC legend MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkdBY3ljUlpKYWpSdkhiNFdCczRDby03ckowV2lkMXJfZUxpRTNlMkZfVjlwVUFuM2FmR1VjcFhrUU85QTN0YTlDc1llbjB3OUZDTDREU20weHBJMVlLNXJhUUwzdVRlZ0hfME90TEhGdzlGVVdxYXZpSC1rUmR5TTR1YVZ5dmVQdEFySFlzanRINDdYZ3pwQkZUcGFybmNJSlFxb0pUYy1yTFA2N1E4a1pKcw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796567793
-  },
-  {
-   "id": "f3a921dd34c8123f",
-   "title": "Fall River MMA fighter to take 3 fight win streak against UFC vet who has fought for title - Fall River Reporter",
-   "summary": "Fall River MMA fighter to take 3 fight win streak against UFC vet who has fought for title Fall River Reporter",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVlduS3NRcTBKbTdTWTVGenV6cVpWZFA3MlhnTFAtUlZzYzE3SGJ4WWgxS2xTV1c2VEhxTmJ4NDV3STdKdlFUNVFmd2hmSnktRndrUHNLekV4MHd0UGQ1aTFOa182d2MyeF9kdXFFMndNRDhsZURBc3JKRXBPbXBYSkNNLXp3VTdnbHppRkgtRkJ3eUZpYkh6VlprRUgwMk9MUnpwbU1JRHpLUjVOQkpFRGJGRUtYd2xEU0VFR2dR?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796565774
-  },
-  {
-   "id": "d851d5ff2da32abb",
-   "title": "‘I broke my foot’: Israel Adesanya releases first statement after losing fifth straight fight at UFC Saudi Arabia",
-   "summary": "Israel Adesanya’s losing streak extended to an eye-opening five fights in the main event of UFC Saudi Arabia, but “The Last Stylebender” says an injury suffered in the loss played a pivotal part. Adesanya was defeated by Roman Kopylov in the headliner of Saturday’s Fight Night c…",
-   "link": "https://www.mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1796565600
-  },
-  {
-   "id": "be11a844b0546e15",
-   "title": "Video: Every UFC Saudi Arabia finish, including late KOTY contender - MMA Junkie",
-   "summary": "Video: Every UFC Saudi Arabia finish, including late KOTY contender MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQXzVaenp1U2NxYXlMS1hrRktGY1lkWUhnTjlHUDJrU3Npczg5UmFoVnR6T1JTclBBckRlam92OVgxMGlaYnF3SktiSkpTRkhZNThPZ3lsNW5tbDNEY2NSeFNKenpJWVVBM1MwTllUNnV1QTJFOGs3QXdLVmpONFhkUURLNmZBZnotX3JNWVRrSEdIREN5SlpZeURZZkcxeHpsN3lOa1pkcUxuWFU?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796565000
-  },
-  {
-   "id": "624a06476d5d20fd",
-   "title": "MMA World Reacts to Israel Adesanya's Disappointing Loss to Roman Kopylov at UFC Saudi Arabia - NY Fights",
-   "summary": "MMA World Reacts to Israel Adesanya's Disappointing Loss to Roman Kopylov at UFC Saudi Arabia NY Fights",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6SnRBR0x4RkRGWEM3VWFqM3RPZVFJbHVybEowQU1Db0NRSHhSa2NTNzRqWDNiTjZBd01Ld2VLQzE4ZHA5emV0TTRBM21YRXZ6SjV6Z1FYMnN2VXcxSnVCWTk1MEphb3pmSHgxWUV1eFBSVURpV0NONkZR?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796562702
-  },
-  {
-   "id": "e85c3ceb32eb4b5c",
-   "title": "UFC Fight Night 295 Promotional Guidelines Compliance pay: Ion Cutelaba alone in $21,000 tier - MMA Junkie",
-   "summary": "UFC Fight Night 295 Promotional Guidelines Compliance pay: Ion Cutelaba alone in $21,000 tier MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNckZWWmdhWFBYTl9zazNqSFlCODhNN29kRkRGZ0F5NWh5X1VGSk9fOUxrSVNXSU1aVGI4LW1vREFYS2JNdUFFRHVHXzlNY3Y1VUZ3V2RhWFFKaDZyaHNTNGFINlVnSFhMdG5MMjBYMmpWRWVhSUVJV2ZSLWFqX1lETnA2MGlzUXQzd1plaEE5Vnp1WnJ5dEI3WjFCdERwbWRTcWlJY3pmeldzeC1nTkc2cTF1UGRINXdDWjdPSElNNnNsdDBkME8xZHRXdWtLSllITnB2OURtZC1yeEg3Z2c?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796562060
-  },
-  {
-   "id": "a67db4e8d2a2af7a",
-   "title": "‘Anyone, anywhere, anytime’: Ian Machado Garry is ready to take on all comers after UFC Saudi Arabia win",
-   "summary": "Ian Machado Garry has no interest in sitting on his ranking. On Saturday night, Garry made his successful return to the octagon, stopping Yaroslav Amosov in the fourth round of their co-main event fight at UFC Saudi Arabia. It’s Garry’s first stoppage win since 2023, but despite…",
-   "link": "https://www.mmafighting.com/ufc/524742/anyone-anywhere-anytime-ian-machado-garry-is-ready-to-take-on-all-comes-after-ufc-saudi-arabia-win",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1796562000
-  },
-  {
-   "id": "bd08101df8dc47aa",
-   "title": "Move over, Christmas! UFC Flyweight champion Joshua Van gets his own day in Houston",
-   "summary": "Cancel your plans, fire up the barbecue and prepare the parade route because today belongs to Joshua Van. Well, in Harris County, Texas, anyway. Harris County Judge Lina Hidalgo signed a proclamation officially declaring Dec. 6 “Joshua Van Day,” giving Ultimate Fighting Champion…",
-   "link": "https://www.mmamania.com/latest-news/490380/move-over-christmas-ufc-flyweight-champion-joshua-van-gets-his-own-day-in-houston",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796562000
-  },
-  {
-   "id": "acaf9386e094e238",
-   "title": "Charles Oliveira Still Headlines UFC 335 After A Last-Minute Procedure. The Fight Is Still On - Yahoo Sports",
-   "summary": "Charles Oliveira Still Headlines UFC 335 After A Last-Minute Procedure. The Fight Is Still On Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0l4dS12aWFSSjV2T1VXRkdPRWM5V2dCWl9wcUJjNkFzd1FlUXByN1pQcTBVOHpOTEdJYWxiWEljWlJUZ3RPSHo4ZDRqRWlWSUE3NVFZS0M2bUJwVkc4Z1ZvUUt1dmpUenYzbUh2Vk9uaFROaXUwUEtvekNzaWtfNUktNlRCaUZfaHJ2LXRSUXc0UlE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796562000
-  },
-  {
-   "id": "d9f149e66280165d",
-   "title": "UFC 335 Date, Time and How to Watch After Oliveira Procedure - Forbes",
-   "summary": "UFC 335 Date, Time and How to Watch After Oliveira Procedure Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWhaTEt2Q2pVWk9oekpqYmMyM2NzV0hpbXpCNFY0a3BycG1ETkllT2M4d1VGZUVTMFhTa19LY2lqX3lyaWNqN3VjeGJBY081VWZoU0pmWGtYbG1Yem9PZEZjV2xaaFd6TnlXaXNPVGFfX2xBQnZ5M3M3T2VmS0NVWlNfcFQ0WVdvN21NSUY4X0p4QktPU3RWeW1sRG01cG1ERHUzRHFuTlNYNFpzRWRic3kwNXpDek85YVhsUkNlb3pLVHpKRHEyYWRpbFI5SDdmTmFhQXByd0RucTdYM3V3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796562000
-  },
-  {
-   "id": "d0a3f6b32e6595ea",
-   "title": "UFC Saudi Arabia results: Biggest winners, loser from ‘Adesanya vs. Kopylov’",
-   "summary": "UFC Saudi Arabia went down yesterday (Sat., Dec. 5, 2016) inside The Venue in Riyadh, Saudi Arabia, which saw Roman Kopylov defeat former Ultimate Fighting Championship (UFC) Middleweight champion, Israel Adesanya, via unanimous decision (recap here). In the co-main event, Ian G…",
-   "link": "https://www.mmamania.com/ufc-results/490239/ufc-saudi-arabia-results-biggest-winners-loser-from-adesanya-vs-kopylov",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796558400
-  },
-  {
-   "id": "0fdc826dbb71a68a",
-   "title": "Biggest Winners, Loser From UFC Saudi Arabia",
-   "summary": "UFC Saudi Arabia went down yesterday (Sat., Dec. 5, 2016) inside The Venue in Riyadh, Saudi Arabia, which saw Roman Kopylov defeat former Ultimate Fighting Championship (UFC) Middleweight champion, Israel Adesanya, via unanimous decision (recap here). In the co-main event, Ian G…",
-   "link": "https://sports.yahoo.com/mma/articles/biggest-winners-loser-ufc-saudi-120000330.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796558400
-  },
-  {
-   "id": "8aadf2be50ac825b",
-   "title": "‘Disheartened’ Israel Adesanya reveals foot injury after UFC Saudi Arabia loss — ‘I kept throwing it’",
-   "summary": "“The Last Stylebender” fought through pain. Former two-time Ultimate Fighting Championship (UFC) Middleweight champion Israel Adesanya says he hurt his foot early in his unanimous decision loss to Roman Kopylov in the UFC Saudi Arabia main event on Sat., Dec. 5, 2026, inside The…",
-   "link": "https://www.mmamania.com/ufc-results/490369/disheartened-israel-adesanya-reveals-foot-injury-after-ufc-saudi-arabia-loss-i-kept-throwing-it",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796554800
-  },
-  {
-   "id": "1eeaa3790f798e2f",
-   "title": "Roman Kopylov Issues Statement After UFC Saudi Arabia Win - heavy.com",
-   "summary": "Roman Kopylov Issues Statement After UFC Saudi Arabia Win heavy.com",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wQWFieVc2MTBXY0lyczlhc0xCSHAySlk2STNBc0xZemFhZmRPaVNLRGlhRVVYc1JtdVRONFd1TWhya0x2YjJKN0s4VVdhaUs3dTlUb0xTaUdwNnV0TjV5cEs3M2RyX0gya3BmUzRlRDZ6LXA0U0dEenhydG5wdw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796554310
-  },
-  {
-   "id": "9f065efa45f66f5b",
-   "title": "Israel Adesanya Issues Statement Following UFC Saudi Arabia - Heavy.com",
-   "summary": "Israel Adesanya Issues Statement Following UFC Saudi Arabia Heavy.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOajlfX2U4UG8zcTlTN25tZTBzcnJTUEwwbDVndkQxejZIRnRaSzVUektyWU9YTzYzN0FrellYOWJCLTNIa0NBaUxlR0tScGRoYXB4Q0ZVX3ZSQUlob3VTRE8wRjZCRWkwclBjVGdaWjc4YlZTU2I1azVxakdOOUlTcg?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796552604
-  },
-  {
-   "id": "6082aa247e0772c1",
-   "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night - Al Jazeera",
-   "summary": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2YzbzVWbmkzVVZ0b1lKbjRyOXZqcnlSQXpiQVZmMTRmcTNaTGp3c2JfTUh4YklUNE5VdzNwN0Vsd0xtR0xhaG9nUmtJSHlWdk9ScUpDc21DQ1RmXzNsOTYxOFZ4WEpISnFraUxhZ3FsNTlBVHBHa3QyR0dvN3EtN2h4ZGV6Z3BhXzg0RVdCT0h1Q2hZOFcwajEwcGdHSmMybDRlb2IyamsyTVpZQWQ40gG0AUFVX3lxTE0wMUdlNU1IZXFJV1dscm1OemREcjU3WDFJX0gwWkd5QTZ1Q1RJaC1jbTk4UzhrcWpFcXJ4QkRkQ3A3b1dIb2VtSUo5eU8yM21GYTFhMGhIN3prZjZBZGVEalhLVjZFZUlxTWVrTHdLeGczaFRRTG9rS0xDVXBCSDd5ek1nUlMtOXhpdUhDd1AtWjlzeTJ6Y2oyelVhMVFieTIyMjZqLU1xZ0xfVDA5em9qWU9lTQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796551067
-  },
-  {
-   "id": "433f8142e364dad7",
-   "title": "UFC Saudi Arabia bonuses: Kopylov cashes in with main event win - Yahoo Sports",
-   "summary": "UFC Saudi Arabia bonuses: Kopylov cashes in with main event win Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPekY1S0pkZ2hLRVlVb3JFMXFkdHVkS0hnN2thR1dlUzFPZXpUN3hrbzUwblFXMlB3eVppLVZIWFBJUURlNjB5YkZIM0U0dWZzZ2xqWnVaa09nMHR4eXU5aHYwdW1JdHI5aUZ6WGJGQUNtVHJOeWJpMDhaaGt6NXViQXZveENpUWdWNWxQcHRR?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796547772
-  },
-  {
-   "id": "0c40136a6ebb9e16",
-   "title": "\"Forever a Legend\": Dillon Danis Defends Israel Adesanya Following UFC Riyadh Defeat - MMA Sucka",
-   "summary": "\"Forever a Legend\": Dillon Danis Defends Israel Adesanya Following UFC Riyadh Defeat MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkhZaTctLURtZGpJQU5wcUVVQzAxT0dheFJOT1EwdV9qMHJ1WkJ5MnZseExHc1daVWVpaVVadEp1TkoySTduZXpaSmxROVdJS25KdDYtZi12eDRmTTJmN2tTNFNsb2JkcUVDbGtZOVB2Q2VXMzVTdnFkaHJudHJUdF9tRkhrb1NVV0UxOHhrNDJWZm5EY3VLZm9HQk9tV3hOUHg0cW9YZGltZnox?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796547383
-  },
-  {
-   "id": "e424a96ad5e041e1",
-   "title": "Roman Kopylov Passes Crucial Test in UFC Riyadh Main Event - MMA Sucka",
-   "summary": "Roman Kopylov Passes Crucial Test in UFC Riyadh Main Event MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SNTFIX21ORUpoMGVhQ2o5UUFPVXV6U1RGOGVvMVV6anBEOFBuWW0wVF90UlZJdXZleGQwM3RSZ0t2X0RuazRDTXJnSWVlN1BvSzh6SEs4TzBPMWNoek1lOW40dm5mLWNNb1R0UFlYTnYtTmRiR0lXUQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796547081
-  },
-  {
-   "id": "a3849a030ee0c341",
-   "title": "Israel Adesanya reveals the injury he suffered in Roman Kopylov fight, thanks corner at UFC Saudi Arabia - MMA Sucka",
-   "summary": "Israel Adesanya reveals the injury he suffered in Roman Kopylov fight, thanks corner at UFC Saudi Arabia MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYlhjTVJ1Ynpwdm04eGdBT1NjSUVwOUUwQkp1cnN4dUdQOEUtdVBISmxmSFo3LWlRLUNyOWZwUmpwMm1WS0kwdk9FUVVVQ2lKNnNrSVJUUGJnNlRvWEJ3bU1sZVJ4bkFTX0RzWjM0UXpzeHpzLVQxRlJxMldPOFF6c2NIczdkblNlQkJsTS1RV2dfcVlJVHpmQUFvZmhGa2RGZ0pOa0dMRmc5TmFPRW9Ca2NSVXgwMGI3WHNfM2tUVnFzZ1Rjamc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796545583
-  },
-  {
-   "id": "3b86574caa1b2dbb",
-   "title": "UFC Analyst Shares Bold Claim About Israel Adesanya - MMA Sucka",
-   "summary": "UFC Analyst Shares Bold Claim About Israel Adesanya MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWk1qQXlkSWZYUzJ4ZWFyMVo4YU53bHE2U25hakxFcDFDdDZFUkdtYXdtZlViMFdvTVBmeGNTTXBURk55cm1rRldPTFRXeFFfQTlkdmJ1UjJwOGtkeElKTDJiYzJodkhkZXZWM09XMG5xX0x3aEFEMDlQaW12cXpUOXJpN1E2YWswY3hYanhjU3VUMGd4SVhxcW9kWGJOeUJC?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796544380
-  },
-  {
-   "id": "c5b7499322be073e",
-   "title": "UFC Saudi Arabia results: Sooo … About last night | Adesanya vs. Kopylov",
-   "summary": "Last night (Sat., Dec. 5, 2026), Ultimate Fighting Championship (UFC) ventured forth to The Venue in Riyadh, Saudi Arabia, for UFC Saudi Arabia. The card featured some shakeups — including a last-second main event swap — yet didn’t come out the other side any worse for wear. Ato…",
-   "link": "https://www.mmamania.com/ufc-results/490076/ufc-saudi-arabia-results-sooo-about-last-night-adesanya-vs-kopylov",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796544000
-  },
-  {
-   "id": "14b3c436fd4d4ae3",
-   "title": "Ian Garry Shines on Short Notice to Hand Yaroslav Amosov Second Career Loss at UFC Saudi Arabia - Yahoo Sports",
-   "summary": "Ian Garry Shines on Short Notice to Hand Yaroslav Amosov Second Career Loss at UFC Saudi Arabia Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazhaVVdVNlA1VmQxQlpxa1JWRXlfb1ZoWkJXMlFxUnNRZ2tXTnFKUnFDSU1wWUVtazJkSGhVSHMtc3k0bG5aT1dXT1ZlYXRURko5Y215VzYyM0cwcThmS0JFcjJzSGNOY3p2WUxVdGxyMlpvaFpWd0xCZVZjZXhRV1UzOFFCdE4zWWc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796542920
-  },
-  {
-   "id": "436f678a219885c1",
-   "title": "UFC's Mateusz Rebecki Taken to Hospital for Precautionary Evaluation After UFC Saudi Arabia - RG.org",
-   "summary": "UFC's Mateusz Rebecki Taken to Hospital for Precautionary Evaluation After UFC Saudi Arabia RG.org",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1pZdjlMLVY1VFUwWUFtaDJfUkhzcWlpWWxsZnQtUmRPREQyZzk3emVhQ2p0S1ZuSTlPNWQta284dG8wcnRRUENXc0gtSEZTUWpla0lYNzU1NGJtelJBMkE4WnZBMGR1TVhFODlQM1l6T3A0WGR0ajA5d1hESWZxb0lDRUxIYmhDRU9PMGdJWTE3UlA4akdyZXRaXzk?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796542201
-  },
-  {
-   "id": "bdc3005953d8fa87",
-   "title": "Israel Adesanya issues first statement after suffering 5th straight loss at UFC Saudi Arabia - Yahoo Sports",
-   "summary": "Israel Adesanya issues first statement after suffering 5th straight loss at UFC Saudi Arabia Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXN3OWVNbHMxazRZTElfU2lXR0dFWl9BVlZUNHpLam1Obmg2T1Jhd0N6ckhBT25SclZCaVgxdjJPOFMxQlV1U3pJTlpjTWZTcG4xUTBxZnl6RnNzZmd3S3ptdTNidS1adkJEVjRoREFMLUlWYXdNdVc4Q3RqTnZkeS1WUjEwS0RFak5yRWJYQWxueUhkWWdfMWNpRS1WaUFpOVBFa1FDT1A2bEQ2RFgzdkxoZmpzU3RGb0Y5S1huLWJLd204VkM2ZUJicXVaM1Vkc1F0bXFPbWt4RHBD?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796541360
-  },
-  {
-   "id": "5fa9790f5baa5194",
-   "title": "“This Is My House, Not Yours”: Mairon Santos Calls Out Renato Moicano After UFC Riyadh Win - MMA Sucka",
-   "summary": "“This Is My House, Not Yours”: Mairon Santos Calls Out Renato Moicano After UFC Riyadh Win MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0lYeFl3dW5rdWxqQnVEelZCUmRaVjdQbU05TTg0bGtwbG1WMjdsX2x6dE9KM2xESzRCSUhYb002UVF1dUhuUkh5Mm1UaTE3OC11Rk11dUh3MmRiV0NTeFpLUzIwZlQxOU03R3oyYVhUYTJlWERxbGU2SHF1US1DZ1J2M0R1Q3FkQWxuekJubFB5Qm1iTlIzMjBYMk5sNlo1RzlrcC1reWZ4T3lMajUxN1dGcw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796540180
-  },
-  {
-   "id": "034421f86bbcae48",
-   "title": "Boxing News: UFC Saudi Arabia Results » December 6, 2026 - FightNews",
-   "summary": "Boxing News: UFC Saudi Arabia Results » December 6, 2026 FightNews",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lUWwyTnJUQ0NoRUpEVVdkamNXQXMxQUlxM1ZrdEpqV0dEeGtOcFRKVlI0cWE4eHlkeWhmS21IWS10Tk9QZklyQjlrY1h5MkNheHFlTWdDM3FkUjZhTUtZcjFHSQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796540096
-  },
-  {
-   "id": "740c5c214ab71f57",
-   "title": "One fighter transported to hospital (again) following UFC Saudi Arabia",
-   "summary": "Better to be safe than sorry … Following UFC Saudi Arabia last night (Sat., Dec. 5, 2026) inside The Venue in Riyadh, Saudi Arabia, promotion officials confirmed to MMAmania.com that one fighter was transported to a local hospital for precautionary evaluation after sustaining da…",
-   "link": "https://www.mmamania.com/ufc-results/490119/one-fighter-transported-to-hospital-again-following-ufc-saudi-arabia",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796536800
-  },
-  {
-   "id": "5ac4d769e2f1be17",
-   "title": "Park Jun-yong Becomes Second Korean UFC Fighter to Reach 10 Wins - 조선일보",
-   "summary": "Park Jun-yong Becomes Second Korean UFC Fighter to Reach 10 Wins 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVZsTEE2ckJabFJJd2xfSHp3anYxXzNFUjRPZmhsMUJhR3RiU0E0QXNkZUJOSS1aT3ZSSFh2NWE0d0E2TEVDZks1cGtiZm5ZWjJYdzV5MnRyZmQ0TUphN3E4dURGcVhYeEZhQVE2UDZZeWNhNW5tb1h3VURYblcxM0tsQlI0UQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796535242
-  },
-  {
-   "id": "c434b3759f98ef50",
-   "title": "Josh Hokit Has a Surprising Response to Alex Pereira’s Call for Peace Before UFC 335 - Yahoo Sports",
-   "summary": "Josh Hokit Has a Surprising Response to Alex Pereira’s Call for Peace Before UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1duVVFVOE1kVVFQU3hkQ2NEWjJYZU5VcElqSDcwdHg2d1pCOUY2NUVPbzh1dU1yQm1PSUNpT1c4eW5MWU03Zl9NeS1sTWRjUXUzTnVTSEFpT0FhaGg1Q3k5bm1IUGRDVUxRVVBMZkJrbFBQaE9NdnBuc2lnS3dUQTZmRjF6dkxCejFRX01EaDEzUQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796534400
-  },
-  {
-   "id": "e63e8e264c082909",
-   "title": "\"UFC On Tape Delay In 2026 Is Absolutely Wild\": Fans Question Paramount+ Broadcast - NDTV Sports",
-   "summary": "\"UFC On Tape Delay In 2026 Is Absolutely Wild\": Fans Question Paramount+ Broadcast NDTV Sports",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUhMSXdDd01ITk9sTmpDNHRjSFU2YlJOb2s4OVN3aWtfWFhYTFh1dWVGYVZYMklTX3lmRzZtbG5YYy1pdWZQcVpSUXpwYUw4T0t0TThKTUc1RmpxUF84X2RydlBPMDZJeVN6RnlOOURrUEJLQ2ZEUjVPRy0tT3FSVi1hdWdRcF9uMUt4ZExiaDNwMDRxTk5KNGNjZ1Bfb01RclpFLTFDa1FnNTZJNEFabHRpVHhiMjZILXc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796533904
-  },
-  {
-   "id": "f675a48168136edc",
-   "title": "UFC forced into 'broadcast delay' for Saudi Arabia event after Riyadh missile strike - Irish Star",
-   "summary": "UFC forced into 'broadcast delay' for Saudi Arabia event after Riyadh missile strike Irish Star",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTVmQ2ttN1pxVWhUTnpkMm5tVC1YelJXM2xQeEIyY0dhMnhnNWtfdzRLOXhNYzhDTko5b2JLNFExOFRLSjlua2JLRnVsQ0RlM3lIWVEwb2hhbnhUTFN0VHRBYV9lSEJYWWNNaGRQZ1I3U3NIc0lFU1ZoUlNTN1ZoSGtZazhNRVp4N3RFdEhoa9IBlAFBVV95cUxPaWZpV3lvQ1RUMklqa1ZBT2VzV1lSX3M4MHItY2s2d09mampNa2V0c0pDdUEtQU1TQmg3VnkydHQ5Nkh3ZGtmcExCZFYycTRwUHpNeUh4NGxEdDVmWTVzaHJtcDhhMWMtY1hXSGRaZUZwVmVvMHlNcFZmVmctWG93NjFiMS1vX0Q3NmJFV3dqcXFvQWVo?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796524860
-  },
-  {
-   "id": "47717c699859be2a",
-   "title": "Ian Machado Garry glad to stick it to 'killer instinct' critics with UFC Saudi Arabia performance - MMA Junkie",
-   "summary": "Ian Machado Garry glad to stick it to 'killer instinct' critics with UFC Saudi Arabia performance MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjVEMURmLXF4NXJra1NxMlhtb0RUSzR0MEJFNkxaRmVNeEFFNGhTR1BtNnlCRG9falBuekJmWi12WDFTWmhsWmVremViWi1SU2JFak9HVUxaczB1NXl3aXBSaV9JMXZPdmFyU2ZmS0p1am9Cd1pwUzdWS3dta1NHS2JyLVZJYVkwdHk0VXJTV0ZNdHJ4NTNlTk82ZHNLaXlZM21UMEJyazliZXZucEdnODFfc1oxLVlNeXB1bzR4Q01sRXNVRDN5bmFqbnFKQlQtR3NQcUY1b0twdE0?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796521020
-  },
-  {
-   "id": "74b0bcf8529418de",
-   "title": "UFC Saudi Arabia Bonuses Revealed Following International Event",
-   "summary": "UFC Saudi Arabia took place on Saturday, December 5, at ANB Arena in Riyadh, Saudi Arabia, with 14 fights on the card. The post UFC Saudi Arabia Bonuses Revealed Following International Event appeared first on HEAVY.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-bonuses-revealed-013428287.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796520868
-  },
-  {
-   "id": "d6434a9cdc996a38",
-   "title": "Bonuses! Mairon Santos banks $100K with massive upset knockout over Akbar Abdullaev | UFC Saudi Arabia",
-   "summary": "Roman Kopylov scored the biggest win of his career earlier today (Sat., Dec. 5, 2026) at UFC Saudi Arabia LIVE on Paramount+ from The Venue in Riyadh, Saudi Arabia, stepping up on three days notice to outlast former UFC middleweight champion Israel Adesanya in the main event. In…",
-   "link": "https://www.mmamania.com/ufc-bonuses-and-awards/489998/official-ufc-saudi-arabia-post-fight-bonus-winners-adesanya-kopylov-santos",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796518800
-  },
-  {
-   "id": "c19081451994ef9e",
-   "title": "Bonuses! Santos Banks $100K With Massive Upset KO",
-   "summary": "Roman Kopylov scored the biggest win of his career earlier today (Sat., Dec. 5, 2026) at UFC Saudi Arabia LIVE on Paramount+ from The Venue in Riyadh, Saudi Arabia, stepping up on three days notice to outlast former UFC middleweight champion Israel Adesanya in the main event. In…",
-   "link": "https://sports.yahoo.com/mma/articles/bonuses-santos-banks-100k-massive-010000452.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796518800
-  },
-  {
-   "id": "adc735d4d0f11ff2",
-   "title": "UFC Saudi Arabia: Magomed Tuchalov Defeats Ion Cutelaba - MMA Sucka",
-   "summary": "UFC Saudi Arabia: Magomed Tuchalov Defeats Ion Cutelaba MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1J3OERraEhkU19jVzVBUDV3dDZOeXloVTQ3RnlBdlhfM19EcVhTbDFVRjdGTkZINkdkRnFYbGpYc3MwVUJpdUdvTU5KdE9BWlExeVQyVDNMeXBQM0o0SzNSTEg4dDdwWEtsUjZfaF9qZkRTNkF1clR5eDhtUW8zamVpalFNWUhlZzk4TWpDNDdJZUwzTlpRaFRYQklfRW9qRG5VUDhCQ1JoQnNyTDg3dEJraw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796518279
   }
  ]
 }
