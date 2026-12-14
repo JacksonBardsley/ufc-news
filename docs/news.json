@@ -1,6 +1,915 @@
 {
- "updated": 1797169821,
+ "updated": 1797223677,
  "items": [
+  {
+   "id": "7fb07ab4a94f7832",
+   "title": "Alex Pereira eyes Jon Jones fight after first UFC heavyweight win",
+   "summary": "Alex Pereira wants Jon Jones to end his retirement.",
+   "link": "https://www.sherdog.com/news/news/Alex-Pereira-eyes-Jon-Jones-fight-after-first-UFC-heavyweight-win-203994",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797222313
+  },
+  {
+   "id": "b1a29603485fb648",
+   "title": "UFC 335: Oliveira vs. Lopes Payouts & Fighters’ Salaries - sports.betmgm.com",
+   "summary": "UFC 335: Oliveira vs. Lopes Payouts & Fighters’ Salaries sports.betmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEFXQ3lNSkpQTHVoY0Vhb1pCTjhhdkh0VkFWd0lpSnJOLUFzb3dVdFZaX2lPaV9ZbEI2QnJTbkhJTDFFb2NYcGhJQ3ZXUF9UYWtGZElPM1psSkdKU3NNX1JEc2lzWWg5djZZbmhlNHlKd29aN084MUpWcDJpMUYzSVpMTzJsUjVwUV8ycVVubC0yUQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797221992
+  },
+  {
+   "id": "fdf587caff2612e7",
+   "title": "Josh Hokit unveils wild UFC Christmas wishlist featuring Alex Pereira, Jon Jones and more",
+   "summary": "Josh Hokit has a lengthy Christmas wishlist targeting several big names in the Ultimate Fighting Championship .",
+   "link": "https://www.sherdog.com/news/news/Josh-Hokit-unveils-wild-UFC-Christmas-wishlist-featuring-Alex-Pereira-Jon-Jones-and-more-203993",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797220913
+  },
+  {
+   "id": "3a98b00d543ae156",
+   "title": "Chael Sonnen explains how Alex Pereira proved himself \"wrong\" with UFC 335 win over Sergei Pavlovich - MMA Sucka",
+   "summary": "Chael Sonnen explains how Alex Pereira proved himself \"wrong\" with UFC 335 win over Sergei Pavlovich MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlgtYkZoZ3dsSXZ1VjRFcG1WYmJWRlRkRXA0WThoWVE3ejI1bjlUcVlkdnJEVjNpMzZybUZmT3VJNGlEdVRZTDhyZFR5R1hOUzFKUk5mRTd4bFhmREs1RUxHd0RBTUZBREdFOVJSeGJ6S3dVTXJKVVNlcDd4a3FWbEVGcF9NanhLS1JqRURYaUtxOFBzQXlHNWFvLTgtVjVPTWxHVVJyM1FCN1djemlDLXJmcVF3Z1hUTXNoTThKcmo0TXM?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797220075
+  },
+  {
+   "id": "251e5fc89de5d3c5",
+   "title": "Kayla Harrison denies mocking Jacqueline Cavalcanti’s arm injury at UFC 335",
+   "summary": "Kayla Harrison claims she would never mock a fellow fighter.",
+   "link": "https://www.sherdog.com/news/news/Kayla-Harrison-denies-mocking-Jacqueline-Cavalcantis-arm-injury-at-UFC-335-203992",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797219183
+  },
+  {
+   "id": "119cd95e25b8c7ba",
+   "title": "UFC Heavyweight Champ Ciryl Gane to Face Cain Velasquez in Real American Freestyle Wrestling Match - Bleacher Report",
+   "summary": "UFC Heavyweight Champ Ciryl Gane to Face Cain Velasquez in Real American Freestyle Wrestling Match Bleacher Report",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbmdFbXFFNHBMUmdZdV9WUmd2a3dPMGJXMzBoZFJHek5oaUhpQ0xfS2R4aUhFQkxlV3k0MllTZDhJNDJ6NktNRURnZ2wxRUFMZktaTThZUWlNQWJfbW1EWGgxcnJ2MUpxN2dwSHhFNHFzdVg5UWZ4bnFMUng2cElxdUNCYWdCTVY5Y09BU3pRNmpqQmc5T3p0VVlnSFcxUTR4Ym1WOWhTV0dNdHYwUVpadjBhcDhnQkhNcDBtajRzbU5meC01OFRmanZHcTQyUElWMEZB?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797219016
+  },
+  {
+   "id": "2aac1d41abd45f7a",
+   "title": "Cody Haddon feels 'robbed' of clean victory despite finishing Chris Gutierrez at UFC 335",
+   "summary": "Cody Haddon doesn't want an asterisk on his submission win over Chris Gutierrez .",
+   "link": "https://www.sherdog.com/news/news/Cody-Haddon-feels-robbed-of-clean-victory-despite-finishing-Chris-Gutierrez-at-UFC-335-203990",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797217262
+  },
+  {
+   "id": "1c8c1347cec33fef",
+   "title": "Video: Every UFC 335 finish, including Lopes' 58-second BMF title KO - Yahoo Sports",
+   "summary": "Video: Every UFC 335 finish, including Lopes' 58-second BMF title KO Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRUNXU2hnekptNnNWS0dDR29nSldmT3Azem1mV2I3T2xOSXdLcy1Wb2xsOF9uSnF3eWNUY1NCSU9lMFpPUnlFOHh0YWh4S2x6ZVpTQnU5bC1zc1ZwZ1FEazhNUUI3UDBQUnZ1dWJUSnVNOG9EZjRQUld0NWM1MzdoaEZoM1Q1Zw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797217200
+  },
+  {
+   "id": "a315403ebc4b2849",
+   "title": "Junior Tafa Outlines Sacrifice He Made to Fight at UFC 335 - Cageside Press",
+   "summary": "Junior Tafa Outlines Sacrifice He Made to Fight at UFC 335 Cageside Press",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4weGNlSkpaTGZRVDZhd1NqOWZLSTEybTE3T0E0MjZvR0RjY1hLTC1RVVJPOTdlLWktTDJWMDA1THgxT1hWalF1d19xU2NsSzV1Ykg1Q3lNZkFrc3VLQ002bDJxVFg0WWRUam1mSy01QjB4SG82QkE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797216420
+  },
+  {
+   "id": "1bca2b51e45a45d0",
+   "title": "Chris Padilla Provides Medical Update After Groin Shot at UFC 335",
+   "summary": "UFC lightweight fighter Chris Padilla provided a medical update after the fight-ending low blow he suffered against Chase Hooper at UFC 335. The post Chris Padilla Provides Medical Update After Groin Shot at UFC 335 appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/chris-padilla-provides-medical-groin-023430423.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797215670
+  },
+  {
+   "id": "309a9914a1706330",
+   "title": "UFC 335 Post-Event Facts: Lopes Breaks New Ground In New Division - MMA Sucka",
+   "summary": "UFC 335 Post-Event Facts: Lopes Breaks New Ground In New Division MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFJValljYVZoM3ROZFVMRUNOZzl0Ml92Q0tja2ZyVHRjeTIySTB6Tlk0V3dWY1F5OUhPMFdUNi1oQU1oU2FTdngtTXZUVVluaDlPZU9RVGpDOEs3NUFKeGVjc3J6M054WVVKeXlDcVk5dURVbnhQMHRJc1QweTNJVE9uZ2JTOHNVQW8yRy1GN3JZUQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797215584
+  },
+  {
+   "id": "92573ab720ef9dad",
+   "title": "Alexander Volkov Says He Would Fight Alex Pereira Next",
+   "summary": "UFC heavyweight contender Alexander Volkov says that he would accept a fight against Alex Pereira next if the UFC offers it to him. The post Alexander Volkov Says He Would Fight Alex Pereira Next appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/alexander-volkov-says-fight-alex-022354347.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797215034
+  },
+  {
+   "id": "3180d6da51e00269",
+   "title": "Chris Padilla breaks silence after Chase Hooper fight ends in no-contest at UFC 335",
+   "summary": "Chris Padilla has issued a statement after an unfortunate ending to his fight against Chase Hooper at UFC 335 .",
+   "link": "https://www.sherdog.com/news/news/Chris-Padilla-breaks-silence-after-Chase-Hooper-fight-ends-in-nocontest-at-UFC-335-203988",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797214688
+  },
+  {
+   "id": "50fcacf3ccb7642d",
+   "title": "Brandon Moreno Details Mid-Fight Adjustment Behind UFC 335 Victory - MMA Sucka",
+   "summary": "Brandon Moreno Details Mid-Fight Adjustment Behind UFC 335 Victory MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0ZrZlc5U3pHaHhLX3A5a0VVSnQ1RHJIeFFtVks2dVNoQXBMMFF6RlJrY2VlNkMxY1E4TEpJWmdFeFZVNlI3ODlka3FnVG45ZU9RcHVrb3laeFFXR19nbUozd1kwR0ljczFXTk9YU1dnSlI0eXNWN1NCT0J6ZGo5VEdiTGtlZ1h3OGJjMzJSSG1jbVhNZ1VSbA?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797213773
+  },
+  {
+   "id": "105f676de0faa4a6",
+   "title": "Diego Lopes explains hitting Renato Moicano with headset after UFC 335 win - Yahoo Sports",
+   "summary": "Diego Lopes explains hitting Renato Moicano with headset after UFC 335 win Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0V0TXBULUxiOXJJQURpSlJkWl9IOGJpZ1RkcDBYMHZPa2xCR3RJUVpLRTJhQnRkZGFTR2pNU0pud0x5YTNKUTBKRHBXbzV5bm1wX3lxUG5ORWIwYzZJSHlYV2FxLUpSek9pN2xQRjhlanBKNHRLZ0FieUxDVTczNTlSXzBmaW1lYlRWdjVibThpUQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797213480
+  },
+  {
+   "id": "c971662872da41fd",
+   "title": "Jiri Prochazka Has 2-Word Message for Alex Pereira After UFC 335 Knockout - MMA Sucka",
+   "summary": "Jiri Prochazka Has 2-Word Message for Alex Pereira After UFC 335 Knockout MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkY1a3lNWHpiclZiald4ZzdFalZaWEJrcTIzYU94WlFNdHhHTDR2LU9BdTdKMnZuTFRWQ2l0Z0Z6eG94bXBSZG5neWJRbUJ4NjViZTdzTGpNWnlpeGFpNzhfS1N2QklXSUtzRGFtWXlDMU9uYmJQYnhZTW5uT0pJZjRvTEVDSUxTM2J0cGFNTFIwZ0dCQ0dER2t3NGJ5UmR0aUE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797213473
+  },
+  {
+   "id": "d82dd087e3464ff2",
+   "title": "Alexander Volkov's Alex Pereira Praise Could Come Back to Haunt Him After UFC 335 - MMA Sucka",
+   "summary": "Alexander Volkov's Alex Pereira Praise Could Come Back to Haunt Him After UFC 335 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGpmSURLd21fZ1BURkJES05MbUZPSTZsaG91eEtlTHdRSUNXdnZRVTdNOFd0SFpqcFExTTIwdWZEb2NJU25EMFBrWkVCYXc2YkpFT3FPd2VSVVowajY2cFBxTUNEazJYTy1PWG5zX1czd1o1VjBESTY3Tm94UG1vR0RZc19qOXFfNVhCcm1Va0NyYzMtaDRhMFJLQ2hnQlhWWkU2aURlU1FqU2M?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797213173
+  },
+  {
+   "id": "f0f11d3bfd0f2d3d",
+   "title": "Sherdog's official mixed martial arts rankings: Diego Lopes & Alex Pereira make big moves at UFC 335 - Sherdog",
+   "summary": "Sherdog's official mixed martial arts rankings: Diego Lopes & Alex Pereira make big moves at UFC 335 Sherdog",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWVA3NUpJMnRSNGROQldReUFtQVlETWtTTUQ1OF9CU2Rsay1hN01iRG5nd05YR2xrZWoyQVA1OFRscTd3SDlwNHRWcUpMTGRBanl3aGlQVVlzM1RYZ2tmY2pLY0VsZkQtTFlsbmlUVHdpUldNdHBoYlNYWnZwZm1Ja2UwcXZ2dWZ3a3RWbnhTY21zaUdja2JaTEVLTHhVU1UxeHhzUTIybjd5bFZ5bG55QnR2VVIwTDFBLUVLN0FwY3BrM2hXekxLN1BfM0JicG5tSzEwVGlkNTJGRHPSAeABQVVfeXFMTVA5Q1J5WGZXRUxsQTVORUxVV3o1eVA5TVNiNEk0YkVWVjRqUXlnZ1dMT0pOdUVjeDVncE1DT1Awc1Z4LTVQRWFsY2ctUHhDVEtJS2prZzYwRzQ4YWRMUTZOYTl6QTk4WGlXVmJld3BIWmNCMWhFUjhaS1pWS1BPNEN3WnQ5Q3Ztall4c3ZVclc3UlJrUVVGbTEzWlZSbWZlTldYeElvS3o1bUpDTk43clRaNG9rV1RBRU1TUFFvYUVpcmNuRGZFaXQzZTRkR0k3dksyalhRQTFYU1RkVFdDU3E?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797212781
+  },
+  {
+   "id": "8a661ae652076b89",
+   "title": "Ciryl Gane to become first active UFC champion to compete in RAF - ESPN",
+   "summary": "Ciryl Gane to become first active UFC champion to compete in RAF ESPN",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzFrU09OMk9jSEdxSE5CMlVjaTZROWFzdWJZcjI1ZFMyM0d1dWZickZvcDI5RzdjOHlyaGEyUVppRGV4V0Y4Vm9rYW93dDRTaVQtcjlqZnItSkVMbHYzSHFpZEZBLU1JQXdaanloNVMxVERyb09pYURsQ2FtaUNySnhrbDRlRU1Zd0t5QTZhZ1VEbW4xd2RtTw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797212460
+  },
+  {
+   "id": "9befb5a2e2292d1b",
+   "title": "Sean Strickland to Defend Middleweight Title Against Nassourdine Imavov at UFC 337 - MMA Sucka",
+   "summary": "Sean Strickland to Defend Middleweight Title Against Nassourdine Imavov at UFC 337 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkdqZzFyNHloS3p0Yk5rc1FJT3BZSXdPUmJMSEZCcFBVVXR5eENnZmlpZEl5YW1HUVZ2Nl92WmR2c3NHVXRCMGt5T09oNzViRXhvay1SRU9nRXJpYXZSaXMwWi1TUV9SZTVoUVV6cURNWnhMZXBxaWFYRVpHOXpuYkRZWXZmcGZ3b3AxN3BQdXh1WVJyMFM3dFdXQl9RNk9VSEEzM1dBc3UybERmS1E?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797211075
+  },
+  {
+   "id": "5a17725b2fce37c8",
+   "title": "Ciryl Gane vs. Cain Velasquez set for RAF 18 co-main event in Fresno",
+   "summary": "Current UFC heavyweight champion Ciryl Gane will wrestle a former UFC heavyweight titleholder in RAF's co-main event in Fresno, Calif., in February.",
+   "link": "https://sports.yahoo.com/mma/articles/ciryl-gane-vs-cain-velasquez-011519744.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797210919
+  },
+  {
+   "id": "1f2f4f3bc892c708",
+   "title": "UFC 336 main card announced",
+   "summary": "The UFC 336 main card has some big title fights. In the main event at Scotiabank Arena in Toronto, Ontario, Canada, UFC flyweight champion Joshua Van faces rival Manel Kape in a pivotal showdown. Van has won eight consecutive fights, while Kape has reeled off four straight victo…",
+   "link": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797210000
+  },
+  {
+   "id": "41b76e5a9d846c0b",
+   "title": "Alex Pereira renews Jon Jones superfight talk after knocking out Sergei Pavlovich at UFC 335 - MMA Sucka",
+   "summary": "Alex Pereira renews Jon Jones superfight talk after knocking out Sergei Pavlovich at UFC 335 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjlPNS1jN2ZQSXFveC0wQVR0REVXZEFheWlid1B4NnROWXJKMkk1OTVCQ0ZZXzBDd1JFdFpoX0F6TjdETEVRT2dsU201WXVLWmE5dWQ5WUNyZHRlUFpxeERYMjk3SVF2dlFuU19oQWF4eThJYTlxa2xNeEJiV1VhSElEX2ctekdsZnNEMDNGbzR3OVdJdFBFSmdDVE5YRi02aEM4QTBKZW5PNEVKcEIyY2M4bHhhdWc5MVRV?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797209876
+  },
+  {
+   "id": "c20b148fc75b06b9",
+   "title": "Kyoji Horiguchi Calls for Fight on UFC Japan 2027 Card",
+   "summary": "UFC flyweight contender Kyoji Horiguchi called for a fight on the upcoming UFC Japan card that was just announced by the organization. The post Kyoji Horiguchi Calls for Fight on UFC Japan 2027 Card appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/kyoji-horiguchi-calls-fight-ufc-004840857.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797209320
+  },
+  {
+   "id": "31c1d3781564cf3e",
+   "title": "Dana White questions if Charles Oliveira was in right mind frame prior to KO loss at UFC 335",
+   "summary": "Wrong Mind Frame?",
+   "link": "https://www.bjpenn.com/mma-news/ufc/dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1797209252
+  },
+  {
+   "id": "a7f3d43913ecaf30",
+   "title": "Dana White Teases Massive 2027 UFC Event With ‘White House’ Style Layout - MMA Sucka",
+   "summary": "Dana White Teases Massive 2027 UFC Event With ‘White House’ Style Layout MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVE5ZGxKbkZ2LU5PWFdsLTluNlhlUzRDVEZYZHdDN0lnU1AzaTlrQVYydGF6SE9aemp4VHc0cVRCdnRWZzBPQzJqWUdXWmk5Rm1wWEV5SnN6VVJwRjdFZGdZS2NmQXB2R3g5V1FLNy1aMTZKVGxDell1UGZ5X0lVR1RTa3loa3YzY0tCMlhodw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208937
+  },
+  {
+   "id": "e7341ba5e9773178",
+   "title": "Damian Pinas Calls Out Baisangur Susurkaev After UFC 335 Win - MMA Sucka",
+   "summary": "Damian Pinas Calls Out Baisangur Susurkaev After UFC 335 Win MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTNaVmJmZlNybFlUb1lsbm90bDYtd19fa1NFX0pzUG5FWkI2SnNyNnNhT2txeGpmZ1ZyQkNQTXI0MG1jYnhyemc0UV8tSHhjdVdDMDAwbThwd3liRW01Z2hyaGtESVA4RGcwT0J5aDNYVktXQ20weS12VjFJMndiUFdDYmVicTFWcUt1VlJ0LWE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208937
+  },
+  {
+   "id": "72ce9a1e362a0a67",
+   "title": "'Today Wasn’t My Day': Charles Oliveira Issues First Statement After Brutal KO Loss to Diego Lopes at UFC 335 - MMA Sucka",
+   "summary": "'Today Wasn’t My Day': Charles Oliveira Issues First Statement After Brutal KO Loss to Diego Lopes at UFC 335 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPanBXRjdyVm4tdUR3ZndmODNjZGRROVphYlNyaTdmWC1xbkVpUE5wenRnMnhwR3kxOVRaYnRGcWVGTy1zeDFzMjh0OTc3NEF6U2xxRnpjZENGcmNqMHRQV0cyRzc3N0d2dXU3clRqVkhhN2JHeEhiWHdkV0k4R1BSc2M3ME1TaXo4aVNFdmtfVzVMQ3REYV9XQzVHajVvTk85Yk1DcEcyNUNxSkJpdDdnUTVUVEFQSE9RN2dOQ2dR?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208937
+  },
+  {
+   "id": "ca9029d27f6bbaf1",
+   "title": "Dana White Hints Arman Tsarukyan Is Next in Line for UFC Lightweight Title Shot - MMA Sucka",
+   "summary": "Dana White Hints Arman Tsarukyan Is Next in Line for UFC Lightweight Title Shot MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzVlczgyMWQ1VzJRcElKWEdWU0FqSWxrSENManNEOXBLRFhCUWV4b0lYYVhOeXMwQV84NjZMVGIyVkdva3k1TW5GUFNtOGhVSVkxaVZzYjhFODlZeWRpQzFEdlgyUVh3Vk5Jb1BVUHZpNE14X1h5M2YwME1YTHEwQkFUcllPOUotSjJHS1lfVDJVdjY4QXQ0RWhCemo2YkRWYWR0SHVGZlF4UQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208936
+  },
+  {
+   "id": "71b563f218052043",
+   "title": "Israel Adesanya Wants Title Shot for Alex Pereira after UFC 335 KO Win - MMA Sucka",
+   "summary": "Israel Adesanya Wants Title Shot for Alex Pereira after UFC 335 KO Win MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXh2Tms2dFNsWHlDVEptYkhuRWZPWjgzRkpSeUtKLW1UODA1TTN6dEROUWQ1MGJJNzR5WWNTRjJIS3JGN2Z3dmRIdjZoOTF0TnNUU01vWkJISVlFYlJSYXM5QWpPZDc4UUpEdzhaZllOczNpV3I3aEllN1d6cUc2Q3NBTjU4TlNEUTBNckZqeklUQ0dPOEU3SVhhd1JIZw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208932
+  },
+  {
+   "id": "16587f2d9c8b88b5",
+   "title": "Alex Pereira Claims UFC Title Shot Is Already Agreed Upon After Brutal Sergei Pavlovich Knockout - MMA Sucka",
+   "summary": "Alex Pereira Claims UFC Title Shot Is Already Agreed Upon After Brutal Sergei Pavlovich Knockout MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXJadlM1bGpjX3VySkhWQWZ5OE1YaHJhaDdla1dOSUpWNVUtUFI3MWY5ZGxiTnhLTUwtVC1MM2hpTDliazlPZ2x6aElfU2VzUk04ODF5LTVObzVfb1U2RlVnb0pEQkRwNU5sWkFYYkR5X0w3SXJDTHd1YUl1OEZ0SmhCaWhOU0IyMDA2WC1RQ0xWQkJfNUhiY1lQLWlrMmtaQ0R3c255by01bEFUa2RnZzBULW5Zc3phYmFjNjk4RTI?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208929
+  },
+  {
+   "id": "e64ca98cc5fcd846",
+   "title": "Daniel Cormier Claims Charles Oliveira Tried to Grapple Referee After Brutal Diego Lopes KO at UFC 335 - MMA Sucka",
+   "summary": "Daniel Cormier Claims Charles Oliveira Tried to Grapple Referee After Brutal Diego Lopes KO at UFC 335 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUh5Ul8tUHZBODg4SjF0UFN5dnp2dE5INlRvWXBnY3dRODFYa1ZKX3VDM1paaUVDM1RZRHVqakxnbTdTS1lnNXpjRVJPeDZNXzhFTlBNbm1sWFZJWmswTXdDelV2cThvVmJZVDBKSWUzTWFGTGN5dkRZVkN6NkZQVndJX19OdVNQNUVBd2lydFY5c1drZXZLTlpkZDU1NnhaQzV4VlVGLXQ0ajF4UVI0OEZTOTY1MTBnRWc?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208929
+  },
+  {
+   "id": "3e84a366eba26e8e",
+   "title": "Charles Oliveira and Sergei Pavlovich Hospitalized After UFC 335 KOs - MMA Sucka",
+   "summary": "Charles Oliveira and Sergei Pavlovich Hospitalized After UFC 335 KOs MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHg4UmhfMHVUZ3ZFUHY4d3RKcVN3NTZzNXRnako3UXBfM1d3T05GZWZpV3o3d3hmYUF3N1pzaDFvMGZmYWp4b1owNzdLMTNrRXpQMjJtX2IxaWNOQUJyQWZrTi16OTQ4YTNNWTQwZ2F6TWVabUNkaGd4Mm5zTHB2UFMxT2hYaWpRdTg4T3Z1YjhVU0R1V3luVV9NWQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208928
+  },
+  {
+   "id": "9c83f77e4fe8335b",
+   "title": "\"Greatest Decision Ever\" - Fans React to the Return of UFC Counterpunch - MMA Sucka",
+   "summary": "\"Greatest Decision Ever\" - Fans React to the Return of UFC Counterpunch MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjVfcnF3Slp5dHhKSkR4Q01GdDdoMkc3ZlBtSGx6c0NJNmFhT2paR3VQQlpsNUZmSnZFYVlfOGItTUFNa0xGX2dldml0ZDVNUnhBNWdxUGVQZjR0Zzg2eklIR0x5dVZPSXIzU2FnSVdULTZ1aFptbXBlOGJQZnFoNzVSUlA0R3dSNjRCNU5tUHZ1a0QtbUpWU3lR?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208928
+  },
+  {
+   "id": "4f5411ae7df52ab4",
+   "title": "Jorge Masvidal: UFC 'dropped the ball' in not making Leon Edwards fight at White House - MMA Junkie",
+   "summary": "Jorge Masvidal: UFC 'dropped the ball' in not making Leon Edwards fight at White House MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUU3XzVEbi10UVB0dVFCTnl2WW16TUwtZ3JTTFRpcU83ZFVhckRCc3NEU1ZkX0VuYlNNS09kRnE2ZXNuVjhUcEoyRTZGdVlVREExLThJWU5hT1F1amdYMERiOVZLU08zWXV6ZWhfRjE4M2l0aWwza3kzQlJzb3J0a056UG15OEtINU9nSV9xUkJWV0Npa2EySHlYbEdSbnJLbGotVEIwbExydVctTGlPeG0ya3RNWk9YQTlZRENsR1dmWjBpZEZtcGlGNm43YTg3WFlhNm10NA?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797208800
+  },
+  {
+   "id": "5a086b5ccd94d81e",
+   "title": "Rookie Report Card: Grading UFC 335’s Octagon newcomers",
+   "summary": "Three rookies made their first walk to the Octagon last night (Sat., Dec. 12, 2026) at UFC 335 inside T-Mobile Arena in Las Vegas, Nevada. They went 1-2, with Roque Conceicao scoring the lone win and the other two getting stopped in the first round. Now that the dust has settled…",
+   "link": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492318/rookie-report-card-grading-ufc-335s-octagon-newcomers",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797208200
+  },
+  {
+   "id": "fac3e44e5cf49fa1",
+   "title": "Damian Pinas: 'I still want Adesanya' after UFC 335 win - MMA Junkie",
+   "summary": "Damian Pinas: 'I still want Adesanya' after UFC 335 win MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS29Va2EyclQyNXQ3UnZFVFU1ams0XzRURzR2Z09qRlBnZmV3ajMzZ2I1QkkyNXJZLUp5T0NuSDA3emlOb3BURHRya0lsVzZmcmp5MjdBS1ZKSktKZ2F2WElrZDA0UzhZLUI5MmMzSWNBSklFX090V2hIMzBnY056TkxkSDM2NU44TDJJX1I1OWl3b2JFVm1wOEdsYWRpYzdGbl9pY3hmYXlPVFhnOUEzSUpoZUZmYkUtOHFsSnZyR3BQbDROZjRYUw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797205800
+  },
+  {
+   "id": "fe7e31c56caf81bd",
+   "title": "Shapiro denies UFC, WWE takeover talks for F1, but interested in ‘exploring’ - Sports Business Journal",
+   "summary": "Shapiro denies UFC, WWE takeover talks for F1, but interested in ‘exploring’ Sports Business Journal",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0F0TTljaHNUc25mN1lCdU9WY1FuTEpYcEt0UGYtR09rQjB5VGY2NUxpRFh1M25malg3NGUwRnkwb2NyMTZZZHI0LVpZZ0hMX3VFaFpiNUdiRHY3bDRFMG1qN3NIcW8zOFlWRHE5VGdjanUzNmhJT0drek9WTzhId0xmMUc3dDlqMnNmOGxXdjE1dFlpeGJvblppaVZiTm5FWEJwWVRQQlV4TDlYWG1mSlVhd0t3ZlVWLW1BZ0gtaHdET3U1Tzg4bWZSNA?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797204217
+  },
+  {
+   "id": "3f5a23f45d2b42f5",
+   "title": "UFC 335 Injury Report: Jacqueline Cavalcanti Suffers Arm Injury - news.bet365.com",
+   "summary": "UFC 335 Injury Report: Jacqueline Cavalcanti Suffers Arm Injury news.bet365.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakZrSkR1Tnoxd09jWHExekRFOHNsWFdhdEdwdzNtLTFycnN4MDJzTFN2OHZ6cGtncGxkdzc4ZHVVLXpWVV9oYm93NDBIZ205cm5qaU5oVnBFSm9ITXMzVEMta3ZvajAzdlNNUVltZ0tKdTdCSDNEMmpDRkFubDlkb0NrQlk3ZFFlT1dFN3BmNTU0MVdwNjUyRExqQVN1dkI4V3RJVWJKTVAtMk5VdlZFZVhUbzRzR05rM2g1Ng?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797204130
+  },
+  {
+   "id": "f380980e857359d4",
+   "title": "UFC to start main cards an hour earlier in 2027 as Skydance courts more viewers",
+   "summary": "In a shift designed to create some consistency in its U.S. television product, UFC is making a change to how it schedules the main card of its numbered events. UFC will begin the main fight card during its premier numbered events at 8 p.m. ET for the vast majority of its events…",
+   "link": "https://sports.yahoo.com/mma/articles/ufc-start-main-cards-hour-230010430.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797202810
+  },
+  {
+   "id": "e6f1d991bc8b3aa0",
+   "title": "UFC announces return to Japan after nearly 10-year absence",
+   "summary": "For the first time in nearly a decade, the UFC is heading back to Japan. On Saturday, during UFC 335, the promotion announced it will be returning to Japan on March 28 for a Fight Night event at the IG Arena in Nagoya. The UFC’s return to Japan is not just one event, though. UFC…",
+   "link": "https://www.mmafighting.com/ufc/526319/ufc-announces-return-to-japan-after-nearly-10-year-absence",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797202800
+  },
+  {
+   "id": "16c87d0377cd7b41",
+   "title": "UFC 335 results: Matches to make for ‘Oliveira vs. Lopes’ main card winners",
+   "summary": "UFC 335 went down last (Sat., Dec. 12, 2026) from inside T-Mobile Arena in Las Vegas, Nevada, which saw Diego Lopes knockout Charles Oliviera in just 58 seconds to become the fifth “BMF” champion for the promotion (highlights here). In the co-main event of the evening, Alex Pere…",
+   "link": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492375/ufc-335-results-matches-to-make-for-oliveira-vs-lopes-main-card-winners",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797202800
+  },
+  {
+   "id": "4553ada8e80da7cb",
+   "title": "UFC 335 post-event facts: Alex Pereira's enters history books with brutal KO - MMA Junkie",
+   "summary": "UFC 335 post-event facts: Alex Pereira's enters history books with brutal KO MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONWpxUjd0OUhOSzRQWWhWQzAwaG85alphWjRiUktWWTU0al9QbTdyRjFGM29VeFhLVmZmdDlNek4zTFpYOTVnLUUzRVhId3lmT2VCZWE0TktpQkhMQ1lfaGx5UlhzNjZDeTZ4OXBoVVBRQ3gxQU4zLV9BaHByM0U5Y1pRLVpTWnZ2dWU3WGVBY09mN3pMQlh5bkVHajlQY0NSTWwxNVZJUTY1WjE5YnVPYTFmMnJVZE1PMDZjQXR3N2hwNzdTdi0teXNIRkY0WFU?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797202800
+  },
+  {
+   "id": "abc3076eb6f5e9d1",
+   "title": "Alex Pereira Says He Wants to Fight at UFC 336 in Toronto",
+   "summary": "UFC heavyweight contender Alex Pereira says he is ready to get back into the Octagon as soon as possible after his big win at UFC 335. The post Alex Pereira Says He Wants to Fight at UFC 336 in Toronto appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/alex-pereira-says-wants-fight-224951997.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797202191
+  },
+  {
+   "id": "27d1169da43e12a5",
+   "title": "Diego Lopes vs former BMF, more fights to make after UFC 335 - The Big Lead",
+   "summary": "Diego Lopes vs former BMF, more fights to make after UFC 335 The Big Lead",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzBZMk5HR2tCd1RPOFkwbll2c0ZiNVpRRDk1Z01OQVpZMTcxb2RzYXJMNDV1OGxzT3I3SDZ4dElrNWlrOW1CdWhFX0tTZ2hkQzZ4akg3OEZhcm9nM1NyY1Z0TEJBb3NGMUdIZkVySVNxSGxEQ2ZrOHJGT3Z2aU5HSS1EaDE4eXdNVXVwSzBlR2c?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797199890
+  },
+  {
+   "id": "c43b895977b9a505",
+   "title": "Canuck yeah! Mike Malott may be added to UFC 335 in Toronto after fans slam weak undercard",
+   "summary": "UFC 336 in Toronto might be getting a little bit of a boost with the addition of Great Canadian Hope Mike Malott. During UFC 335, the fight promotion released the official main card for their first numbered event of 2027, set to go down at the Scotiabank Arena in Toronto, Canada…",
+   "link": "https://www.mmamania.com/ufc-news/492397/canuck-yeah-mike-malott-may-be-added-to-ufc-335-in-toronto-after-fans-slam-weak-undercard",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797199200
+  },
+  {
+   "id": "d231b10e20977725",
+   "title": "Dana White warns of prison risk after James Krause’s federal indictment",
+   "summary": "Dana White warned against manipulating UFC fights for financial gain after federal charges were brought against James Krause and other former fighters in connection with an alleged fight-fixing scheme.",
+   "link": "https://www.sherdog.com/news/news/Dana-White-warns-of-prison-risk-after-James-Krauses-federal-indictment-203986",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797198936
+  },
+  {
+   "id": "8a85c45b211e7e29",
+   "title": "UFC 335 takeaways: Lopes jolts lightweight, Pereira shuts down naysayers - theScore",
+   "summary": "UFC 335 takeaways: Lopes jolts lightweight, Pereira shuts down naysayers theScore",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLXA0T1hMalhaOXR5SHZEMEdNSTd4b2ZjWkJqWS1KR1NMY3lzWHF2aG80YlR3N1NtZHFFQkVNeXMxRnFZSDg5RWRBYVk3UXlja08wZ1J2SXhELS1heTVOVl9xY0pfZ0pwYXFFdTY4MDBPX080OTVXcjgtWGVwWlFZZEFDWmdvYUtrWHJGVHhXSWR3TEJicGMyNkk0bVlFUzBuaERTSDJPMWZPM3NFNEtydWZ3?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797198872
+  },
+  {
+   "id": "9ad1e170a87dab3d",
+   "title": "UFC Announces New Start Time for All Numbered Events Beginning in 2027",
+   "summary": "UFC fans should note this change taking effect next year.",
+   "link": "https://sports.yahoo.com/mma/articles/ufc-announces-start-time-numbered-215016708.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797198616
+  },
+  {
+   "id": "6bd164b5e5c7396f",
+   "title": "Angela Hill Opens Up on Anime-Tinged UFC 335 Face-Off - Cageside Press",
+   "summary": "Angela Hill Opens Up on Anime-Tinged UFC 335 Face-Off Cageside Press",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObXk2VEVzY1FJLUNhSnUzdUZNbXliNDVmUDkzSlN2V3NkNEhwY1FqZGxwcjc2Q1ZCS2prYlJNZURtLTF0bUNmZ2llMGVhQ3lDb3czQ3U2QmxWQ3d5VnJZTlVYQnJnTmZMWUVZcUVkaEtiamtaYnBRVkZNSmJrMlRRZzhiR21KQQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797198128
+  },
+  {
+   "id": "a531506dc120fe16",
+   "title": "Diego Lopes leans toward staying at lightweight after Charles Oliveira KO",
+   "summary": "Diego Lopes is leaning toward staying at lightweight after knocking out Charles Oliveira to capture the BMF title at UFC 335 .",
+   "link": "https://www.sherdog.com/news/news/Diego-Lopes-leans-toward-staying-at-lightweight-after-Charles-Oliveira-KO-203985",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797197809
+  },
+  {
+   "id": "467047f95d402664",
+   "title": "Charles Oliveira apologizes after quick KO loss to Diego Lopes at UFC 335: “Today wasn’t a good day”",
+   "summary": "Apologetic",
+   "link": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1797197268
+  },
+  {
+   "id": "cde08e6209349108",
+   "title": "UFC returns to Japan after nearly 10 years for March event - MMA Junkie",
+   "summary": "UFC returns to Japan after nearly 10 years for March event MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2tzcUtOeG4xcFlJcFJDUFNlaGlrWFpZaWUwZXlfdEoxLUhjU3haTW9VOE9oakxjQi1WZVRrNUkxdHM1UzNUMHZCWWIyYWVtX1Z5cklPX0l6VVJVb1dnRGV4a1dKUlc0TkdaWmZpR2E0WE9ieXg5YVkwRVQzTjV4MnVYTThabGJyZHVVdEowdVVHVVVtMC1uM21lMU91S1E4LXJDZkVIanpBY2VtMUJUYngyVlI?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797196800
+  },
+  {
+   "id": "b50f456ad65f7a57",
+   "title": "UFC, Paramount announce new start time for numbered events",
+   "summary": "UFC fans can look forward to their fight nights beginning and ending a little earlier next year. During Saturday’s UFC 335 broadcast, the promotion and streaming partner Paramount announced that starting with UFC 336 on Jan. 30 in Toronto, all numbered events taking place in Nor…",
+   "link": "https://www.mmafighting.com/ufc/526272/ufc-paramount-announce-new-start-time-for-numbered-events",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797195600
+  },
+  {
+   "id": "a6b252b9f120ebef",
+   "title": "3 Huge Takeaways from Dana White After UFC 335: Oliveira vs. Lopes - Sports Illustrated",
+   "summary": "3 Huge Takeaways from Dana White After UFC 335: Oliveira vs. Lopes Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXhFa2JCNGZqYlJLdTBzNkJiYlFyazFyTk5PODd4bXJkbkFqaTFDcjBHeTlQYU1hR1BGcXgzcDRxVnU0R0lOLUdpR0ZfdHozQjRESkFaVk1ibm5JU2ROYnh4ZFppWmZnQ1N0d0V5clhjZTFpdGFKQkxyUHlkVk5XSl9TT250ZDhkZnJoQmRxVmNEUm8zSEEwMGgzUnYzRi1sRnhmcg?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797195543
+  },
+  {
+   "id": "fc9ac1a9d6fbd1d5",
+   "title": "Charles Johnson Issues Statement After UFC 335 Loss",
+   "summary": "UFC flyweight contender Charles Johnson issued a statement following his unanimous decision loss to Brandon Moreno at UFC 335. The post Charles Johnson Issues Statement After UFC 335 Loss appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/charles-johnson-issues-statement-ufc-204939171.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797194979
+  },
+  {
+   "id": "b55f73513afe3be4",
+   "title": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA - UFC.com",
+   "summary": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA UFC.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV0Q0SUQ5SFpZZzU0d1lENkNjakkwdDdJUGJuR2gxbDAwX0sxTTZRQXc0dzQ1cld4N2gxMkRFRHcxZWNmQWhKSjBLX1F4VUIyZk0zbmEzSlJ5LW4xSlYtNGI4ekE4Wjl4WkdTNW5CckNiRE5INEhaUEl3Q1dxdTRkMjRoVUdKQ05faEhFTWtaZUFYd1ZoMGdzZ21nLTY3cm1tREZUWncySQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797194818
+  },
+  {
+   "id": "d15d1a1350a6fd6e",
+   "title": "Kayla Harrison defends controversial celebration after teammate snaps opponent’s arm at UFC 335",
+   "summary": "UFC women’s bantamweight champion Kayla Harrison has found herself mired in a bit of controversy after her teammate Michelle Montague broke her opponent Jacqueline Cavalcanti’s arm during the early prelims of UFC 335. You can literally hear Cavalcanti’s arm snap in the second ro…",
+   "link": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492389/kayla-harrison-defends-controversial-celebration-after-teammate-snaps-opponents-arm-at-ufc-335",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797194645
+  },
+  {
+   "id": "181773bc40142a79",
+   "title": "Charles Oliveira issues statement after UFC 335 knockout loss - MMA Junkie",
+   "summary": "Charles Oliveira issues statement after UFC 335 knockout loss MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXU5NURiQWUySndpVEpQLWR1b0N3VGUxMmNPdDRoeGQ1SUxnUkZYUUZJTnlBQmJ0Q3Q3bGZMOThjRU83MXIybEF2ZTJlbnNHeWNQc29wNS1DNWNCdGZnNGJDNldMaVlSZkw4akMtbGNoU1Z6VVpRSVVTVG5LdTdIQUt2NFZzNXc1bGdYUzB0U0JEOGJmUmJkTjhpNkJwTzVmbU9iZUg4WVg3LUtpVER5VGxaZ0d1NEhKQy0zYlItNzIzS285ZkZDMFpWVlBNdlNvSkppVjN3?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797193800
+  },
+  {
+   "id": "93379c423e09c75a",
+   "title": "Sean Strickland defends UFC title in rematch with Nassourdine Imavov",
+   "summary": "Sean Strickland will defend his Ultimate Fighting Championship middleweight title against Nassourdine Imavov in the UFC 337 main event on Feb. 20 at Kia Center in Orlando, Florida.",
+   "link": "https://www.sherdog.com/news/news/Sean-Strickland-defends-UFC-title-in-rematch-with-Nassourdine-Imavov-203983",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797192770
+  },
+  {
+   "id": "1c76f00dbe6732f2",
+   "title": "Max Holloway calls out Diego Lopes for BMF clash in March after UFC 335 outcome: “Let’s run it?”",
+   "summary": "BMF Banger?",
+   "link": "https://www.bjpenn.com/mma-news/ufc/max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it/?utm_source=rss&utm_medium=rss&utm_campaign=max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1797191907
+  },
+  {
+   "id": "46ca610aef4b9fee",
+   "title": "Brandon Moreno explains the striking switch that beat Charles Johnson",
+   "summary": "Brandon Moreno changed his approach against Charles Johnson at UFC 335 , turning to his striking after struggling to establish control on the ground.",
+   "link": "https://www.sherdog.com/news/news/Brandon-Moreno-explains-the-striking-switch-that-beat-Charles-Johnson-203981",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797191495
+  },
+  {
+   "id": "b88e8ea9c9d5c6af",
+   "title": "Dana White calls Paramount the best TV partnership of his UFC career",
+   "summary": "Dana White says the Ultimate Fighting Championship ’s first year with Paramount has exceeded his expectations.",
+   "link": "https://www.sherdog.com/news/news/Dana-White-calls-Paramount-the-best-TV-partnership-of-his-UFC-career-203980",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797190969
+  },
+  {
+   "id": "bbdb15798fbbffd7",
+   "title": "Sean Shelby's Shoes: What's next for Diego Lopes after UFC 335 BMF title win? - MMA Junkie",
+   "summary": "Sean Shelby's Shoes: What's next for Diego Lopes after UFC 335 BMF title win? MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkMxcWFZNXkwYmR0VVhoOGtzb1NKbzVsM0xDR2h2WnlickVMRDZJX0plZWhCdXVPYVJEazRvOGJTOU5VTG1wSkh1NWh0b2lWN1Z0UHl0VmlOc0djUHlSd2hsZzMwcFQ3eFlUaEVNZHNydFBfNFlNRHFwNTdVd0xNQ2I0YTZFa3pjUkhyVU9HX2JHbVFydzlLaDZRRW1WTVJpZG1lTk5kemZkNFc5Y1FJc19GUUJIejIxNEl3dEdBM2FwejROX3c?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797190800
+  },
+  {
+   "id": "395d0697e83c7ff8",
+   "title": "Alex Pereira explains the Round 2 adjustment behind his UFC 335 knockout",
+   "summary": "Alex Pereira says he adjusted his approach before knocking out Sergei Pavlovich in the second round of their UFC 335 co-main event.",
+   "link": "https://www.sherdog.com/news/news/Alex-Pereira-explains-the-Round-2-adjustment-behind-his-UFC-335-knockout-203979",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797190039
+  },
+  {
+   "id": "6ed77fd204253829",
+   "title": "Dana White promises to ‘wipe out’ rival promoter Eddie Hearn after Fury vs. Joshua fiasco: “We are not the same”",
+   "summary": "Wipeout?",
+   "link": "https://www.bjpenn.com/mma-news/ufc/dana-white-promises-to-wipe-out-rival-promoter-eddie-hearn-after-fury-vs-joshua-fiasco-we-are-not-the-same/?utm_source=rss&utm_medium=rss&utm_campaign=dana-white-promises-to-wipe-out-rival-promoter-eddie-hearn-after-fury-vs-joshua-fiasco-we-are-not-the-same",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1797189751
+  },
+  {
+   "id": "2d2eea08384ee1e6",
+   "title": "The Biggest Positive and Negative From UFC 335",
+   "summary": "Two takeaways stood out from UFC 335 in Las Vegas, NV.",
+   "link": "https://sports.yahoo.com/mma/articles/biggest-positive-negative-ufc-335-192121496.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797189681
+  },
+  {
+   "id": "fe482c43a2ca2e54",
+   "title": "UFC sets first Japan event since 2017 & revamps Road to UFC for Nagoya",
+   "summary": "The Ultimate Fighting Championship will return to Japan for the first time since 2017 with a UFC Fight Night event at IG Arena in Nagoya on March 28, 2027.",
+   "link": "https://www.sherdog.com/news/news/UFC-sets-first-Japan-event-since-2017-revamps-Road-to-UFC-for-Nagoya-203978",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797189338
+  },
+  {
+   "id": "6308640199d9ed47",
+   "title": "Charles Oliveira releases first statement since BMF loss to Diego Lopes at UFC 335",
+   "summary": "Charles Oliveira is doing OK. On Saturday, Oliveira defended his BMF title for the first time against Diego Lopes in the main event of UFC 335; it didn’t go well. Less than a minute into the fight, Lopes connected with a left hook, brutally knocking Oliveira out. It’s a tough lo…",
+   "link": "https://www.mmafighting.com/ufc/526354/charles-oliveira-releases-first-statement-since-bmf-loss-to-diego-lopes-at-ufc-335",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797188400
+  },
+  {
+   "id": "fd8ef84e09ffb978",
+   "title": "Charles Oliveira issues first statement after suffering scary UFC 335 knockout loss",
+   "summary": "Oliveira was brutally knocked out by Diego Lopes in just 58 seconds in their BMF title fight, with the former champ staying down on the canvas and appearing disoriented for an extended length of time.",
+   "link": "https://sports.yahoo.com/mma/article/charles-oliveira-issues-first-statement-after-suffering-scary-ufc-335-knockout-loss-185423247.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797188063
+  },
+  {
+   "id": "0e12d6ff0e0bbc7c",
+   "title": "Dana White’s UFC 335 remarks follow a week of clashes with Eddie Hearn",
+   "summary": "Dana White intensified his feud with Eddie Hearn at the UFC 335 postfight press conference, declaring that he intends to outperform the Matchroom Boxing chairman.",
+   "link": "https://www.sherdog.com/news/news/Dana-Whites-UFC-335-remarks-follow-a-week-of-clashes-with-Eddie-Hearn-203977",
+   "source": "Sherdog",
+   "kind": "news",
+   "ts": 1797188039
+  },
+  {
+   "id": "2f3a1e1012f68d86",
+   "title": "The Bigger Picture | UFC 335: Oliveira vs Lopes",
+   "summary": "A Unique Idea For The BMF Title, Thoughts On The Heavyweight Championship Picture Highlight The Final Edition Of The Bigger Picture For 2026 Read the Full Article Here",
+   "link": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
+   "source": "UFC.com",
+   "kind": "news",
+   "ts": 1797186780
+  },
+  {
+   "id": "9bb521132c669869",
+   "title": "Alex Pereira claims he locked up another UFC title fight after putting Sergei Pavlovich to sleep",
+   "summary": "Rematch Secured?",
+   "link": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1797186741
+  },
+  {
+   "id": "15b20707b3ab3303",
+   "title": "At UFC 335, Diego Lopes finally became everything the UFC hoped he would be",
+   "summary": "Two title shots, the Sphere, the White House — the UFC has rarely missed an opportunity to showcase Diego Lopes. At UFC 335, it took all of 58 seconds to make that faith look prescient.",
+   "link": "https://sports.yahoo.com/mma/article/at-ufc-335-diego-lopes-finally-became-everything-the-ufc-hoped-he-would-be-182741517.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797186461
+  },
+  {
+   "id": "3fb374b7a79ffdac",
+   "title": "Dana White: UFC's next mystery mega-event after White House is already designed, just needs funding",
+   "summary": "\"I swear to God, doing this event in the place we want to do it — these two [reporters] could fight, and people are going to lose their f***ing minds and want to be there,\" White teased of his much-rumored follow-up to UFC Freedom 250.",
+   "link": "https://sports.yahoo.com/mma/article/dana-white-ufcs-next-mystery-mega-event-after-white-house-is-already-designed-just-needs-funding-181543116.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797185743
+  },
+  {
+   "id": "fdcd8eb96ee12047",
+   "title": "Charles Oliveira releases statement following brutal one-minute loss at UFC 335: ‘He was better’",
+   "summary": "Charles Oliveira suffered a bad loss on Saturday night, getting flatlined by Diego Lopes in less than a minute at UFC 335. Lopes caught Oliveira with a clean left hand on the second punch of a combo, dropping “Do Bronx” to the canvas where he was hit with two follow-up hammerfis…",
+   "link": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492367/charles-oliveira-releases-statement-following-brutal-one-minute-loss-at-ufc-335-he-was-better",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797184800
+  },
+  {
+   "id": "329352fdc418ca4f",
+   "title": "Mick Maynard's Shoes: What's next for Alex Pereira after UFC 335 win? - MMA Junkie",
+   "summary": "Mick Maynard's Shoes: What's next for Alex Pereira after UFC 335 win? MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3B0MVpMTGItZ3NUYWpEVElXR0kzZUdTX2M3cHZjb3JEWWxQTWtwZjFUdkEyMlFjYnE1ZnQ3VTNQZ2lQYTJTSXdjNUdFNUNHLTBfMDFLVVVrbmV1bzV2enBDeHM3V0ROUmJUSzFJVjlTVDJzZENrS1FXMlhscVpXR1g2b0U2czlkclVBaloyd20xS3BqSHltTlExRjhPWDFlT1I5SGMxVlpVWC1kMjV6Nlk2OFlzUk8wZ05ieDJTTE9FQnV5NFd6b0Zxd29ZZC0weGdqREs2WDJJazBa?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797184800
+  },
+  {
+   "id": "4d070cb537fd9b30",
+   "title": "Diego Lopes won’t dismiss featherweight return amid KO win over Charles Oliveira at UFC 335: “The doors are still open”",
+   "summary": "145 Return?",
+   "link": "https://www.bjpenn.com/mma-news/ufc/diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open/?utm_source=rss&utm_medium=rss&utm_campaign=diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open",
+   "source": "BJPenn.com",
+   "kind": "news",
+   "ts": 1797184440
+  },
+  {
+   "id": "87c97337c8b06c6b",
+   "title": "Damian Pinas Interested in Israel Adesanya, But Feels Bad for Him",
+   "summary": "Rising UFC middleweight contender Damian Pinas is interested in fighting Israel Adesanya next, but he also says that he feels bad for him. The post Damian Pinas Interested in Israel Adesanya, But Feels Bad for Him appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/damian-pinas-interested-israel-adesanya-174854410.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797184134
+  },
+  {
+   "id": "2b98326e5fabd694",
+   "title": "Diego Lopes Open to Fighting UFC Champion Justin Gaethje",
+   "summary": "UFC BMF champion Diego Lopes says that he is open to fighting UFC lightweight champion Justin Gaethje in his next fight. The post Diego Lopes Open to Fighting UFC Champion Justin Gaethje appeared first on HEAVY.",
+   "link": "https://sports.yahoo.com/mma/articles/diego-lopes-open-fighting-ufc-173840520.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797183520
+  },
+  {
+   "id": "599fb122fd28d9fa",
+   "title": "Fans react to UFC bringing back old interview format for 2027",
+   "summary": "Fans are excited about the first undisputed title fight of next year after seeing the UFC bring both competitors together. Ahead of this past weekend’s huge heavyweight showdown between Tyson Fury and Anthony Joshua, both men sat down for a joint face-to-face interview that last…",
+   "link": "https://sports.yahoo.com/mma/articles/fans-react-ufc-bringing-back-173744165.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797183464
+  },
+  {
+   "id": "7e6a67048d202c9c",
+   "title": "Alex Pereira Teases Highly-Anticipated Rematch With Ciryl Gane After UFC 335",
+   "summary": "Alex Pereira may not be done just yet.",
+   "link": "https://sports.yahoo.com/mma/articles/alex-pereira-teases-highly-anticipated-171452305.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797182092
+  },
+  {
+   "id": "c82429a4df3574b4",
+   "title": "Alex Pereira explains apology for 'excessive' UFC 335 celebration - MMA Junkie",
+   "summary": "Alex Pereira explains apology for 'excessive' UFC 335 celebration MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3dsSWlkSnRBUjlmWHlxSGZzbDQyanFHNFRVVGVEUnNPWmZyVlVEOWZMakxJNzFYWkpCbE44S1RoXzVsZzY1S3hJcl9Ka25PTjdrM3pUX0hweUxSMXQ0Q2ZrWVYxQ1VuT0NFcnQ2eXIzRTZWaEp6b3MwaXB5Q19UbDBDVDJZZzRtZ0lhdkJMcTJHSGVGb2VMNEJoWnBJQk9iZ0kyUHpzWnhvM3pWbHRQUUJVbW5DX1c5SllGcUFkVDYzRU5xbTR5dGVCekFzOWst?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797181800
+  },
+  {
+   "id": "3b9128682b54caec",
+   "title": "Dana White goes off on UFC fight fixing scandal: ‘The dumbest, small-minded s—t you could ever do’",
+   "summary": "Dana White is not impressed with the intellect of the people who were charged earlier this week for allegedly attempting to fix UFC fights. On Thursday (Dec. 10, 2026) it was revealed that former UFC fighters James Krause, Darrick Minner, Jeff Molina, and Isaac Dulgarian had bee…",
+   "link": "https://www.mmamania.com/ufc-news/492359/dana-white-goes-off-on-ufc-fight-fixing-scandal-the-dumbest-small-minded-s-t-you-could-ever-do",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797181295
+  },
+  {
+   "id": "4a22732245ec29c3",
+   "title": "Dana White reacts to charges being filed against ex-UFC fighters over fight fixing claims: ‘Federal f*cking prison’",
+   "summary": "Federal charges were officially filed against several ex-UFC fighters over fight-fixing claims with James Krause, Darrick Minner, Jeff Molina and Isaac Dulgarian all facing potential prison time over conspiracy related to an alleged gambling scheme. The charges include wire frau…",
+   "link": "https://www.mmafighting.com/ufc/526309/dana-white-reacts-to-charges-being-filed-against-ex-ufc-fighters-over-fight-fixing-claims-federal-fcking-prison",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797181200
+  },
+  {
+   "id": "48aef7103e582d73",
+   "title": "UFC changes start time for numbered events beginning in 2027",
+   "summary": "East Coast and European fans, rejoice. The biggest UFC events will start an hour earlier in 2027.",
+   "link": "https://sports.yahoo.com/mma/articles/ufc-changes-start-time-numbered-162026905.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797178826
+  },
+  {
+   "id": "ca8d1ca7813917cf",
+   "title": "UFC fighters react to Diego Lopes' 58-second BMF title victory over Charles Oliveira - Yahoo Sports",
+   "summary": "UFC fighters react to Diego Lopes' 58-second BMF title victory over Charles Oliveira Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHlfWWl0a2diYlAxUFdVZXo4YThFYUw5U2JxMTljZlZRbTg5LTBUd1ljVVBmMlYzdVIwYnFMd050TjZva0hQaXhBcm1ZeWMxb3IzS0t5MGUwWTA1RDEzb2dRV19VRmhtYmQ0enhfajcwakNCSkFwTXl0bU5GXzVYUE1LYXhPcFdoMGVR?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797178714
+  },
+  {
+   "id": "8e6db88dcde9b90f",
+   "title": "Alex Pereira ‘ready for another fight,’ UFC 335 ‘was almost like a sparring session’",
+   "summary": "Alex Pereira proved the doubters wrong at UFC 335, surviving some big shots from Sergei Pavlovich and returning fire to knock his Russian opponent out (highlights here). With that win, “Poatan” established himself as a legitimate threat at heavyweight, and potentially secured hi…",
+   "link": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492351/alex-pereira-ready-for-another-fight-ufc-335-was-almost-like-a-sparring-session",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797177958
+  },
+  {
+   "id": "8ff8a30df7ee0c7d",
+   "title": "Josh Hokit issues challenge after UFC 335; Alex Pereira responds - MMA Junkie",
+   "summary": "Josh Hokit issues challenge after UFC 335; Alex Pereira responds MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjBBb2ZxLUg1YTZETzBraUNOWndMMVBubTVuSWhGSEJMTThvWkxsVkozRTRlVVl2N2xERzZFRFVUdm1SUzhWY19HSFNRN0JpWjN0dW1pWEJWQ3Z3LUtvRVFVTjdiUXJ0U05rNG9wQkFiQldDTGZOeXhGdFVNejhONWNCR3h5QkNDWGRvU2NwaWFQblpEdmtmdXd6akp5aWxFaVBPQ1Z4cFpGSFo1NXM3R0x3?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797177660
+  },
+  {
+   "id": "d9bb203e8ebf0d7c",
+   "title": "UFC 335 main event winner Diego Lopes eyes ‘dream fight’ with Max Holloway, also likes Justin Gaethje matchup",
+   "summary": "Diego Lopes has the BMF championship and a world of options ahead of him. UFC 335 closed with Lopes capturing the symbolic title with a blistering 58-second knockout over Charles Oliveira. It was a crowning moment for the longtime favorite, who fell short in two featherweight ti…",
+   "link": "https://www.mmafighting.com/ufc/526326/ufc-335-main-event-winner-diego-lopes-eyes-dream-fight-with-max-holloway-also-likes-justin-gaethje-matchup",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797177600
+  },
+  {
+   "id": "55575a0867b3a679",
+   "title": "Israel Adesanya pitches Diego Lopes vs Dan Hooker BMF title fight",
+   "summary": "Israel Adesanya threw out the first name that came to mind for him when reviewing UFC 335. December 12 saw Diego Lopes become the fifth BMF champion by stopping Charles Oliveira in just 58 seconds.",
+   "link": "https://sports.yahoo.com/mma/articles/israel-adesanya-pitches-diego-lopes-154813480.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797176893
+  },
+  {
+   "id": "e42c4dd415bbd548",
+   "title": "UFC 335, The Morning After: Forget Alex Pereira vs. Ciryl Gane 2, Josh Hokit vs. ‘Poatan’ is the move",
+   "summary": "With his back against the wall, Alex Pereira delivered one of the year’s greatest knockouts in the second-to-last UFC bout of the year. The Brazilian erased Sergei Pavlovich. A heavy right hand sent him wobbling in the wrong direction, allowing for the signature “Poatan” left ho…",
+   "link": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492265/ufc-335-the-morning-after-forget-alex-pereira-vs-ciryl-gane-2-josh-hokit-vs-poatan-is-the-move",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1797175800
+  },
+  {
+   "id": "f370cfb274ed7e19",
+   "title": "UFC 335, The Morning After: Forget Pereira Vs. Gane 2, Fight Hokit Next! - Yahoo Sports",
+   "summary": "UFC 335, The Morning After: Forget Pereira Vs. Gane 2, Fight Hokit Next! Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkJvWjM5Umc1bW84a3NxZlFKMUdiN0l6ZU5mTkZPdWExV0J5RTN4TXNPajd5NU9KSTdydXFtTU0yUHQyYWNXVERVaTBGN0lubUx3Z3ctRnFIN0xGTlRyaWJsVHdDeU5iV3ZrVWhyMG9FTzF4N2pJNWZmTTAydzZFRWNEcVFlNmE5czNz?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797175800
+  },
+  {
+   "id": "3436b73bcfd80dab",
+   "title": "Fans unimpressed by UFC 336 main card reveal",
+   "summary": "Fans want more from the first numbered UFC event that is coming up in 2027. On Saturday night in Las Vegas, the leading MMA promotion closed out their run of events in 2026 with UFC 335 at the T-Mobile Arena.",
+   "link": "https://sports.yahoo.com/mma/articles/fans-unimpressed-ufc-336-main-151457995.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797174897
+  },
+  {
+   "id": "12b6ef2ce7a1041a",
+   "title": "Dana White reacts to ex-UFC fighters indictment for alleged fight fixings",
+   "summary": "Dana White once again dropped his famous 'federal f*cking prison' line when talking about the indictments of several former UFC fighters.",
+   "link": "https://sports.yahoo.com/mma/articles/dana-white-reacts-ex-ufc-150142203.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797174102
+  },
+  {
+   "id": "311414870b0661c8",
+   "title": "UFC numbered cards moving to 8 p.m. ET in 2027, starting with UFC 336",
+   "summary": "East Coast Ultimate Fighting Championship (UFC) fans can finally get to bed at a somewhat reasonable hour. UFC officially announced during the UFC 335 broadcast last night (Sat., Dec. 12, 2026) that its numbered-event main cards will begin at 8 p.m. ET (5 p.m. PT) starting in 20…",
+   "link": "https://sports.yahoo.com/mma/articles/ufc-numbered-cards-moving-8-150035840.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797174035
+  },
+  {
+   "id": "b3bacecf3bc7f7f5",
+   "title": "Sean Strickland vs. Nassourdine Imavov 2 announced for UFC 337 main event",
+   "summary": "Sean Strickland and Nassourdine Imavov are running it back at UFC 337. The UFC announced Saturday that Strickland vs. Imavov 2 is set to serve as the middleweight championship headliner for the Feb. 20 event, which takes place at Kia Center in Orlando, Fla. This is a rematch of…",
+   "link": "https://www.mmafighting.com/ufc/526292/sean-strickland-vs-nassourdine-imavov-2-announced-for-ufc-337-main-event",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797174000
+  },
+  {
+   "id": "b1e7d485ac28880d",
+   "title": "UFC 335 Prize Money Payouts Revealed for Alex Pereira, Diego Lopes & All Fighters from Fight Card - Bleacher Report",
+   "summary": "UFC 335 Prize Money Payouts Revealed for Alex Pereira, Diego Lopes & All Fighters from Fight Card Bleacher Report",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHgtVkxobEpldkdUNzJPS1BaRHBSWlVrS1FybnVYa2szZ1kxSTVSM0NwUFRCeGlxLUNZOGdtN3pGZVEtSlg1UGUtSlhXUFpHb1dvYVdFT2hCZW1vcUdjdmI4Z3ducW0weDBoQm4zT2hoVzF6WGFZQnlYSk1mTU52SENjVVNjWFVwVm11a3BGYWQtRmluR3dkRXlmWkhLZ2ZrSmhYSnk2VXFPVkhvYzVJV2xGNWQ1SHQ5dUxOb3ZMWGk5ejcyQnRseGVn?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797172513
+  },
+  {
+   "id": "a2fbe25d5095aca4",
+   "title": "UFC 335 fight fallout: Best options for Diego Lopes, Alex Pereira and Charles Oliveira in the New Year - CBS Sports",
+   "summary": "UFC 335 fight fallout: Best options for Diego Lopes, Alex Pereira and Charles Oliveira in the New Year CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGhoTnNIUW4zZ3BiQkNHNU1RMVNBbzl0Qi16MFFSVkRlRmZGUFhGZUFGd0I4ZFZzckJHS2Y2TWpYSTFOeENnVnhPMGRJaEN5ZWlGZ0FzZEdDZTU0VGZsUXd5Tmd2RzZjdFBFUUs5UVZva212UE1EcUtvank4N0Q5ZVdVaWVRdHd3cVBzOUhnY2NfbC13bHhPa2pR?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1797172507
+  },
+  {
+   "id": "29e9b1103c9b7d94",
+   "title": "Diego Lopes reacts to potential UFC lightweight title shot offer vs. Justin Gaethje",
+   "summary": "Diego Lopes vs. Justin Gaethje next for the UFC lightweight title?",
+   "link": "https://sports.yahoo.com/mma/articles/diego-lopes-reacts-potential-ufc-140201292.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1797170521
+  },
+  {
+   "id": "2f93fc11b18940c3",
+   "title": "Alex Pereira explains UFC 335 speech aimed at Brazilian haters: ‘People need to be more united’",
+   "summary": "Alex Pereira silenced many of his critics at UFC 335, but he wants to move on from the negativity. The former two-division champion scored his first heavyweight win Saturday, cracking perennial contender Sergei Pavlovich with a knockout left hand to end their co-main event conte…",
+   "link": "https://www.mmafighting.com/ufc/526303/alex-pereira-explains-ufc-335-speech-aimed-at-brazilian-haters-people-need-to-be-more-united",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1797170400
+  },
   {
    "id": "e3ade2d007ffb77e",
    "title": "Alex Pereira wants insanely quick turnaround following huge UFC 335 win",
@@ -146,6 +1055,15 @@
    "ts": 1797163200
   },
   {
+   "id": "97eac5fe2dacefc1",
+   "title": "Diego Lopes Eyes Max Holloway Dream Fight After UFC 335 BMF Win",
+   "summary": "Diego Lopes named Max Holloway as his dream fight after winning the BMF title at UFC 335, while Holloway offered to run it back with him as soon as March.",
+   "link": "https://www.mmanews.com/article/diego-lopes-max-holloway-dream-fight-ufc-335",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1797163116
+  },
+  {
    "id": "9c291d23b49929e7",
    "title": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move - ESPN",
    "summary": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move ESPN",
@@ -216,6 +1134,24 @@
    "source": "Yahoo Sports",
    "kind": "news",
    "ts": 1797154215
+  },
+  {
+   "id": "5135077e2290a6ab",
+   "title": "Alex Pereira Wants A Quick Return After Knocking Out Sergei Pavlovich At UFC 335",
+   "summary": "Alex Pereira wants to fight again at the first numbered UFC event of 2027 after knocking out Sergei Pavlovich in the second round of the UFC 335 co-main event.",
+   "link": "https://www.mmanews.com/article/alex-pereira-wants-quick-return-after-knocking-out-sergei",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1797152930
+  },
+  {
+   "id": "7d7648ba3f09da32",
+   "title": "Dana White Says Charles Oliveira’s Walkout Made Him Doubt “His Head’s In This”",
+   "summary": "Dana White said Charles Oliveira’s emotional walk to the Octagon made him question his focus before Diego Lopes knocked him out in 58 seconds at UFC 335.",
+   "link": "https://www.mmanews.com/article/dana-white-says-charles-oliveiras-walkout-made-him-doubt-his",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1797152926
   },
   {
    "id": "f22c6b8817f3684b",
@@ -2664,942 +3600,6 @@
    "source": "UFC.com",
    "kind": "news",
    "ts": 1797023451
-  },
-  {
-   "id": "35449fcb7ede15cc",
-   "title": "Chris Padilla | Ready To Steal The Show",
-   "summary": "Streaking Lightweight Chris Padilla Talks Being Slept On, Challenges Of Breaking Through Ahead Of Showdown With Chase Hooper On Saturday Read the Full Article Here",
-   "link": "https://www.ufc.com/news/chris-padilla-ready-to-steal-the-show-ufc-335",
-   "source": "UFC.com",
-   "kind": "news",
-   "ts": 1797023446
-  },
-  {
-   "id": "a14f652ff60818d8",
-   "title": "REPORT: Caio Borralho set to face Top 7 middleweight at UFC 337",
-   "summary": "BANGER",
-   "link": "https://www.bjpenn.com/mma-news/caio-borralho/report-caio-borralho-face-top-7-middleweight-ufc-337/?utm_source=rss&utm_medium=rss&utm_campaign=report-caio-borralho-face-top-7-middleweight-ufc-337",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1797023435
-  },
-  {
-   "id": "452e712390be5e89",
-   "title": "Caio Borralho vs. ‘RoboCop’ Rodrigues on tap for UFC 337 in Orlando",
-   "summary": "UFC middleweight contender Caio Borralho will defend his Top 5 ranking against No. 7-ranked Gregory Rodrigues as part of the upcoming UFC 337 event on Feb. 20, expected for Kia Center in Orlando, Florida. That’s according to a report from Laerte Viana (via MMA Fighting). This ma…",
-   "link": "https://www.mmamania.com/latest-news/491363/caio-borralho-vs-robocop-rodrigues-ufc-337-orlando",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1797022934
-  },
-  {
-   "id": "cfd60345f5336b64",
-   "title": "GLORY’s Antonio Plazibat likes Alex Pereira’s chances against Sergei Pavlovich, eyes boxing match with Rico Verhoeven",
-   "summary": "Alex Pereira called on GLORY heavyweight contender Antonio Plazibat to be part of his camp for Sergei Pavlovich at UFC 335, and the Croatian knockout artist feels his fellow kickboxer is set for success in a third weight class. Plazibat and Pereira have big matches booked for De…",
-   "link": "https://www.mmafighting.com/ufc/524987/glorys-antonio-plazibat-likes-alex-pereiras-chances-against-sergei-pavlovich-eyes-boxing-match-with-rico-verhoeven",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1797022800
-  },
-  {
-   "id": "f8f9872bd696d23a",
-   "title": "Prelim Results | UFC 335: Oliveira vs Lopes - UFC.com",
-   "summary": "Prelim Results | UFC 335: Oliveira vs Lopes UFC.com",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QNVQtNnNtNHB2Mi04aUFEMENaTkU3WmtJQjdvVDBYT0pINmNLdzRQdWVOajNxZG01TEFXb3paNE5tZFgxS1I5dU5SWTEyQURzaTRBMlhpdnNFZzBZYVFtdlZaZWdVSDdhOEpJS2Zac0tIZVk?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797021850
-  },
-  {
-   "id": "caa72a8da820678b",
-   "title": "Main Card Results | UFC 335: Oliveira vs Lopes - UFC.com",
-   "summary": "Main Card Results | UFC 335: Oliveira vs Lopes UFC.com",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ydmE4cXlKWE9DTC1QNW1fRlA1OXcxRHNPRFkxMTV6NEh2ZEUxSWtzTEpCS2UwZTU0ODVUZTU5UGdlSHE2SDZCdW52QWNTWTN4YmloRE9nOW81NGluOFZKN3hLbFpsVmp6U0E?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797021850
-  },
-  {
-   "id": "e1201d108ca21317",
-   "title": "Junior Tafa Badly Misses Weight for UFC 335 Bout",
-   "summary": "UFC light heavyweight veteran Junior Tafa badly missed weight for his fight against Quentin Pasley at UFC 335. The post Junior Tafa Badly Misses Weight for UFC 335 Bout appeared first on HEAVY.",
-   "link": "https://sports.yahoo.com/mma/articles/junior-tafa-badly-misses-weight-204124525.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797021684
-  },
-  {
-   "id": "4e4f8667c2cb258d",
-   "title": "UFC’s first out LGBTQ male fighter charged by feds in fight-fixing scandal - OutSports",
-   "summary": "UFC’s first out LGBTQ male fighter charged by feds in fight-fixing scandal OutSports",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObUx5a2ZkbmthbWU5MjgzSjNSbC13YzZ3V0djMlJnUUhxNnBvdzF4dFZCZEhFUkNoQzYtYjNBVnZrSm5YQjN3LTRUbHRlLW9OWk5CQUVqMlNtdldIMGZRR2RVZ2NlQmhfeXNxY3FLQVNRRWM1MjRGQkNRa1lVODNVMW9rTUM4LWl4WXZjal9lNXYybnd3TU5tUlg0UFMtbFp6WC0zdGgycTI3MlEzbTQ1eQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797021600
-  },
-  {
-   "id": "a7a9b918e6300319",
-   "title": "Caio Borralho, Gregory Rodrigues agree to middleweight clash at UFC 337",
-   "summary": "Brazilian middleweight talents Caio Borralho and Gregory Rodrigues will face off at UFC’s upcoming numbered event on Feb. 20, multiple people with knowledge of the situation confirmed the news with MMA Fighting following a report from Laerte Viana. The promotion has yet to offic…",
-   "link": "https://www.mmafighting.com/ufc/525684/caio-borralho-gregory-rodrigues-agree-to-middleweight-clash-at-ufc-337",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1797021000
-  },
-  {
-   "id": "8b0d690e1b8dd592",
-   "title": "UFC 335 full card predictions: Charles Oliveira or Diego Lopes? Alex Pereira or Sergei Pavlovich? - Yahoo Sports",
-   "summary": "UFC 335 full card predictions: Charles Oliveira or Diego Lopes? Alex Pereira or Sergei Pavlovich? Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ09scTNvN1h5LVB0dHZuOUhJQ19GOGxld0NOSjVWbnF5TFE4RjJPWDVIbng3LWp2dVV5STllcG9yWHRRdW54b183M0xKTElFSERYRzM1Ty15NldWbGJ6WTRORXozak8xb2FmbFFsdV9FVVJkUGhqcHN6WmlXLUZIbFdqTl90ZlU1SkE0ZHhUYTRTd1QzbmdPWnVUOXN4VEVSX0l4cnY0bDk1d1dxWDUtbExzS2xaV2t0MnNiTEM1eGhBU3JKTDQzYUlSQ1VUX0NMSnlmZWtJRHJFTXZySE5Z?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797020040
-  },
-  {
-   "id": "a9b73b5444c2484b",
-   "title": "Tafa to surrender 40% of purse after missing weight",
-   "summary": "Australia's Junior Tafa will forfeit 40 per cent of his purse to his opponent after missing weight by almost 16 pounds at UFC 335.",
-   "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6gm3kgvk49lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "kind": "news",
-   "ts": 1797019358
-  },
-  {
-   "id": "c795fa9fff59a101",
-   "title": "Four UFC Athletes Are Bringing Their Own Style to UFC 335",
-   "summary": "Charles Oliveira, Alex Pereira, Brandon Moreno And King Green Step Into The UFC 335 Octagon Sporting Custom Venum Fight Shorts. Read the Full Article Here",
-   "link": "https://www.ufc.com/news/four-ufc-athletes-are-bringing-their-own-style-ufc-335",
-   "source": "UFC.com",
-   "kind": "news",
-   "ts": 1797019200
-  },
-  {
-   "id": "d18f1963e8fddcea",
-   "title": "Dana White gives measured take on friendly Carlos Ulberg-Navajo Stirling dilemma",
-   "summary": "UFC boss Dana White has made it clear in the past that he doesn't like when teammates try to avoid fighting each other.",
-   "link": "https://sports.yahoo.com/mma/articles/dana-white-gives-measured-friendly-194035052.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797018035
-  },
-  {
-   "id": "c67241284f4bea3b",
-   "title": "WATCH: Ring Mazagine Prelims | Fury vs Joshua - UFC.com",
-   "summary": "WATCH: Ring Mazagine Prelims | Fury vs Joshua UFC.com",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UcVdoNzl5a1lldmZ3ODFkVFZxaFFDdVFZT1pGdFMtbXg0amRvQjQzbW5SUTJKd2otT3AzU2xoRmNGOXVXb3Q4?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797016762
-  },
-  {
-   "id": "9d48cf89629c3efb",
-   "title": "Weigh-In Highlights | UFC 335: Oliveira vs Lopes - UFC.com",
-   "summary": "Weigh-In Highlights | UFC 335: Oliveira vs Lopes UFC.com",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WUjhoUjZOV2dWa1RUV1pqWW1hWEZLTVBGaE1oVkVvc1J5d3BpSTJLM2hOQkh5bHB4YWVEcGJ2ZGRja2gwaHBN?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797016761
-  },
-  {
-   "id": "5e8c3e7cd40cd5b2",
-   "title": "Video: UFC 335 full card weigh-in highlights with every fighter on scale",
-   "summary": "The final weigh-in of 2026 for UFC 335 saw all 26 scheduled athletes do their job on the scale.",
-   "link": "https://sports.yahoo.com/mma/articles/video-ufc-335-full-card-191030537.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797016230
-  },
-  {
-   "id": "81cafdce6e4be72b",
-   "title": "UFC 335 weigh-in results: UFC fighter accepts huge punishment to make catchweight bout happen",
-   "summary": "Junior Tafa needed a strange arrangement to stay on the UFC 335 lineup",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-335-weigh-results-ufc-190255435.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797015775
-  },
-  {
-   "id": "6c5581fc28cf1d52",
-   "title": "UFC 335 Fighter Forfeits Massive Portion of Fight Purse for Missing Weight",
-   "summary": "UFC veteran Junior Tafa forfeited a massive chunk of his fight purse to his opponent Quentin Pasley after their UFC 335 fight had to be changed to a catchweight.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-335-fighter-forfeits-massive-190026158.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797015626
-  },
-  {
-   "id": "d7070f3ae495a8a1",
-   "title": "UFC 335: Charles Oliveira vs Diego Lopes: How to watch and live stream, date, walkouts, start time",
-   "summary": "GOAL has all you need to know about how to watch UFC 335 from T-Mobile Arena in Paradise, Nevada.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-335-charles-oliveira-vs-190005880.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797015605
-  },
-  {
-   "id": "9ff9d6bcfb01c734",
-   "title": "UFC 335 Embedded | Episode 5 - UFC.com",
-   "summary": "UFC 335 Embedded | Episode 5 UFC.com",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iTnFNR0o0VWNOMUZrWmlBLTQ4YTRUTFFPRGFwM0o5OGRZNlZEUFBOZVhOYXlrSHhQZ3o2YUswZTZXbm5CNlg0?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797015261
-  },
-  {
-   "id": "07496e95c158922d",
-   "title": "Israel Adesanya confident Alex Pereira can rebound in 'scary fight' at UFC 335",
-   "summary": "Israel Adesanya believes in Alex Pereira and says choosing to fight Sergei Pavlovich is a testament to his mentality.",
-   "link": "https://sports.yahoo.com/mma/articles/israel-adesanya-confident-alex-pereira-185016352.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797015016
-  },
-  {
-   "id": "5ae265e77ed70e5d",
-   "title": "UFC 335 weigh-in results: 'BMF' title set; 1 fighter fined 40% of purse - Sherdog",
-   "summary": "UFC 335 weigh-in results: 'BMF' title set; 1 fighter fined 40% of purse Sherdog",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2Q2ZC1EWU9NSnBvNXFlMXJYRzhzNGlDZ2t1c2loLUdwUUZ1c0pTVU5DV3ViSkxrNzY4OWdTOEFwRjhJQmxSVzVkQ29wWFN4OUtud2t5Q3dhR0tNZkU2MnJEZkN0dTNYckNtTnYxS1NGc3FlOFMtWVlMbEhMS3ZBMlM4WktvYmFYR1FSeV91TkM0RkQ4cVJHSHFCcTFWUFd1N3BCUGJXakJGbkZF0gGyAUFVX3lxTE1KY0VRS3hRcFFiUXlYUFJDOFpXV2E4cGhJTk1JdlFmQWw2azBvVjYzZVU3MDMwQ21SQUptdnRGZVNpbzNxVVNGNlZKNGJpM2lkNEJJb1JkQkV2STBmSWlmWmkyV3R0QzlmbXNYNGNObUZvREhhUGR5ZmpzbnlTVnRRVmdRSTdLaEt5ZEtLc1BkU2NGcDVjSG1jZTFmR21aUHAtN1dGWjlUZGt2NzJ4Q3kyOHc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797014949
-  },
-  {
-   "id": "8eba09c4586d58d8",
-   "title": "BMF Resume | Charles Oliveira",
-   "summary": "Charles Oliveira’s Fighting Style Has Entertained Fans For More Than 15 Years As He Seeks To Defend The BMF Title For The First Time At UFC 335 Read the Full Article Here",
-   "link": "https://www.ufc.com/news/bmf-resume-charles-oliveira-ufc-335",
-   "source": "UFC.com",
-   "kind": "news",
-   "ts": 1797014349
-  },
-  {
-   "id": "353a12dfae12745e",
-   "title": "Alex Pereira is questioning himself prior to UFC 335 clash with Sergei Pavlovich, says UFC analyst",
-   "summary": "Doubts?",
-   "link": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-is-questioning-himself-prior-to-ufc-335-clash-with-sergei-pavlovich-says-ufc-analyst/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-is-questioning-himself-prior-to-ufc-335-clash-with-sergei-pavlovich-says-ufc-analyst",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1797013795
-  },
-  {
-   "id": "13fe3daddf3b8af0",
-   "title": "UFC 335 has become the undercard to Dana White's boxing circus",
-   "summary": "Between Eddie Hearn's relentless theatrics, AI-generated fight promos and a seismic shift in boxing's power structure, it's easy to forget that Charles Oliveira and Alex Pereira are fighting this weekend too.",
-   "link": "https://sports.yahoo.com/mma/article/ufc-335-has-become-the-undercard-to-dana-whites-boxing-circus-tyson-fury-vs-anthony-joshua-trump-182940925.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797013780
-  },
-  {
-   "id": "09f04c95c230277f",
-   "title": "Trump Signs Muhammad Ali American Boxing Revival Act Into Law, Backed By Dana White",
-   "summary": "President Donald Trump signed the Muhammad Ali American Boxing Revival Act into law Dec. 10, creating Unified Boxing Organizations and minimum pay for boxers.",
-   "link": "https://www.mmanews.com/article/trump-signs-muhammad-ali-american-boxing-revival-act-law",
-   "source": "MMA News",
-   "kind": "news",
-   "ts": 1797013398
-  },
-  {
-   "id": "94232d9ddcedb453",
-   "title": "UFC 335 'Embedded,' No. 5: Charles Oliveira, Diego Lopes exchange pleasantries then face off",
-   "summary": "On the fifth episode of UFC 335 \"Embedded,\" Charles Oliveira and Diego Lopes hug and laugh together when they cross paths at the Meta APEX.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-335-embedded-no-5-182026688.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797013226
-  },
-  {
-   "id": "1d3ac79f2d3b1581",
-   "title": "UFC 335 weigh-in results: Charles Oliveira vs Diego Lopes - Yahoo Sports",
-   "summary": "UFC 335 weigh-in results: Charles Oliveira vs Diego Lopes Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMktwazlfMmlBclJTaXBFTXc0SFFzeHpiZ2dVQVlmczFtSFFjUUtOalp3N3E4eExqVHMzcWxFb1dsYTBMRE9TcXVTS29qbHFLOEI5RWJBVjlPOVVUQlFjV0dQRWVrVEMzRG8xZlV0MW5aSWJ2SzNjNG1QeW56bXdHcW9aMHJRdHVFOEE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797012248
-  },
-  {
-   "id": "034236ca71dcf37c",
-   "title": "Former UFC fighters, coach charged in sports betting scheme - FOX 9 Minneapolis-St. Paul",
-   "summary": "Former UFC fighters, coach charged in sports betting scheme FOX 9 Minneapolis-St. Paul",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEhQbnVfTnBxWl9rZnM2NVF1N3AxcTBvVHZwdHRqN0NSRWxQbEFrRkl5UDN2NnN6MlQybUoxV2RQTjFxSmVwTTNNUHN5LUxuLVF2STd2R2ZVb1U4TmZ3cU51YnF0cy1jM0VTT3BHcjlvMUo5eDhTaUFLWDRfS2NoN0lTb2lZR1Fy0gGOAUFVX3lxTFBpZERyQUExYWMxWjR3TElhLW0weFl5OGlUZzVCUmhRNHNyUGJJX1RzUnJPM0d5SlhUSTZJOHBtVjFPNXJpd1hYRkhjemFacDBXQjBHUUwzYXBKVzdLRWJ5bWZUUWtYQmRyM1hXbVJtdnRmbkZGNEFqamVIYjdwaWJpRXJFdjRGVlRPcndIMWc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797011927
-  },
-  {
-   "id": "0c295255f499cdc9",
-   "title": "Charles Oliveira and Diego Lopes make weight ahead of BMF showdown at UFC 335",
-   "summary": "Officially Official!",
-   "link": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-and-diego-lopes-make-weight-ahead-of-bmf-showdown-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-and-diego-lopes-make-weight-ahead-of-bmf-showdown-at-ufc-335",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1797011735
-  },
-  {
-   "id": "d39fd230d8b2cd6c",
-   "title": "Dricus du Plessis turned down his chance to win UFC light heavyweight title, claims coach: “We both decided there’s no way”",
-   "summary": "No Thanks",
-   "link": "https://www.bjpenn.com/mma-news/ufc/dricus-du-plessis-turned-down-his-chance-to-win-ufc-light-heavyweight-title-claims-coach-we-both-decided-theres-no-way/?utm_source=rss&utm_medium=rss&utm_campaign=dricus-du-plessis-turned-down-his-chance-to-win-ufc-light-heavyweight-title-claims-coach-we-both-decided-theres-no-way",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1797009946
-  },
-  {
-   "id": "67354efd9c786ce5",
-   "title": "UFC 335 weigh-in video: Charles Oliveira, Diego Lopes lock in BMF title bout",
-   "summary": "Charles Oliveira and Diego Lopes have done their job on the scale and their UFC 335 BMF title fight is now official.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-335-weigh-video-charles-171252960.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797009172
-  },
-  {
-   "id": "9a37f6dca5f06160",
-   "title": "Chael Sonnen concerned by Alex Pereira's 'cracks in the armor' before UFC 335",
-   "summary": "Chael Sonnen shares his thoughts on Alex Pereira vs. Sergei Pavlovich, the UFC 335 co-main event.",
-   "link": "https://sports.yahoo.com/mma/articles/chael-sonnen-concerned-alex-pereiras-171027721.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797009027
-  },
-  {
-   "id": "86493271b4a13c08",
-   "title": "Results + Scorecards | Fury vs Joshua",
-   "summary": "Results, Highlights, Post-Fight Interviews, Scorecards And More From Fury vs Joshua, Live From Principality Stadium In Cardiff, Wales On Friday, December 11 Read the Full Article Here",
-   "link": "https://www.ufc.com/news/fury-vs-joshua-results",
-   "source": "UFC.com",
-   "kind": "news",
-   "ts": 1797008324
-  },
-  {
-   "id": "f9fc7bd48813f9b1",
-   "title": "UFC 335 early weigh ins video results, LIVE stream updates - MMA Mania",
-   "summary": "UFC 335 early weigh ins video results, LIVE stream updates MMA Mania",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOXpVLUdEU1NhS2tFa3lFQ3BSREVEc2MxRWlPNy1iUEVqVUVVdGRQUHV5MVFYeGdyWUprVk1FM3hQa0RYYlpZLVZmQmlrYWZ6d2lmLXpBUXFBYU1OVl9fOVJCbTRUSHpGWXAydllaUEhTazVuRHFlSHZNMF9CSmN4cGZRRGk0MjVzQUs1ZUFaQ254aThhbmF4RHY5bmRFSnUxZVB3aEVaQTJodUZoYk83SnU2b3Nlc0R3Z050cW5YOWJNUFhQMjhyVUF3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797008140
-  },
-  {
-   "id": "c5eb1f95de1e006e",
-   "title": "LIVE! UFC 335 Early Weigh Ins Results!",
-   "summary": "Ultimate Fighting Championship (UFC) is just one day away from the upcoming UFC 335 mixed martial arts (MMA) event on Paramount+, headlined by the lightweight “BMF” title fight pitting Charles Oliveira against Diego Lopes. Elsewhere on the card, which pops off Sat. night (Dec. 1…",
-   "link": "https://sports.yahoo.com/mma/articles/live-ufc-335-early-weigh-165540212.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797008140
-  },
-  {
-   "id": "6f5efad48e5b86f6",
-   "title": "UFC 335 DFS Breakdown: Model, Preview, Picks for the BMF Title Fight, More Saturday Fights - FantasyLabs",
-   "summary": "UFC 335 DFS Breakdown: Model, Preview, Picks for the BMF Title Fight, More Saturday Fights FantasyLabs",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNby1hYlJ0d3VhY3lVYXFucWNyaHlBam1WLTE4ODlsN2ZkSHk5QkR2ekxCck16VVVGQ3czMnJDSllQNjhyYUx1c1gtQ0pselhJdjl6dlVLUW5zYmtqOWNXNUI5b29qc1NNaVpaMFkwaGkwNjhfTVVicmpINThaLWlRakVSTmVoNVAtZm9UelhLdTdIV1lqdVZQTWhIa09tR1k3UEh3QVVGQjNteEhWN3NheXpCRk10UkdMbzkyMWNhVXh2QQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797008001
-  },
-  {
-   "id": "14c0501ae2499392",
-   "title": "“I Have a Good Chance”: Alex Pereira Has His Sights Set on Making UFC History in 2027 - MMA Sucka",
-   "summary": "“I Have a Good Chance”: Alex Pereira Has His Sights Set on Making UFC History in 2027 MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXh5UnUyM0xrYnVocXJ1aURBaVB4M01iMUlSeWUtZXRIdDBBVEpoREpjbU8yT3I3bllkaUpVSlVGMV9ONThtZW9rMWxpdDJkNklkRFBON1JYMHFacmhvS1lJQ1pGTGNnanlvSUg5T3JUWGNVMWkwZl9SXzNPdm94N2ZVZXVIdkhRMzhMazBLeWRSUEdvT1NGd2VUQS1ETlpfM3BnaXdENzBTczlVdVE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797007063
-  },
-  {
-   "id": "49b4a4345284fb6d",
-   "title": "Former UFC Fighters, Krause Indicted in Betting Scheme - Casino.org",
-   "summary": "Former UFC Fighters, Krause Indicted in Betting Scheme Casino.org",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1gtVjVyTFNPMVlNQTJJNDNfMUtBNTFEMXlvNXlkODVEZTNBMDVlVWI3LVV1dDRNUlBobkM5QjhOVmZ4dC1IR3JUaFJDbGFQRU1qR0JCX0pJdWJXb0NhQjdYUm5HMzdKN2ttbll6ZVpCQnFZelRsRlFyUFowS3VPdQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797006890
-  },
-  {
-   "id": "d985268a74f815ec",
-   "title": "Former UFC fighters indicted for alleged scheme of match fixing, bribery - 6abc Philadelphia",
-   "summary": "Former UFC fighters indicted for alleged scheme of match fixing, bribery 6abc Philadelphia",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83YnVnTm9fNVM4bmItQ3VULU9TTDJfRDl6UnVmVzJ5Q2hBRUgzcVF1WVRTMkgwRXJDQlRxNWw4c09OMUFtcU8yczRTZFc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797006113
-  },
-  {
-   "id": "e46c440320711921",
-   "title": "Ex-UFC champ explains why Diego Lopes' approach to fights is frustrating - MMA Junkie",
-   "summary": "Ex-UFC champ explains why Diego Lopes' approach to fights is frustrating MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWtISnlPSkh2TzVZaG83RE13QWJfTHVxNEE1aWxQTVdFVjdWY0R5SnYzOEpyc3NsN0FvMGYwSExEMXVPSXo5bUVwQ3NLSmM4MFBQbzVrUzFTY055MUF0MUhwX2NHbWRpbVhwVjB6bWVpcm5nMHFubFQ1YXBMZURDcWN5UWJibXVPU1JkbHJyLThsdlR0MGZIRkVYQ3lPazRmdjBDVGNCai1ycy13MWxBcnQ3blota2tYWDhyTFBqY3N1RFp1RmVr?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797006000
-  },
-  {
-   "id": "812f622244ea155c",
-   "title": "UFC 335 official weigh-in results: No misses for 2026 finale",
-   "summary": "Follow for results from the official UFC 335 weigh-ins at the Meta APEX in Las Vegas.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-335-official-weigh-results-161533208.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797005733
-  },
-  {
-   "id": "2cca415460998f6b",
-   "title": "UFC 335 official weigh-in results and live stream - MMA Junkie",
-   "summary": "UFC 335 official weigh-in results and live stream MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTU2U2kwMVd4SDBYM1JmODYtc0xIMm5hTTByVllPamt6MEUxNlhQTXU1R2JGNEs0bG9CSThXNjYwREc5bDYtaVo0LUU4WWhIdmVKU0ZwTU9lSjhpNmtrSlpjRTkxMUc5dklZQjlkU2kxc2VTRTV3eUpsdFBjajBUejNwSTh3dlV1RmozR3dLcXVVd2YzTTNBZHBUYXh4UVl4S0w4VmJRRkNkMDlpR2xDNGlEWTdXNlBoVnZHLXhVM3pKRmI4cEh6bFBHWXdVVG1tZFE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797005700
-  },
-  {
-   "id": "c0c0fe6f53d35e8c",
-   "title": "Federal prosecutors charge former UFC coach, fighters and gamblers in alleged fight-rigging scheme - Latin Times",
-   "summary": "Federal prosecutors charge former UFC coach, fighters and gamblers in alleged fight-rigging scheme Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNclNtdkV6Y1VRMkpwYTZ6S2dqODRESFlnRzJIbHotX1dLSFJKN3NDV2k0d1oxZjcyWWhnM1hyUXFIVVRNSEpqZ051NGU1VXZsN29tdy11V29VcFJ5TU1KUVlSMTBCWjJSeTlTa0k5OUkyY3B1TXI3YjZrSU9pQkVvcXVFQ2g1MGtnTFh0OWJLRQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797005508
-  },
-  {
-   "id": "28571ef9e9868879",
-   "title": "UFC 335: Charles Oliveira vs. Diego Lopes Full Prelim Fight Card Picks & Predictions - Sports Illustrated",
-   "summary": "UFC 335: Charles Oliveira vs. Diego Lopes Full Prelim Fight Card Picks & Predictions Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOUY5R0FwdDF1RkpKT01xS2JMaDRndTBIbkNMVUJMdzdDOE5HU1Q3QnliRE84OGpqZVdObHZvcEgwSjRtaTQySnhTV1BqbE5lZG9oaG83TVIzLUtzOFlFbUFSTWJvd0lNUzFXYmltcjlscVlpZmVUN3FPeHdyQmw5SDlGZl9MOVpIVjNCcG1pQTNLdnl6Tml5QjlGLXdkUEJ3RF9aSDdWcC1acGp1SC1aVW0zWkE3eENYOHc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797005429
-  },
-  {
-   "id": "1fc9fb0191c83465",
-   "title": "Umar Nurmagomedov gets a new RAF debut against recently cut UFC star after Abu Dhabi jail release - Bloody Elbow",
-   "summary": "Umar Nurmagomedov gets a new RAF debut against recently cut UFC star after Abu Dhabi jail release Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzY1QnVISEpNRWp6SFZxQ2U4QVFyMnJPRE5xN3c3N01xSmVYS2RaLXNZWFVrUldTbGdhQmRnWVJ2ZkloT21EcWo4dXVzdDNndnFhb05DbjhMdmRoTkp4RDNKOUdmSV9TRkFSdUZkSFV5QUFvWEV4MTdubTYzc3psMlVMa1prcGFINWtWTnp2NUwxSER4QXdnX2t3cEUxRWVKRW1zbUZKUGdsZHlxVWQ2MXF6QUQ3VzJ1SWdKSjRRTHd0YTBoUVFIUU5oRnRVUQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797004800
-  },
-  {
-   "id": "6a471199a1772c9a",
-   "title": "Suspended UFC coach, 2 fighters charged in alleged scheme of match fixing - Global News",
-   "summary": "Suspended UFC coach, 2 fighters charged in alleged scheme of match fixing Global News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnRnVGVDWTViTWdfc0hsY21BSC1ReTRsa2NYOFJKTGppRWMxd1F0MW9xcmZHZGtqQkJ0d2ItZHliVVBaYUtxR2VHN05xaE1fTkVmd1pVWVFXa240SGc3ZHdOZXA3R3g5TjJSd1R5S0JJdHAxcXVSNWh3M2JKaTVxcF9peUoxa2FmdTZFSThzLUNoak1lQlpBREUwNGZPMnZTelhr?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797004555
-  },
-  {
-   "id": "10a4a996e996bd1a",
-   "title": "UFC 335 predictions: Expert picks, odds for Charles Oliveira vs. Diego Lopes fight card in Las Vegas - CBS Sports",
-   "summary": "UFC 335 predictions: Expert picks, odds for Charles Oliveira vs. Diego Lopes fight card in Las Vegas CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aQzQ2dldiX2FqRmZjQlNZNDlzVVlybTVkVEI0NFJWS1psUUFDTC1HNG5nNEhOX2dxS2RhOGhRcDI3TldBWk43MzlMMVFzOExDby1uN0dXVTVTWTFBZmU3TGU2bHpjSXQxSzdzRjAtUnlaaW9ZR3Y3SWYtSUJuZw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797003952
-  },
-  {
-   "id": "c62b58cc10d16425",
-   "title": "Fighters, coach charged in UFC fight-rigging scheme - ABA Journal",
-   "summary": "Fighters, coach charged in UFC fight-rigging scheme ABA Journal",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWXVieThZdTZ6NzJKdVcwRFlXdHNHOElDSlg2eFpwaHc1VTlsUHFSQjdraURURzdWZXJNaDRIdUg2N0wtM09DX0hnUFhRN2E4ZzNUR1I5cEJvMHVXSGdKODFNaGQ1U2VjZ1lKMzUzZTJNTjdKTEhabFZ5cG5VLXo3Q0IteVZxY2FMOV9DalNSVHg4dVJL?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797002820
-  },
-  {
-   "id": "55ea9e6ac92cb25e",
-   "title": "Moreno vs. Johnson: UFC 335 Preview, Fight Props & Odds - news.bet365.com",
-   "summary": "Moreno vs. Johnson: UFC 335 Preview, Fight Props & Odds news.bet365.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUNHUmtQcmxfcGhEOW0yVGVlUG4weFEwMDhtT2hCZ295WUExT2tVNDRzZ2lvdkMyUk9UaVc5ZUtGUDFzWGViczBNVnZLRFo2dXdfX2NEdVJlTjRWZ202ZmVmd0RPbzFjQzh6MHJKczdzQ0cta1JtWWhOdHdOeVhwS1RGSS1MUGE5QUdJRVNFSVFmNFdRRVVyc3Z3WDNyR0dvMWtqYk9xczNSSGk2am5TMUVn?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797002771
-  },
-  {
-   "id": "f0976fd5ba65c6cc",
-   "title": "UFC 335 predictions, preview, and analysis",
-   "summary": "Ultimate Fighting Championship (UFC) will stage its final mixed martial arts (MMA) fight card of 2026 when it brings UFC 335: “Oliveira vs. Lopes” to T-Mobile Arena on Sat. night (Dec. 12) in Las Vegas, Nevada. As the name would suggest, UFC 335 is topped by the “BMF” title figh…",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797001500
-  },
-  {
-   "id": "60599dd069b82d69",
-   "title": "The Rigged Fights at the Center of the UFC Fixing Scandal - WSJ",
-   "summary": "The Rigged Fights at the Center of the UFC Fixing Scandal WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQlFVSGdtWE52Q0N6ZVlBY0RYaFZlODR3Z3dmX1czV2ZtOHpvVHp5MUNBN0tXX1VadjFpb0ZDNE9LUjJjNVdvVlF5d3BDV1dVRWZPSGdjOWMxbHlWVDRwYWg2X3hXUWg4cmZ6aXJNSi1vOWszVFg2NnNQaUNhNU42Q2t4alllVENpQXRZNDRvaWdoZFpQanE5NQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797001500
-  },
-  {
-   "id": "2919b2ae3ad66db6",
-   "title": "UFC 335 weigh-in video: Oliveira vs. Lopes",
-   "summary": "At the UFC 335 weigh-ins, all 26 fighters on Saturday’s UFC fight card step on the scale Friday morning in Las Vegas. Watch MMA Fighting’s live stream of the official weigh-ins above. In the main event, Charles Oliveira defends his “BMF” title against Diego Lopes. As the BMF bel…",
-   "link": "https://www.mmafighting.com/ufc/525512/ufc-335-weigh-in-video-oliveira-vs-lopes",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1797001200
-  },
-  {
-   "id": "3c0f530f65357a52",
-   "title": "UFC 335: Oliveira vs. Lopes live weigh-in results and video from Las Vegas",
-   "summary": "Follow live UFC 335 weigh-in results and video for Friday's official weigh-ins for the Charles Oliveira vs. Diego Lopes fight card in Las Vegas.",
-   "link": "https://sports.yahoo.com/mma/live/ufc-335-oliveira-vs-lopes-live-weigh-in-results-and-video-from-las-vegas-150000644.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797001200
-  },
-  {
-   "id": "c5a5906dfbfde9ca",
-   "title": "Charles Oliveira gets called ‘weight bully’ after live streaming brutal UFC 335 weight cut on TikTok - Bloody Elbow",
-   "summary": "Charles Oliveira gets called ‘weight bully’ after live streaming brutal UFC 335 weight cut on TikTok Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU25oZnpkOEZDQ2FjRkF2aDhqSmZmdXY3ZWE5eUlKZU5ObmlMSS10SUhiUktOREN4alp1QkFINTZlbDlJZ2JFNGx2YWZUZmpWR1c1c2o2S1pHY1ZQelJjSzlKZkpiSzZ1akd4cURIVVZadk1kSF8zU2NnNGR0M2tDN1N4QmNMMUF2ZTRlTjY0VTd4WG1lSHIxYV9pUXU5VzdvdVQwVS10OXdxajJYUDBVUnBueHp5aERpdWpyTWtRSlVNUFlBY1ljLVM3RFRqRHc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797001200
-  },
-  {
-   "id": "13ca0c0fffaccb4e",
-   "title": "Federal prosecutors indict ex-UFC fighters, trainer on charges of taking bribes to rig matches for betting profit - Steamboat Radio",
-   "summary": "Federal prosecutors indict ex-UFC fighters, trainer on charges of taking bribes to rig matches for betting profit Steamboat Radio",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNblZrWURSb1QyT3NoVkEzSnVVVk15dTJjLUtzeDhhRURmeTFHUWNPRnlKNGVjcmdqSEhJZjRvZkgwSHhKMWNGWUJJV1BhNTMtZnlYUWZETHVWSHl6dGtZM0ZGTTA4YUh3QkdaRGlvVGtaY2pwVmc2WVBrNnZfSU1NWGgyVFVhMXFKZ0t0U190Z2N0enFsQWwycklMNFhieXBPbGxXaHoyM2dSOTFScmVEaGJtR19CRnVfLWJrRHBCVllMZHVMc2ZXSXFzWklTaTgzNk9yd2dWYVJMbU96S0NxeFhaRF9ZdVFMVlNF?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797001010
-  },
-  {
-   "id": "9ae646b939eb5b38",
-   "title": "Charles Oliveira vs. Diego Lopes breakdown, prediction for UFC 335 BMF title fight - Yahoo Sports",
-   "summary": "Charles Oliveira vs. Diego Lopes breakdown, prediction for UFC 335 BMF title fight Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMENpemhFLVk1UlBQWWNSdV90UUdHRWd2X2NlcnFKYWZVTTc0V3ZwUmZBUjdfeDQ0MC01VHVYVkFkbUFXMkxGcDR4M1lVVUVtcU1KbGxPVDVLeFBzQ1hwZ19iLVNaRXBVMDVlYXpVUUVHa1FKXzN6Q0g4TE1aUHJiSWcwelhTUjJtOHlMZDFmOA?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797000786
-  },
-  {
-   "id": "a1a75145488da9cc",
-   "title": "Alex Pereira vs. Sergei Pavlovich breakdown, prediction for UFC 335 - Yahoo Sports",
-   "summary": "Alex Pereira vs. Sergei Pavlovich breakdown, prediction for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzlBUXgzYWthNHI3YWlBaVZoWEhPNTZOdDBrRkFfTHBSUWxPc1d3c2dvZE9MY1JSc3JjNThzM0ZHNUhhOFFyUGhWeEFSd29FRVhKYmR1Zm56U3liOEpxNUN0MHlTWm1UVHhzNjFJMGRRaXN0M21DZEZHMGVpWlNrVHBGbVllTmNJdGJXRHpRVk0?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1797000750
-  },
-  {
-   "id": "7bee2639cf203991",
-   "title": "Charles Oliveira vs. Diego Lopes prediction, odds, pick for UFC 335 - ClutchPoints",
-   "summary": "Charles Oliveira vs. Diego Lopes prediction, odds, pick for UFC 335 ClutchPoints",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPekl5LXRQcV9oMFpYaDctSlJqN2V3dHpHcGY3TkZyVG1IWnAwc3BwUVFkdDJBRWpCV196ZWp2b1Q5OWJNT2JzRkk4MTJGYTNqUmZtX0Q2SjUyYXNTRUVFSzZ6SndqWE9aRk8xYTJjbkxHNFlXanpubzhfYndwS2psRnlxcDBuQmV3cUdJYlFiY3NRcU5odmFrM1hudEUydw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999542
-  },
-  {
-   "id": "a92f6d4a91b170e4",
-   "title": "Sergei Pavlovich vs. Alex Pereira prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Sergei Pavlovich vs. Alex Pereira prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlFZd1dWUzVmb1pCZmJHLWxKNW9lc0tSMHUzazkwc1RldzYzcElSRXdKa195bXBwa01nX2VZV3dEcXhqRVp2RlRhbjkzMThHRVlQOG9Ra2ZpNTQzS1VKX1k3UExUQ0JsNjM0em1CeFQ5NTg1WWJtMU9ldVJ4cDREeXM1aXdQbFB0WTR4NVN3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999383
-  },
-  {
-   "id": "bf452fe2bc309023",
-   "title": "Major Fight Reportedly Added to UFC 337 to Support Rumored Sean Strickland Main Event - Sports Illustrated",
-   "summary": "Major Fight Reportedly Added to UFC 337 to Support Rumored Sean Strickland Main Event Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHZvV3lySkdCWm81cy14N3k5c1doUmRacVFlejVxVjB0MWdjWTZZLWdnVFBVYU13UXFHV0JXamM2YUhQSUV5X1R6Z25vLXVjNHg4Vk83eGs1ZU4wUEpvWmozd1JoeFZYM0RHTlU1R0tlYzF4ZWRhN1JXbENIUXpJdXV3eFJRWi1yQkpETGhfUV90em01OWNzckhZbjZ4S21VVnZ4Qjluc0Fyb1dKNXkzV25Uc04tM0ZFMVE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999356
-  },
-  {
-   "id": "002367083108abde",
-   "title": "Brandon Moreno vs. Charles Johnson prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Brandon Moreno vs. Charles Johnson prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVY0ellRamV1Tm9rWHRsWl95bFA2QURxUjNncnQ0V3Z1VlRPUzFKTVV1WkpFOWpKWHh2VnotVEx4T3lSWTNHTDRhdE52RzRadGxPbE5rY1RMUW9mZS0zNndaanNmTXh2ZG1UV3pzQm1YTjF6ZTBhenhhTEFMOVZpTi15QzNUREFGcVB0TWpVWQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999341
-  },
-  {
-   "id": "647707d8680eeba1",
-   "title": "King Green vs. Jared Gordon prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "King Green vs. Jared Gordon prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUmo5Yk9qa1R5bllacVl0Z2VGYURZdG9IaUxQU1ZwN2tvU2hsMlg1dzBxYnlfNWJlNmhzUkUzVTNqTkYxa3JObTNTczZ3bEpycFRMZVN1X2JPeFFVb1kwSnZQcUpKcjluRVUzdm5RSEFTdXRwdFc5SzZ0Ql9iQ1pNdTBqXzJOQQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999259
-  },
-  {
-   "id": "26ec420f210f2a4a",
-   "title": "Damian Pinas vs. Chris Ewert prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Damian Pinas vs. Chris Ewert prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkJtaDEtSEFjbHJRd09QQXFfX3pyZ0k1Y1lkZFBpMEI3dzRfSjV0aGNSenRDbjFlYzNZYk15eWpQR2Y1Yno3dFBRdUJXeXJPVDVlWkFCUXBTS003ZjlPMlRQaU14ZjBZVVB1NVNRWWVKTkQ3YVNEWWZqUVpWTWUxSmotelo1WUU?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999215
-  },
-  {
-   "id": "a3b1306546b9d570",
-   "title": "Kyler Phillips vs. Ethyn Ewing prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Kyler Phillips vs. Ethyn Ewing prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY0Vxc2hrTENXX2JtcmlHQ3lwbWE1RHNQSHRZVlhQOE5XY0llVEZyc09xS2loakhuMmVVNzBYYkJYY19OVDRJOHVRZFZNclRsZnB0ci04TjhlMkNDZWpCemtLZmxmb1NGNWFFbVZaU3luUm9xMlRXaldKVW51Y1d1MEt6M0hYZEJUWXc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999108
-  },
-  {
-   "id": "67c6a8a342d9d101",
-   "title": "Chris Padilla vs. Chase Hooper prediction, odds, pick for UFC 335 - ClutchPoints",
-   "summary": "Chris Padilla vs. Chase Hooper prediction, odds, pick for UFC 335 ClutchPoints",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMU1nVFBYbmhSbzhocDV6LU1SOEJ6aUZOTGNhekpqOFlyNE1OTzZidjlmcDVYbjhYVzJzVlRLelFiZ0stVWgtdGtIZWVrT2hiR2lGYTVJNDg5bGtoSklMZU5waXNZNFpRaGQ5X0Jjczk3VTR6TlVSQlhRLUI3cXJSZDltdUFfZ2ppanduWlJIamM2UFI2enFCTVo1WQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999040
-  },
-  {
-   "id": "c1e62985eaddbbe1",
-   "title": "Former UFC fighters indicted for alleged scheme of match fixing, bribery and fraudulent wagering - ABC7 Bay Area",
-   "summary": "Former UFC fighters indicted for alleged scheme of match fixing, bribery and fraudulent wagering ABC7 Bay Area",
-   "link": "https://news.google.com/rss/articles/CBMiwwhBVV95cUxQYWs2czU2dmw0bVVVZXFXeEQyR0c2d0loVTR2WVFrWmR0aVpPV0dfd3BFb3JUWVRDdDYwcXMwanNlUjFBS1VJa045TWFjQ1FRLWJDRG1sYll2MGxOYnVVc2dYN0szQkVVZkRkb1NiMFlPbG5SemtZNFdCa1Yyb0tFNFoxbWxfUF8tN3UtQ0I5YTBKck1xNmo4am5CRmYwVkVvVW50VFBJcVAzZWJxWFYyYjRuZWVNUllLRHVfb1U0b2JhV25JMDVKdVN6VWVlSU96MmJKbmMwWjFXMEZRRTZ5UlFIWml6ODg1b296aWN2ZXdZTXF3UlBYTnk1bkI4U0diWWpfXzZ4UlVIT29VMll3M2pQeDFvaDg4alN2WHZmYjkxME1RNXItY3BUdVozT1NMbkdWbGhYOHBabGtiZktrdGNkMUNQTWpDblp6b196MHhHWF9VV0tuOUZQVWh5NjZrQmJIdlRNSjhHYmNMTGFJSG1jdEpCdmlNckFPZVVlSXg3am9IY0NNU2M1Q2JUaURQdkVucUVJTEN4RU9BdzNRb1g3M2lXOWVmY3p6LUxFYVlINndOT2ZmaWlTM3g0WHJCQTBaZGNvWGUzVjVhNVU1T2RNQi1yaGp5UmpsUXE3YnRpblJwMlpVTVBLdm5xMGVsbUFZbmxmQ3oyX0VvMnVFN0lHUDdVR29seDd1Wm91MXp0SzRvYllQeVBXZ0dfMExCZnJuOTk2dXRpd29MMUlHTEhSUTEtQmNXM0ppdUZpemd3ZnFPTWhnTUp6YkoyTzVmRzc2U09hWjNHa1VGMVoxcEdTQk9hTk40eTZLVEhKaHA5TXdGS3RCalIxTEZSLWtnMzJuNVRuNzJQYnNpWDQyY2xJdjEzdDN3V3ZMOFpnUjdaSlFrWXRRUWZiLTd3UWpHRk1PT0FiSXJ6RldZbVJUVVJUUVlrcDRScC1neEY3b1hJRkthWW13OW1QTDdZcEJWMU9VT1ktZVhZMEhEQWN6SXNqSC1scmgtbHBrejNJTUl5MGVEbS1pTDhpWUVoZ3Q2bUIzTEN1cVZDUEVfT2U2dmt5WkItREVKR2lLZloyaGdSX21zV0xKemJBSTVuekRmSkVTaWV2Mkl5Q2RLLThyaF8wNzhyWU5pLWV0MG8tNWo2algyTk9HTFh5eUxMQlMtcTFOcDA3dmR2a1huUl95WlNEYnJEMzVCZ3YtaUllSGdYaVBhQU5DblZFM2RRMVhDRHBNa1BVc2pXWV85T0FDampkc1l6UjJacjRYcEJfanlsNFJTV29zV0I3ZGxNUEc3aWJsWFBnSWZ2YjJMZE9LOXNEX3R1bmtzMDVDZGxsYjRsTmNnNzVnTWk2eFZLcUJHSm4wcTVlMmVZR2F5MWJIbTJlcFBtZWJjSlVCdWpDNmttU3hqWDNLOVB5Y0VpUVhHeE94VE9sTFFLdVJJc1U0N01PMA?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796999011
-  },
-  {
-   "id": "929e482e8683bbb4",
-   "title": "Chris Gutierrez vs. Cody Haddon prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Chris Gutierrez vs. Cody Haddon prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTZaR1p1blA2VGpDSXJhSGNMR0dFRTR2NmhVM05tUXB4ejlCcmR0cldKcWdzd0FTWHpybzBscVFRZmhCeDJsb011ajh5VU9Fek1ob3htTDdPWFBTejFPVXE4bXVVZkZXNkxQandWVzRsUE42Q0RreGFQY1Q5V2U3M2c4emlTMFlHSDBN?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796998951
-  },
-  {
-   "id": "47692dc95576bc6b",
-   "title": "Junior Tafa vs. Quentin Pasley prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Junior Tafa vs. Quentin Pasley prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeGFPUlI1azdodExjdU83TGJoR2p1RWlhZkVUQ3h6VHBYWXlqYml0YWxudHNkWXQ3MnV4SmNuYjVkWDUyYTRHc1lVa3JOWXJQRFVUNGtOdnphcjVNTHdQRldOWXhsY0JuUlVrb1lEdTFrRjZqd3A3RmRzdmltQ1h4LUMyZ2MzYnlhVVE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796998910
-  },
-  {
-   "id": "ad3e94646cb83b73",
-   "title": "Jacqueline Cavalcanti vs. Michelle Montague prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Jacqueline Cavalcanti vs. Michelle Montague prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQME5kcDU0QWhfamlFeElGTUFMTHlhQXlrTmtldkxSNkFYejdOV2xZTlhGbFNSaHdhWE9FY2ViRFI2WEhuRzRkVVd2NGo3WGw0NjExZnk2UUV6LXpIMFFodjd5XzcxWTh0OG9HRF84bTlMajJEOU12V3lTd1M2dnRDS0JEa00xeHpiZmhKNFZkb0JSM1VRajg2aDFuUQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796998870
-  },
-  {
-   "id": "8d07e6137c7b4316",
-   "title": "Oliveira vs. Lopes predictions: all 5 UFC 335 main-card calls - Community News",
-   "summary": "Oliveira vs. Lopes predictions: all 5 UFC 335 main-card calls Community News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHpPem83SlBGV0E1R1ctSXBBSDZJNHlTZS0zVF8yLUs3eG0xd1VoTVU0YVRGNUhscTJCNGV4U3lzSkhiQVVSWS00VHE4ZXA2Rm9HVU1xc2thN29fRHgwQ3NFR01ieEtOLUp5aDZEcW1zMUc4bDBLckhFR19lcmNrUnYxb3lLZWtBOGVFVzNYRnc1dTVDbDAzd1RERnpkNHBLQ2hpYk9QbTgyb00?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796998845
-  },
-  {
-   "id": "f5d362cdbfffba76",
-   "title": "Angela Hill vs. Shanelle Dyer prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Angela Hill vs. Shanelle Dyer prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNm1JcVdSX1VwMTNaYkNJNGxSZXpoT25sbUdfZjBHWnJWaTVTY2lsbHN3NUVobmpjNXk0eFBUT3gwaXNBWjFvbnh5M0xGaWgzQWJkV1FybF9QZHdlTndMeE1DcmoyNG5QY1pSaDJZUUZ3T1k3Qmhmb00tZDVnWjBPTVVQMUxBbWMx?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796998775
-  },
-  {
-   "id": "e67a1a8ce32df2fc",
-   "title": "Nilson Rojas vs. Roque Conceição prediction, odds, pick for UFC 335 - Yahoo Sports",
-   "summary": "Nilson Rojas vs. Roque Conceição prediction, odds, pick for UFC 335 Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNakhUVjZTS1JVWTE2NnVyZEl6SDNnRWJvN2RTTVJkeVp1YTNtajRUTXB2ZkpkUWJkdVFtOEl3bkNNcUZZb2YyNlZMN04tMzU0Z0swbzNpUWNURnhNRE5URXVrUGJkRDBpbE9HVnRGS0RzN2dldTRoOXJldkVVeHhwemsyTG4wZThB?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796998732
-  },
-  {
-   "id": "eac6d0c48bbc84e0",
-   "title": "UFC 337 gets its first big-name fight as top 5 middleweight reportedly joins the Orlando card - Bloody Elbow",
-   "summary": "UFC 337 gets its first big-name fight as top 5 middleweight reportedly joins the Orlando card Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWJNdU5PdExaY0VFQlQ1Q3pPaC10cDlfZGN4RUhFdzRyUlFDa3FvYVlHUVl4ZVhGQUQza0xmbUFSV0NfcVFiYjBPNU5DVm83X2JnbDlxNVdGM2RSTTZjNTBWT2dxRmZGc0tfVk96OWpTT0pRT2N0YU45cnZjanp6MHRmY21jRUhLc2s4UnBMbHZGVXBWTmJRVVhLSnc3cGViVTExWXQxM0FYeUlsa1FMQm5KdzVnd1F1UmdPWEtJbXVDUmJYTmQyRg?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796997600
-  },
-  {
-   "id": "8a0fe3f111656f54",
-   "title": "UFC 335 predictions for Oliveira vs. Lopes - Lyndy's Sports Annuals",
-   "summary": "UFC 335 predictions for Oliveira vs. Lopes Lyndy's Sports Annuals",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNDB3N1JpNVdHclVrRlBZbUI1LVk3dHlKZDRZTWRSMFNkWGhPMVEzTTZIYmZIY21KYWt1MjJPU2xCclZ2ckV3VnFyU2RoeXdTSEZKeXVuajN4RGhSbEFJVGlDSm13SkdPTXFNYUlwbzdyYk9UWFBGd0J4dXpHdWQyZldCQTFOQQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796997360
-  },
-  {
-   "id": "e81ec3d42e28ecfd",
-   "title": "UFC 335: Oliveira vs. Lopes Live Fight Coverage - ESPN",
-   "summary": "UFC 335: Oliveira vs. Lopes Live Fight Coverage ESPN",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JQWI2aW8yaTJlR2t0SG90dDNzTWR3ZUR1bW01ZjRiRTMyR1hPaXVEamUwSkJyaUNJWndINWhqUnFmclN1NnFMNkY3MkFQLVA0a2JkSmhzSmg1V29aWFEtVWV4VXc4bHJ3VEE5dFZR?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796997048
-  },
-  {
-   "id": "207e2c6b3fa5746d",
-   "title": "UFC 335 Morning Weigh-In Show Live Stream & Results for Oliveira vs. Lopes - Sports Illustrated",
-   "summary": "UFC 335 Morning Weigh-In Show Live Stream & Results for Oliveira vs. Lopes Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlpKS1VDVGEtNXc5Q1hiN3p6TE1ZOWtFaHN0Qi1GT0JxOU5VMktvSnQyOGxOT0p1bzBwSDAtQzVwREJNMjRUVkJFM2k1MXJVelBBTzg5Rkd6MG5kTnlfRERJc2VGMTBDaUVOODNqOUZaMTdQT2JUVjB6LWtrNjQ2TnFzbDliYThyX0VSNlVVanc0dFgyWDFGQ0diR0xFVG5IaFFPZnVmamhmWndiT3c?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796996465
-  },
-  {
-   "id": "06df51997f1da9a3",
-   "title": "UFC 335 Fight Numbers: Oliveira Vs. Lopes By The Stats - RG.org",
-   "summary": "UFC 335 Fight Numbers: Oliveira Vs. Lopes By The Stats RG.org",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzJMVk4zZTdnU1JYWGVIR3hyS1JzbXpUS3BTNGJQcFlMcW1GM0pWamN1Q3JxSWJxR085S01tWkpLU1plYzh5S0NQY2U3QzFFT0xhUV93ZkRNUi0yMk5LM29IV1RpS2RpMThBYm1hTGVNY2NNbVdwcnYwbmptbnFJRVdrSG1ZS0VkSkhZSHVUMW9UWWRxclJzNXJWOFdRd3BEb1lJeg?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796995598
-  },
-  {
-   "id": "438a3cbc436e7f00",
-   "title": "Ethyn Ewing praises T.J. Dillashaw for his help during UFC 335 camp - MMA Junkie",
-   "summary": "Ethyn Ewing praises T.J. Dillashaw for his help during UFC 335 camp MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbE9icGRNaThxWDFoeHZfTGRnNzd0OWJNWWxDbngwdEI2YWVDQ1M4QkdPMHoxUmloZm12SVljV1ZSRUZiNEF6NjhGUXpRVGJNcDF3RFNFWWR0bDBid1htYVp0R19XZkxWc0ZtNkFvRjU2M0l2N0NySzN5U3VaRmRIMElyUFlPa3lzZWRyTm00SnU2X1dSOHRyWTlDUmgxd05mNjdGVEJrcTBhOUtaYVRoaE9sczg?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796995560
-  },
-  {
-   "id": "1ad9cdf9e8b15788",
-   "title": "UFC’s Max Holloway says he’s done with Conor McGregor",
-   "summary": "UFC star Conor McGregor believes he has unfinished business left with Max Holloway. At UFC 329, McGregor made his MMA comeback against Holloway . However, just seconds into the fight, McGregor injured his ACL and had to back out . The match was called off, and Holloway was decla…",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-max-holloway-says-done-131034283.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796994634
-  },
-  {
-   "id": "25d86f0bd111bd59",
-   "title": "UFC veterans in combat sports action Dec. 11-12 - MMA Junkie",
-   "summary": "UFC veterans in combat sports action Dec. 11-12 MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaUU0bnNZMlJLVUVqVGI5M3dLWENlRllLVVBQbEU4dWtYX3haeFVHcWtwYTZRM2J5bWNSUFdzemhiQ0QtUWhISkVHTjBfaWpINWtOZ18xMmZENUcyUVlIMk4xNVpPOFdBWmVrekhGVkZsS0Zka2JhTUxXeTRZSHZYMWt1RDE2eUF2TXJ3WlN4ZE9fTEI0clY3NzFnTF8tcnk2ZFdmaVJRRmI2VjNhbm5lMUNmVURqTjZMN0Vn?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796994060
-  },
-  {
-   "id": "4b1b408912da18c8",
-   "title": "Morning Report: Dricus du Plessis reveals he turned down UFC light heavyweight title shot",
-   "summary": "Dricus du Plessis passed up on a chance to become a two-division champion. This weekend, Alex Pereira continues his quest to become a three-division UFC champion when he takes on Sergei Pavlovich in a five-round heavyweight fight at UFC 335. This led to a conversation between du…",
-   "link": "https://www.mmafighting.com/ufc/525396/morning-report-dricus-du-plessis-reveals-he-turned-down-light-heavyweight-title-shot",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1796994000
-  },
-  {
-   "id": "730cf602026530d8",
-   "title": "UFC 335 ends 32-card streak as flagship fight week event scrapped for Oliveira and Pereira's returns - Bloody Elbow",
-   "summary": "UFC 335 ends 32-card streak as flagship fight week event scrapped for Oliveira and Pereira's returns Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSGdyaDBVb2p2UllkS3pSQzdqWVZQdkVNd25idW82TzhnTlFGSXAzMDBUdUppS29YTUd6b0JTb0F4UWI4NzFlRklud1BFQ0hSUmJPY2FLM2R6aDdHVWhYYzgtWl9UWHlfWDNiVDJrTzE0WUJBRXgwczdPRVo5amtZTjFPNUFjbkpNdDA3SE5XQjJWNVJUY0k0cXpxWHB5TnNQT2tpY3ptR2VHcGdmRkpNNUdMclNma1pVMkhjNXVBXzgwSEhMUVpfc0RuMzhWYzA?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796994000
-  },
-  {
-   "id": "e4a79cb56dfc9b7b",
-   "title": "UFC 335 odds, predictions, time: Charles Oliveira vs. Diego Lopes picks by elite MMA expert - CBS Sports",
-   "summary": "UFC 335 odds, predictions, time: Charles Oliveira vs. Diego Lopes picks by elite MMA expert CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWFvZlp0UUd2UWk5YlhfalFSWnBtbS1SUEl2ck14M1RLRnVxS0kxT2ZnMzcxYlVVdXFNM3BGUDZDQ3lUZlU5MmpzdXdKNWNaa3F2QjJWWHlQMVd0Sm12ajNFX3BGTDFXNV9hcVRxT0lGdDA5dFRoc2NpN2pqdE1ITkw0VTBRQnBrYWg0Vm54YUZ5NXRiWE9TeERxc203cW9NamZkOXpNRQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796993100
-  },
-  {
-   "id": "637161d654cb927f",
-   "title": "Jorge Masvidal responds to rumors of UFC return fight against Mike Perry",
-   "summary": "Gamebred speaks",
-   "link": "https://www.bjpenn.com/mma-news/jorge-masvidal/jorge-masvidal-responds-to-rumors-of-ufc-return-fight-against-mike-perry/?utm_source=rss&utm_medium=rss&utm_campaign=jorge-masvidal-responds-to-rumors-of-ufc-return-fight-against-mike-perry",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1796993055
-  },
-  {
-   "id": "284f417c33fa506a",
-   "title": "UFC 335 preview, picks for Oliveira vs. Lopes and Pereira vs. Pavlovich - ESPN",
-   "summary": "UFC 335 preview, picks for Oliveira vs. Lopes and Pereira vs. Pavlovich ESPN",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlZrd2o4X1RBcE9aQjRfc0h2dnAxSzJIYzIwc2cyVnFrUm5YSkdobzUyRGV3cU5XajBYM05Vc25LNzBQRVd3TDNmY1JCNFRpc3MzT2JDSzVXVTktSXRUNVZFTGtydFlmaGZoZEh6dFpmOERPRkZPWVAtb2tybXc3anp0UEVIQUplMm4yUVJManllNG8?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796992980
-  },
-  {
-   "id": "9cf9023b34f2a682",
-   "title": "UFC 335 Fight card: Complete list and order of fights prior to Oliveira and Lopes - MARCA",
-   "summary": "UFC 335 Fight card: Complete list and order of fights prior to Oliveira and Lopes MARCA",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSVlFRERxc192a05nUUQ0aC1vdnpYOS1pNTZCeTM3NXRnS0tkY3FEWHBvc1l0UmROTTFTTU01UUMyYnQ4X3lCZHdNYm14RFE5Uk55NkxQemZoODQ4V2lSV3hRbVBza0VDNzZ6QktOM3pDUW1JdDY2dlRwUk1TSW1seFlLU3dGRm0zWVVzM1M0Z3Y5SXJPOG9vMGVQVEJlVmNIU0w2WUwzckI4TUM2UTJLVnBHVENwMGJYS21fbmtibU1ZcTA?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796992965
-  },
-  {
-   "id": "8a7e675e90e463c9",
-   "title": "Ex-UFC fighters face federal charges in match-fixing plot - Larry Brown Sports",
-   "summary": "Ex-UFC fighters face federal charges in match-fixing plot Larry Brown Sports",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTdwbFJINUttSndYZjdHQ1JkNHA5RXM3Z2s1LWt1aGJEcnZXQTRrRWtTY2E1SWx5V1ZFb3Y0VW83SERfNEFONFphUUpNNGhiZnc2Y2o4QWdzLUFaRVM4eGxkaHhMNVAyYXNoOWpNa1ZOZzNDVVE4cmZtZEVITHhNb2dueHZkWk5EYzZzYmlYUkhPOHhvQTFvSjR3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796992238
-  },
-  {
-   "id": "b3925b4909eb8afb",
-   "title": "Report: Former UFC fighters indicted in alleged gambling scheme - Sports Business Journal",
-   "summary": "Report: Former UFC fighters indicted in alleged gambling scheme Sports Business Journal",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlZMMVZtSWdFcmJSUXRDTVk3THlvMVdBaXg4emxwXy1LaWxWYkJqakJBcTM3UUtEeG53LW9mbFpxbzVmZ20wRUpETHU3SWdyS3VUMUZUM0EwWUFKTEMzX1I5VlppRGN5ZHRGR2FOS0tiakJ2Yk5UMkt3TmF4SWUzU0FXbEFPcXU2MFFuWDNWMkxrYTF6OUJUWjUzYkZPLVdpdGp1S0phNTRxX1hOZHptWWNlZ1RxWGNtSmxwcWV3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796992189
-  },
-  {
-   "id": "c658d1d48be79145",
-   "title": "Official Weigh-In Results | UFC 335: Oliveira vs Lopes - UFC.com",
-   "summary": "Official Weigh-In Results | UFC 335: Oliveira vs Lopes UFC.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFVUVjdqM1VDWGtyS2pOaFBfeTJqYjdzUjVyZC02dE5XS0pLQ3ZyMDRsbUd3MkkzNUJNYjFjZEJsejBMbkpibkhPb2dSaVZkYUl1MVJiUjZtRXA4NTUydVloMF8xenZSVTVYTlljX0dQT0VZbzhDeUxYVExFaGxQOG1B?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796992091
-  },
-  {
-   "id": "84983867994efdc6",
-   "title": "UFC 335: Oliveira vs. Lopes Weigh-In Results - Cageside Press",
-   "summary": "UFC 335: Oliveira vs. Lopes Weigh-In Results Cageside Press",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlNtcWJIMVZ3bFlnaUtZaTRzSHRZcTRWUzRXcFhPZVh5TGUtZ2FGa09uYzBUSG93d0dPaDhVakRqc3Y3N0lEa05tdjlnN0ZjaThKb2lDZ3V2dDNuUFM0TDZFU3dmUmJSVFRCQ3RybXBtOUxYLWxCVjN4VDlCeE5SX1d5ZzNhalE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796990449
-  },
-  {
-   "id": "a1b06900f1b3a011",
-   "title": "Charles Oliveira Says \"Nothing but Respect\" for Diego Lopes Ahead of UFC 335 - MMA Sucka",
-   "summary": "Charles Oliveira Says \"Nothing but Respect\" for Diego Lopes Ahead of UFC 335 MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSHNManoxczUzeFpQc1E4V2hrMHV3aDh5WGFULXZtTTN3STl0dE0xaFZ1OGw1NmJVRW4xcDgxUzRXaGF2RXhXWDBTa2Z4LW5QN1RxNDVFcHhzbUoxQUdTLWJEbHlOdWhkaURMbGpNSWU1MEw3bjUxMzkxNWVoQWFaUU85RVpRcHhUZDUyUHhqLVBZWVhTelJHczlxb00xZDB6a1M4?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796990260
-  },
-  {
-   "id": "e2dc8f98131969bc",
-   "title": "Kevin Vallejos fires back at cheating insinuations from ex-UFC champ Aljamain Sterling over recent MMA fight - MMA Sucka",
-   "summary": "Kevin Vallejos fires back at cheating insinuations from ex-UFC champ Aljamain Sterling over recent MMA fight MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXE2alg4NENTWlFBY09fdGtvMExqb2RJMElJVlVsaUJSZGlYVUFQTGN4YWVMLVdOUFhpX1puTlBLeDllXzBNaThHWW9MZ0QwTThDU2ZEN292TjN6R2lHRzhHX21yUnRGWUtjNnRQM25TdTY3QnRpNE02bWhMek5ld3RiWTRrNm1NVnpzc1dzLWJEbEhpMEVwYUVwRmVndF9BMk85ZDhJQXZQdVVPQ1VOaDE2dUlUZ0xZ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796989961
-  },
-  {
-   "id": "14b940df3a6e9e7c",
-   "title": "Skilled Trades College hosts men’s performance mindset event with UFC support - constructconnect.com",
-   "summary": "Skilled Trades College hosts men’s performance mindset event with UFC support constructconnect.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNEpsSDMyTDQ2WmVFSm5ycUpmWTJRbWdVWFFYTWlsVy1LYWhXdS1zcGE3aUpiTE8zQmRGR0RQSlkwZkxfYmVTaUVlX0R4SFdtTDRfZ3R4Ymp4TG5MNTJIMHFFQ3lHME1OVS1YLXJ4c0ZIbnZtTm9DOWdvNTd1OXJhR1Z4MUlBOFUxY0FleW9jeHdrTjlwWks2SnRudHhGUjVhVXhOaHFRRVhvRFJBc0FvMFpYV0lqUUQ2RG1DVk1XakhZYzRMdFZ0d1FnV2RKVFJIT1E?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796989826
-  },
-  {
-   "id": "386d82a6fd5638d3",
-   "title": "UFC owner linked to the purchase of F1 - MARCA",
-   "summary": "UFC owner linked to the purchase of F1 MARCA",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTjlWUjB6Nzl2NUtfdS1UcmtnMk5IbzBobHpfdUxJRmM5ck12ajd5TFdpam1PajBrWHRxajd3Um1HNTFwMHQ5M2dwQUg1QnZjcEZ6VFpEcS1adDZYaXVJNXNldVRYX2VycXY4bTZpaTZEUk5jMGZ2MEMxd2ttUjJDUks4NjVtdjNKYXfSAYoBQVVfeXFMUHFsb1FsQXgwbzhWeHVNNW5NbnZfQ0hxYWpxYmZxSTZPeVV4M3A5STI3amN6cU1uLVRMZDM4WEJEdVRBUmFGVS1xeHdUTDE4dHBfSnVNa19BVUItZDI2aS1UbWdMOTRlNnJndXZnRU1nNnpqeUpFdEttZ20tS3NHR29taWZwcWlPU0N3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796988691
-  },
-  {
-   "id": "08c3f3a6fdbb0bbf",
-   "title": "Former UFC coach, two fighters charged in US with fight-fixing - Reuters",
-   "summary": "Former UFC coach, two fighters charged in US with fight-fixing Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGEyWUNEeENzTEdxUkxoT3BfaU04SFlwdzRaR2NSaWZ5a3lQWTN4bDdEbWFYdjlPYnlSUHBYTWdCX09lOGJad1FIVGIySFFOQUE1S254OFIwTVgzaVdhWGtxcHZiTVBkbGhFYmZHWjd0RmZtZ21yN2N1c3NkRXVkRFVkLVUwTnJObnRTVTBPdWtGbmFIR0FpWi1qWW44YmRuS01tTkNuWjRtSTJDWFdnYw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796987863
-  },
-  {
-   "id": "34bc4f031ee39d50",
-   "title": "Charles Oliveira vs. Diego Lopes: Bloody Elbow staff predict UFC 335 BMF title fight - Bloody Elbow",
-   "summary": "Charles Oliveira vs. Diego Lopes: Bloody Elbow staff predict UFC 335 BMF title fight Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWF6NFQ3Vndqd29kRXBiSzkzd09iUmJtSXpqRjdLQjRqVXRJUUFXUGNkZFl1VE10WGhuYXRVY0ZvRTRONVRXeHR5RXBVZFp1QlllbzdGYXY0S090dmJLbGZLRVFROXBtdkJqc19YcFBUZklSTWI3S3JNbGl6a1g0ZGx5RlBCcVRtb2tXaUh1RlZFQWtwdURyNTdJMjE0UVNZRGNjZEloUWxNbklnNnRwel8tQ0I4ZDZOM0E?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796986800
-  },
-  {
-   "id": "edde47c1a4e820c9",
-   "title": "Rocket Arena set to host UFC Fight Night - Cleveland.com",
-   "summary": "Rocket Arena set to host UFC Fight Night Cleveland.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb3A4S09PLS1qYjRlRlJva3d4RG9CNjlicmNHZER1NVZiVlNTdEhoa0FRcmFwQ2hDZFVRT1FHUmUyRXQ1aUhlbnJlYnFRWWF2aTdOTEJ1ODI1ZFVCV2hzZk1GZW1ObFRLWWQ4T2dBa3NPTElfSTZZQzZsNjJmaXpIdlZrRXJPbjNUWng5T0MyQQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796985000
-  },
-  {
-   "id": "5ebd73aea6c0e9ce",
-   "title": "Dana White lines up Alex Pereira’s next opponent after UFC 335 ‘win, lose or draw’ - Bloody Elbow",
-   "summary": "Dana White lines up Alex Pereira’s next opponent after UFC 335 ‘win, lose or draw’ Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDljeDlsUVJRNUl0UVNPNE5PYlVycFlOMXFhTkUwV1A2Skw4NHN2akNtS0xhN1h6WmZFYTA1emlPZF9yOTJ3aWRqUEhWNzZPTUYwQnVuMnIxWkNHSVNlV25sZWtxam5hQjZhdGExbVpUSGYyaFR2cjVGVlQzNEV3T0JSb2tLUzhoWUNlN0NyQ28zVWNWMlhBdEE0cU5jWHZkNnVkaTdVSjl3UFpUSTRUanlHZVQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796983200
-  },
-  {
-   "id": "3f47a33a98fcba23",
-   "title": "Police Make Third Arrest In Shocking Murder Of Former UFC Fighter Suman Mokhtarian",
-   "summary": "Suman Mokhtarian’s killing: NSW Police charged a 34-year-old with murder after an airport arrest, the third man charged over the ex-UFC fighter’s death.",
-   "link": "https://www.mmanews.com/article/third-man-charged-ex-ufc-fighter-suman-mokhtarian-killing",
-   "source": "MMA News",
-   "kind": "news",
-   "ts": 1796980965
-  },
-  {
-   "id": "5b39ca2130711b36",
-   "title": "Why Oliveira's UFC return means more after team-mate's death",
-   "summary": "When Charles Oliveira steps into the octagon against Diego Lopes at UFC 335 on Saturday night, he will have more than his symbolic BMF title to fight for.",
-   "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c689433knq9eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "kind": "news",
-   "ts": 1796977503
-  },
-  {
-   "id": "dd8e52861f7a633a",
-   "title": "UFC 335: Charles Oliveira's BMF title defence carries extra meaning after team-mate Allan Nascimento's death - BBC",
-   "summary": "UFC 335: Charles Oliveira's BMF title defence carries extra meaning after team-mate Allan Nascimento's death BBC",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PbWtPMHZJLXd0SUR4MGNSREsxMFhYQ2ppbmVhOFBxN3lSS0gxWDVmdXN2djFtWkZxbFYwUEhvR2oyT2UwUl9pSDlfS2NRQ292Q2U2aUU0YTgyT1VqWEdYVGVQc2NXeFVnQ1NPa19remxhVkxIcWc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1796977503
-  },
-  {
-   "id": "fbc30eda54248c08",
-   "title": "UFC issues statement on James Krause indictment, betting conspiracy: ‘Integrity of our sport is paramount’",
-   "summary": "Four years after the initial incident, former UFC fighters James Krause, Darrick Minner, and Jeff Molina were indicted on federal charges stemming from Minner’s suspect loss to Nuerdanbieke Shayilan. The charges allege that the trio were aware of Minner’s injury prior to the con…",
-   "link": "https://www.mmamania.com/latest-news/491148/ufc-issues-statement-on-james-krause-indictment-betting-conspiracy-integrity-of-our-sport-is-paramount",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1796976000
-  },
-  {
-   "id": "75c774082daa8a0d",
-   "title": "‘The Integrity Of Our Sport Is Paramount’",
-   "summary": "Four years after the initial incident, former UFC fighters James Krause, Darrick Minner, and Jeff Molina were indicted on federal charges stemming from Minner’s suspect loss to Nuerdanbieke Shayilan. The charges allege that the trio were aware of Minner’s injury prior to the con…",
-   "link": "https://sports.yahoo.com/betting/articles/integrity-sport-paramount-080000231.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1796976000
   }
  ]
 }
