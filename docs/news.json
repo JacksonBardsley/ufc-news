@@ -1,6 +1,15 @@
 {
- "updated": 1798266935,
+ "updated": 1798292452,
  "items": [
+  {
+   "id": "b9eb59d00aacad69",
+   "title": "Arman Tsarukyan vs Giga Chikadze confirmed as UFC star's final match of 2026 following 13-1 run",
+   "summary": "Arman Tsarukyan will compete one more time in 2026 following the announcement of his Hype Armenia main event match. In September, the UFC star seemingly cemented himself as the next lightweight title challenger by stopping Mauricio Ruffy in the first round at UFC 331.",
+   "link": "https://sports.yahoo.com/mma/articles/arman-tsarukyan-vs-giga-chikadze-111910300.html",
+   "source": "Yahoo Sports",
+   "kind": "news",
+   "ts": 1798283950
+  },
   {
    "id": "e97a8c3079d6f1d9",
    "title": "UFC Legend Points Out Absurdity of Jake Paul-KSI Face-Off with Ilia Topuria-Paddy Pimblett Example - MMA Sucka",
@@ -3591,15 +3600,6 @@
    "source": "Google News",
    "kind": "news",
    "ts": 1797945120
-  },
-  {
-   "id": "89295e87a63c1e54",
-   "title": "UFC 336: Joshua Van, Manel Kape full fight marathon",
-   "summary": "Check out more than 100 minutes of some of the best performances from UFC 336 flyweight title headliners Joshua Van and Manel Kape.",
-   "link": "https://sports.yahoo.com/mma/articles/ufc-336-joshua-van-manel-130143676.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1797944503
   }
  ]
 }
