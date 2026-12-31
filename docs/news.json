@@ -1,6 +1,339 @@
 {
- "updated": 1798706330,
+ "updated": 1798735502,
  "items": [
+  {
+   "id": "9f29c79f743d29c8",
+   "title": "UFC icon Shares Theory On Jake Paul vs. KSI Face-Off - MMA Sucka",
+   "summary": "UFC icon Shares Theory On Jake Paul vs. KSI Face-Off MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDZuU0JYajNJVFFqUzNtX3RXODVNekxJTE1JbkppMndyNWttSmhESDRxUE1XT2tTODM3bzRXc01WMW9sTnlJTlNWN2MxYzA3bmV4ck1fclAwbVVuT1NndlNnLWdkUHdEWWhMWFYwdmtONjhtSV9JbHYyU29Nb0xnSEktbVhLOVNfMF9Id0VnQkJfV0dETDZYVVBtWHNMRFhVNTA2OXdhaEFTNExreUdRV3ZDV3FJN2M?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798735114
+  },
+  {
+   "id": "e6ed6932ffd635b2",
+   "title": "Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Islam Makhachev’s debut",
+   "summary": "The UFC took center stage in the combat sports world in 2026, and with Justin Gaethje’s spectacular year and undisputed title win leading the way, it was a memorable campaign. But other promotions had their moments as well, and we say goodbye to PFL and hello to MVP MMA in 2027.…",
+   "link": "https://www.mmafighting.com/ufc/528876/between-the-links-looking-back-on-2026-awards-reaction-plus-raf-exec-chad-bronstein-reacts-to-islam-makhachevs-debut",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1798734600
+  },
+  {
+   "id": "14f9c123a015848c",
+   "title": "UFC Dallas Adds Short-Notice Fight Just Weeks Before First UFC Event of 2027 - Sports Illustrated",
+   "summary": "UFC Dallas Adds Short-Notice Fight Just Weeks Before First UFC Event of 2027 Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3dDQnRHQk9ENVctbEFDQmpDQm15N3VVNXlXNElUSXZVdE5jMDVVWDVJZklCM0xNOTRsWEh4R2gxOWxMZEVTUWxsVEQ2bUlOX00xaUMyMV9JVHFFX2o4enh6VTI2bXZRMXhBRVFscE9UWVY3dUFTRUtGWXJ0a1pRNEktUDFKTW1pNElET2UyS1hwejRVQ3dRdVF6Z1lJakdhdnY1cXBUYTRKSHNfZVJJVl9QVVc?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798734600
+  },
+  {
+   "id": "a4c130ed909971ed",
+   "title": "Former UFC Fighter Wins Second OKTAGON Title",
+   "summary": "Makhmud Muradov wants to avenge Karlos Vémola after winning a second title at OKTAGON 100, with Tomasz Narkun and Will Fleury both asking for the next shot.",
+   "link": "https://www.mmanews.com/article/makhmud-muradov-second-oktagon-title-avenge-vemola",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1798733952
+  },
+  {
+   "id": "1140fe282084e21b",
+   "title": "Former UFC Fighter Barely Remembers OKTAGON 100 TKO, Rival Says It Could’ve Ended Sooner",
+   "summary": "Karlos Vémola says he doesn’t remember much of his OKTAGON 100 TKO loss to Tomasz Narkun, who believes the referee could have stopped it much earlier.",
+   "link": "https://www.mmanews.com/article/karlos-vemola-barely-remembers-oktagon-100-tko-loss",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1798733752
+  },
+  {
+   "id": "f1332a2e8d2ea042",
+   "title": "2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more",
+   "summary": "We did it, everyone! Another year in the books! In just a few short hours (or right now, depending on where you are in the world when this gets published), 2026 will come to an end. It’s been a formative year in the world of combat sports — the UFC began its Paramount+ era, the…",
+   "link": "https://www.mmafighting.com/ufc/527775/2026-best-of-the-rest-awards-event-of-the-year-retirement-of-the-year-bozo-of-the-year-and-more",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1798732800
+  },
+  {
+   "id": "b02305958ee74968",
+   "title": "UFC Star Alex Pereira’s Unbeaten Training Partner Stopped By Ex-Sumo Wrestler At RIZIN",
+   "summary": "Tsuyoshi Sudario got up from an early knockdown to stop Alex Pereira’s teammate King Edokpolo in the RIZIN Japan Grand Prix final, then asked for a title shot.",
+   "link": "https://www.mmanews.com/article/tsuyoshi-sudario-stops-king-edokpolo-rizin-grand-prix",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1798732579
+  },
+  {
+   "id": "1cd2ef97114136f2",
+   "title": "Joe Rogan Praises Cedric Doumbe, Whom He Wants in the UFC - Heavy.com",
+   "summary": "Joe Rogan Praises Cedric Doumbe, Whom He Wants in the UFC Heavy.com",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5meTBOMGE3dmpFaGxWQ05CZ0pieVJRZTRtUVRYUk43ME4taXpUaUs3Z2R4MFp4dGdNYnhDVF9XSjV6QWtMczhyM1h5anZjZW5XMnpoVEFCVEt4S0RvSk1rNDZRVUhnY240amFDdGdVVWctRk0?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798732505
+  },
+  {
+   "id": "678027ccd7854e35",
+   "title": "Nassourdine Imavov makes major career announcement ahead of UFC 337 middleweight title showdown against Se - The Economic Times",
+   "summary": "Nassourdine Imavov makes major career announcement ahead of UFC 337 middleweight title showdown against Se The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaG1CSGczMVZtRWN5ZFhFc1RkMGZuVS10VGZVc191cWwtVEtVZjZSMkFrbm0yV2doTWxFZS05UFVaUHVLUGJGc1pFbzc3S3oySnhWQVhXVDBtOGE0V21MZGVTdE9HTGczYThBLVhURC12dFUzNVpNOUFyNzVoaUVBQm95Q1lQb3hOUEViZktlU1owMnVGdWxZZ3ZDT3hDTGFiX3Bna1VtcVpiRHpGVFRjcjkzQjFfaTRzdGRQTWw2S1hsWHZLS0s4OFplbnZmTWxRRDBfQi1QZ0JRcTh4MkRmZ3RTM3pHQXNYczFiOW9vN20wSWNQUnRtdTludEV1bTB2VUxzZTBPN2Z1N3hVbGpCYi1tSVDSAZoCQVVfeXFMUFB4V1JiUWtrX3p5U1F3WThGS1h5WlVMMnhVdHdmTmRhZ3hPQl8wcUJYLTZGWWt4S2tidlIxLTg1U192YkpoMi0tNmFHMDdEQ1RTT1c4U1hCSnBkVmYzNGxReW5JZGZSNUxlNVo5YUZ1RU0zZi1ZVTlUbFJvdEJSb2dSUGoxMXZoUGdIakd0VTU5akdBbGZxd1pBZU5XR1JNMDFyMldPSC1pdExHMkJUbEdKUnZCaEwzV2hickZFektEclpDTm1QZmxlNlJHcWRacy02SVItQ0VjSmxqbjIxSXRtNEVxNG1fdS1ZNS1zNFpyQkNXTGEybzB4ZkhQTnB0RlhCa0F6R1paNzlyRWNvelhpRlRTaHI2cnhB?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798732022
+  },
+  {
+   "id": "08d424e3e5afbff9",
+   "title": "Tim Welch outlines Arman Tsarukyan's path to UFC lightweight title in 2027 - MMA Sucka",
+   "summary": "Tim Welch outlines Arman Tsarukyan's path to UFC lightweight title in 2027 MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFBXTXJ5ak1heUQ0cTFlTmZWV3pabE91NW9OdEdPVzRlT0hnMTdVRDZEaWVKWktXUk1aTHJOVTlGZlh1aUdfZ2hfdWhUZFdoVVp1blU4VV9tOU1WZkg5WHVORmhINWNlQnZqZGpxR21oWlNfVnVmZUo3YS1FbjZ4ZFUzUWdralNMeGpjUlYzNHBpZndUc3NMRzdGQUp0c19lQUE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798731778
+  },
+  {
+   "id": "4ecc9ab7a8eb39c2",
+   "title": "RIZIN Takes On UFC’s Japan Return With First U.S. Event And Ren Hiramoto In Hawaii",
+   "summary": "RIZIN will hold its first U.S. event March 27 in Honolulu, the same day the UFC returns to Japan. Ren Hiramoto is the first fighter confirmed for the card.",
+   "link": "https://www.mmanews.com/article/rizin-first-us-event-hawaii-ufc-japan-ren-hiramoto",
+   "source": "MMA News",
+   "kind": "news",
+   "ts": 1798730297
+  },
+  {
+   "id": "e6d6310f3f1c10e9",
+   "title": "UFC's White House Year Splits Opinion - Yardbarker",
+   "summary": "UFC's White House Year Splits Opinion Yardbarker",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnM3NnpJeDhGRTNPMmxrcGc5LUhLbldXSTR1X1hzUE9pSkVfMDVJWnIxdVAyeWlGQ3FuRmhHancxVnhzSm05SGdyRmFqQTNiNGN1dFpJTjMzb0VBaW9CcjY4bVVfd3RkbFJnS0lxN2ROQmd6V2dPdnZuVjhYb3Bpb2otRE1PU2dmR0laa1BPQnNPajRWalRwRk53?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798729561
+  },
+  {
+   "id": "158886b28bd76459",
+   "title": "3 New Year's Resolutions UFC Fans Should Hope for in 2027 - Sports Illustrated",
+   "summary": "3 New Year's Resolutions UFC Fans Should Hope for in 2027 Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1BpSVZ2aTRRa1Q1T3JDY0dxSmcxTUZjalUzZk5qb3JjLV9MYWJNcnZfOWZHcWJKOGgzU3p5MEFQYVhSaHVhS0g4U3dNUlJQZlB0TXVvVU9JM056bDJFdzg5Y184aS1aNndTanR6eGFkRkI1dE5xSmZ4MDAwUEo0RTFGQ1ppZTZOak16NGhsWDl1ekE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798729201
+  },
+  {
+   "id": "a7b8b5943156b6db",
+   "title": "I BROKE UFC Krillion - Howl.Link",
+   "summary": "I BROKE UFC Krillion Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQUHJ0MTM1OUlST3ZLYjJuWENPdGRxVkh0R3Vtci01SjZWWkZkRzVORHhBdXZIUTM5REZZ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798728643
+  },
+  {
+   "id": "3bdd91e4bc723c06",
+   "title": "UFC legend calls for Eugene Bareman to let Navajo Stirling fight Carlos Ulberg for light heavyweight belt - MMA Sucka",
+   "summary": "UFC legend calls for Eugene Bareman to let Navajo Stirling fight Carlos Ulberg for light heavyweight belt MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzl1bFVNRmdQSGlMY0RTX1J3RG1tdmRnTHFLbUhWTEdXVkd6SjI3NXAzNVUyRWFNcjkzQl9MbGpaa095aHFsWU40cUZQSmhVa2ZGV0IxTUpvYVBsQzVIVEF6c1UxbV9pWVhGa19jeGlXbjk1V1pDanBoYXRkRnA5VDRkZ3A4YnZQMmJsRlNjVExKak1BS2Jxb1JjaDZtWnBsbnVlckczMTNyMmk5QXlMZ1VRTE5TUDhBR3V6TWhvYmdtcV9Qdnc?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798728185
+  },
+  {
+   "id": "e8dfdf6790f3344e",
+   "title": "Conor McGregor drops estimate 2027 UFC return timeline - Yahoo Sports",
+   "summary": "Conor McGregor drops estimate 2027 UFC return timeline Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1Q3Y3NrY1BKRlU4Y1ZhS3Z0ZDVObk9NQVJVeDRleHJGeDBYRzNrak5Pb3k0RmJ5N0d5N2pzQzFjeDdQNTIzWHBpem55dFhkeWtRbDlVdnppYmJiMlI1Y2IxMXJSQl9EQ1hNck8yY0c1cF9vazIyZ3ZVVXN2d2N2ckRjaTNkSFAzN0dXTlNWU1o?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798727529
+  },
+  {
+   "id": "36777d45c41d496d",
+   "title": "8 Biggest Controversies That Rocked The UFC In 2026 - NDTV Sports",
+   "summary": "8 Biggest Controversies That Rocked The UFC In 2026 NDTV Sports",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXIwVG8xcjJYRGJNOXRNZGl1bUxGcUR0bno3Qmc1YU5nOUw3UmVqMEtVV3hnV3A4aHFROHppa3ZjaThBNE1NYjF4U1g4eUFGNmZhUlUxdy1VVFppdDFJVWhLUUp4SFdwa0ptXzllQWNFcnE3Rl9ENjBlUTdVSjU5VURFU0MwSFVWTzc0ZDlFaDBhQk1oSFE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798726391
+  },
+  {
+   "id": "ab2525ce48e2c0e8",
+   "title": "Bold UFC predictions for 2027: Roman Colosseum will host an event - Sportsnet.ca",
+   "summary": "Bold UFC predictions for 2027: Roman Colosseum will host an event Sportsnet.ca",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONnZ6Mk1JTUxBOEFNOEZpa1h5V05VZU01eWZmOGgyTUM2Q3lrOEhXQ3V4MG90V25kcXFNd3c0czlDNmhTUV9MaHB3bV81YlRENmJVYXdtcjE0R29JMTFxTVNKaERyZEZJVlZmUkRVSE90TkpQbzBqMW9jYlNvNEJJbW5VT3ZYV2pudm1XM1hDeWM3V1NuYTNxMW4yNnc5YktCMDJneQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798726080
+  },
+  {
+   "id": "5204be1a32e61ec5",
+   "title": "The Great Divide: Did the UFC hit new highs or reach new lows in 2026?",
+   "summary": "The UFC is still the undisputed champion of the MMA world. But is it by domination or default? It was another rollicking year for Dana White and company, including a surreal trip to the White House, and few would argue that the UFC machine is as successful as ever. That said, as…",
+   "link": "https://www.mmafighting.com/ufc/528510/the-great-divide-did-the-ufc-hit-new-highs-or-reach-new-lows-in-2026",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1798725600
+  },
+  {
+   "id": "44acad849514cd33",
+   "title": "Quillan Salkilld's hype depends on him winning at UFC Sydney - MMA Sucka",
+   "summary": "Quillan Salkilld's hype depends on him winning at UFC Sydney MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTG04LXJsdUtHbjYyMWpLSjdTZUdBVTR4a3hHWVRxOWhtaEZ4dS1pTFk1WmQ2MEYwYnVZd2RhdEZnbUxtamlNaEppZFVPNERlYmtCdndGdGxyZDFQWnRQOTRNMFBuLWo5NE9sN25keVp2OE5RMHlBN0g2bVNIdTdRTWVVS2hXWFB2RUFqWXF6SV96RUJZaEYw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798725482
+  },
+  {
+   "id": "790f25d130a7178d",
+   "title": "Paddy Pimblett's next opponents ranked as UFC star confirms comeback date - SPORTbible",
+   "summary": "Paddy Pimblett's next opponents ranked as UFC star confirms comeback date SPORTbible",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0pEV0wyUmc1T1RQQ3IzbE81RTVaZTJqUmhhaHVXVGVkcG0xLUtTdzNzYmNGek5UbUxQUGwzYVN6M19xakxCOGRwNTJhMElpdmtBX2xBMEtQSGFrZlgzMXkyZHZmRFlSbW9OaXVwanY2R21UMnRJZkxnMm1wZWtjT05zSVhSbWRpTHJ1V0FJZ09TLTZfMWY2RkRvaGVYRk9JQ0U0WEkyZw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798724804
+  },
+  {
+   "id": "6c9ea8343efaf2fe",
+   "title": "Paddy Pimblett Targets Ilia Topuria Showdown, Eyes March UFC Return - Yardbarker",
+   "summary": "Paddy Pimblett Targets Ilia Topuria Showdown, Eyes March UFC Return Yardbarker",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWZjcEpSYm5WV1BTLW5OSDhfU1EtVVR6d3BOcC1xQ2Z5VldJWjh0QWZXOVdndG1WRFdWa01aRUpUQ3dLNGp5RWhva1lEQW8zNzFKUE5ZX3JPdlhhQ0JmQWFRUHZGNEVrWUNtbVZ0LVQtVjl3ZS14U1VXNFNLQkxwNmh0SGVRZlFhOHJ6cVJMYjAzc09rQk1ieU9qd2hlVkdUMUpGdS1kekU1YnFXYS1KVk5YU3FPWmJuN00tQ3AzOUQzZw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798724271
+  },
+  {
+   "id": "68f58d6df268accc",
+   "title": "Conor McGregor's Drinking Lifestyle Blamed For UFC Return Loss - ClutchPoints",
+   "summary": "Conor McGregor's Drinking Lifestyle Blamed For UFC Return Loss ClutchPoints",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXJwT1k5WnZ3ZmdfZm0yNUlRNkEzV0ZaYXdkTVdXNU9jZDlnYXZGUTFIUWdqcFE3YmpDcExVcFN4S0ZEN0x1SEpYZWlRR3B4RUp0dGJhd1hXaVV0RU9JTVkzQWtEWFU3bXMzaEx1MGVFLU9UelNMQjVpZE02eDE2Q0ZBV3ZleW1HMjFmNWFaMkJXLU1MZVhhSzNTOHlwMnhW?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798723554
+  },
+  {
+   "id": "1bc01a0fc627d8d0",
+   "title": "RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’",
+   "summary": "RIZIN founder and president Nobuyuki Sakakibara has announced the Japanese MMA promotion’s schedule for the first half of 2027, and it includes a Hawaii event on the same day as UFC Nagoya. The UFC recently announced it would be returning to Japan for the first time since 2017,…",
+   "link": "https://www.mmamania.com/international-mma-news-results/494763/rizin-confirms-hawaii-event-on-same-day-as-ufc-japan-see-which-one-captures-your-hearts",
+   "source": "MMA Mania",
+   "kind": "news",
+   "ts": 1798722928
+  },
+  {
+   "id": "325388401c56c875",
+   "title": "UFC rankings: Full list including lightweight and heavyweight stars - talkSPORT",
+   "summary": "UFC rankings: Full list including lightweight and heavyweight stars talkSPORT",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMW9oa1lBMUdUNnlfUlNFOGZsdExaOXZPbzdqX2o4c19ZRzlRTGRMQ2d0bGxObDM3WnNnMlhka0JkSWhDSUdMUTBHeVRwMzVMM2xpenk4S3FabWZGRlZiaUxNOXpESXYzSUJxV2FuRHRGbXEzTmhvZGdSdm5hd2xPMFFIMF9HRzAyMFZuQ0NUSnpBaGMzQ01OekZrUXA2OHZJTms5YUFZdU8zTGxadVAyVUxZQlpvZnpWWEhZa1dKdTM5a0VVV2hGQzJ1b1F6Z00?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798722230
+  },
+  {
+   "id": "f6e4bb21658ec4e5",
+   "title": "Video: The UFC’s seven best fights of 2026, in full - MMA Junkie",
+   "summary": "Video: The UFC’s seven best fights of 2026, in full MMA Junkie",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOa2RKaVpTRzZsWHloWGZxNHJVYVVGVkhSUEFSLU1NNE51TThFZDBhSGIwR2RzSkFqVDVkQ0JHVVlpRW4xb1pNQjNKdDg3bjlaZ0tScHVBQlpmU1RfWXZUZlBGNGUtSk9mOE9YUXlHajYxSFVIbDZRRWFpb3E5TGtNQnRiS2o4dVdnVnQ0Wmxqeml1cTV2RDRvMFRkbGplWWRxNUpRNDY4ZEoyczZ0NkdKbzhaZGNvRTFmQTEzcFlCdVZzMnYwNy1IQ3E3QXA3LWp6YWRUS2tOR0NFbUQySkF2c0tER3NzWE5YYXVsYTZRLU01b3hkSFVOWG4yUFdaeUFtakE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798722120
+  },
+  {
+   "id": "dde3ea356d1ba2ee",
+   "title": "Morning Report | Dominick Cruz says coach shouldn’t interfere with Ulberg vs. Stirling fight: ‘Get the f*ck out of my way, I’m trying to win a title’",
+   "summary": "Dominick Cruz believes Carlos Ulberg and Navajo Stirling should control their destinies, not their coach. Ulberg currently holds the UFC light heavyweight title and Stirling emerged as a top contender this year with four knockout victories in nine months, including wins over for…",
+   "link": "https://www.mmafighting.com/ufc/528772/morning-report-dominick-cruz-says-coach-shouldnt-interfere-with-ulberg-vs-stirling-fight-get-the-fck-out-of-my-way-im-trying-to-win-a-title",
+   "source": "MMA Fighting",
+   "kind": "news",
+   "ts": 1798722000
+  },
+  {
+   "id": "719c07fc6e19828d",
+   "title": "Nassourdine Imavov Makes Major ALF Announcement Before UFC 337 Championship Clash Against Sean Strickland - NDTV Sports",
+   "summary": "Nassourdine Imavov Makes Major ALF Announcement Before UFC 337 Championship Clash Against Sean Strickland NDTV Sports",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTWJkSDJfaVNJOE80bVFyMDNwX0c1QmktYmJXZngwNDUyUjFMYUYtM1ZlU1pZYzZHNUY1ODZTZGl6TllTZlRIN2dJOXBBcXhFYlJfbEp6dFdDem1vM0RkeHZocmkxbzV0aUxPejVVUEJGSGdkYWtIVnFGQVZGTUVvb25UdVB2TldHQkpOVkllVHpSSUFnZWVyMUFRV2xYQVNIaGZ1dmllSE9xbnJjOGhDSDdmWGV1SGdoR1FpcGdMUkI2bk9ZY21OTG56SC0zMjhSaUwzc1lXM2pEbG5JdFE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798717503
+  },
+  {
+   "id": "e6f8925b6804184e",
+   "title": "Rampage Jackson Frustrated With Son Raja for Not Making It to the UFC - MMA Sucka",
+   "summary": "Rampage Jackson Frustrated With Son Raja for Not Making It to the UFC MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOanBHbE1mRV9Od2gtM0dCOVJoYjZhLXJWNWxmMUg3S2R2R3YxTkl3WUYtZExSQjVOQk0wQm8xUEs5N2YxRHFPY25raEhMd0RFYzRQQ1pZdkZjendPT1RjNjBSNVExd0pUWE95NDRUWEQ2ckpMRE5HVF91ZlJ1Ymx0M2lyQWoxVnJLYjNHbi1FTUdRTE80SzhJSnQyRFo?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798716784
+  },
+  {
+   "id": "0236beb14b0d8280",
+   "title": "Paddy Pimblett reveals date for next UFC fight ahead of 2027 title charge - talkSPORT",
+   "summary": "Paddy Pimblett reveals date for next UFC fight ahead of 2027 title charge talkSPORT",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2U4WjhaMl8weWpsZFQ2RG5aMEJ0STJpbGduX1JjV0hJdVNhelQ3elJmYjZvdnRHSzVPdWpuWEthZDBfM256bE1jTWxvSEswMmdCejg0STE0SEtKWDdUT1J3NFBuRTl2Ukszc2Jha0FOdmJ1UTctdFlMNm5xUTRXNlVTSFljM1E?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798716228
+  },
+  {
+   "id": "01d1119d58d6ebc8",
+   "title": "Bia Mesquita Looking at UFC Title in 2027, Lines up Next Opponent - MMA Sucka",
+   "summary": "Bia Mesquita Looking at UFC Title in 2027, Lines up Next Opponent MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZVlpYk1UYkQybTFGMlc5RjlxeFZ4eUJjVUlvRV9OVThlQ29SWjk2STRzQWZjcFcyU2pETlRJRHNGZU9iN25ETk82WUdMeWd4SlMtaW1lNlY2TUU5UVE?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798715649
+  },
+  {
+   "id": "15ec6a5938ed76ef",
+   "title": "MMA coach picks Ciryl Gane to defend UFC heavyweight belt against Alexander Volkov and Alex Pereira - MMA Sucka",
+   "summary": "MMA coach picks Ciryl Gane to defend UFC heavyweight belt against Alexander Volkov and Alex Pereira MMA Sucka",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVhkSUptcGx6Q2dDejB1YlAxbFRPQ0tvOHJpaXQ2SUM1a3liZzNSdnhZYzM0WUM2WW9ZR01oR2x3X3pyV2llVy1lcWxpVE9IRHBqbm12X1lYR19JNDMwV3l0YnJVN05KVmdMYTlrUTdSQ1pBbTRoM21uREtwVXVwSEVMYXZFN1Eyd215UjdUeDE4TjY4d3dJM2w0aWVPNDBiaFQ2d2h4M1BjRWpCNkFSMFZCbnFvaVFiSlMtRVJ3eWxERFcw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798714683
+  },
+  {
+   "id": "9dbbdd539dce40a2",
+   "title": "UFC schedule: Every upcoming fight in 2027 and full results - talkSPORT",
+   "summary": "UFC schedule: Every upcoming fight in 2027 and full results talkSPORT",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0Z5c1pJcXdJOEpCbVFOc2lKU3RRSDh5NzNIMlBCN2RsQWw2ajg0Qjk2Tm1UR2hCYUlyZWx1dW9MbHlsRnR1Y2NuRV9OZ0o2aUNTVVhIcjBwSWIyYVNUUDFSVHNvU0Y5cnpVVWpmdTdsNjVqb0RUV3ZMTEVyaUd0UXZ1VGxhQVlBOE1IUi1nRThCLXAtWGFJeFgwTkEtMTZQTlpEVGc0aXRhU3ZWa3c?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798713022
+  },
+  {
+   "id": "a1c385e53542589e",
+   "title": "Former UFC fighter gets KO'd in 42 seconds by a 17-year-old with zero pro fights at RIZIN NYE card - Bloody Elbow",
+   "summary": "Former UFC fighter gets KO'd in 42 seconds by a 17-year-old with zero pro fights at RIZIN NYE card Bloody Elbow",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlE4S3BTcU9KYS02elBEOWhXVjNPdDNuQ19fRDVJQ0V2YUNGWndvRnJWUHBaRzdDVUlSOVVUSWZYU2M5cXo3TkQ0U1RxNFZ5eE1pRFFTUklNU2tUNm10UGs2MFg3SUxEajZLM1dvTmR4Z0lBNDFCSXZjeTAzSnc2UGlKZ0Npc1pXRmxfbUtTVVRiMjFhWVFHaEdlbFN4UWswSWpoU1pGZE9zVjVEQXVUaGg5aWt2ZFJ3cjV6X281WEl5Undkc0I2N2p3TUxBZw?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798712275
+  },
+  {
+   "id": "485e67c1ae52342d",
+   "title": "“We Won’t Lose”: Sakakibara Slams UFC With RIZIN Hawaii Date Against UFC Japan - LowKickMMA.com",
+   "summary": "“We Won’t Lose”: Sakakibara Slams UFC With RIZIN Hawaii Date Against UFC Japan LowKickMMA.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWpLelljY3dFd01BT280MEphZHRZMjdUMHFTWllCVnVyTENab0ZMTVpsNm50UDJ3S1pxQzZTRVgwUnl2TnJoaVNBLWszUlE2YjVqMmJSbUZzTTRYNWtiWXZaNjc2NUJBRC1GS3hVeW9mVDdMNlNLUGc5amhSZVV3TnFqVQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798712125
+  },
+  {
+   "id": "af02fdf8cc7526c2",
+   "title": "Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight - The Independent",
+   "summary": "Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight The Independent",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYlJVR3VNSXB1ekNQTkxLZEFZV3NYZWxlZHhaTmdQR21VZzZ4dWRlVnR0MXdOUWRycDVSNU4tQ2c2U3NyZUZsVHoweTJvYWV4czc3Vl9mcnczTWxfXzAtVWZwUUo1djZ3T1dwaUJJcXFIT3FHTkxoQ29jd3NuakR0NnQ5UU9SbkhyNElfd3FDR0JDZk5DU3M1MEdVYXlBa0s5eUdpLV9vQV9uYkU?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798710600
+  },
+  {
+   "id": "930081c0ac55c664",
+   "title": "RIZIN: 17-Year-Old Enzo Iamazato Stops Ex-UFC Fighter In 42 Seconds In Pro Debut - LowKickMMA.com",
+   "summary": "RIZIN: 17-Year-Old Enzo Iamazato Stops Ex-UFC Fighter In 42 Seconds In Pro Debut LowKickMMA.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWZwVUZHVGpKOUlCYWswNnFvQVRoWXNqWUQ1RDBoX2Jwd1lhV2R1aG9CSkp3NFE2UTNFYVFZYU9pMXhrMFVjY256X3lFRGpvVm1qWXlZbzlqNzR3SDhtbWdyOUxLS0laVng4VVh0RUxoRDVWYS1jYmxRdTZHVEpQUmpleUpBQlNDeTdPeg?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798708271
+  },
   {
    "id": "d1c5da01f7a7e936",
    "title": "Arman Tsarukyan Next Fight: What His RAF 17 Withdrawal Means For His UFC Future - NDTV Sports",
@@ -18,6 +351,15 @@
    "source": "Google News",
    "kind": "news",
    "ts": 1798702678
+  },
+  {
+   "id": "edc88cacae0dd512",
+   "title": "UFC Head Dana White Buys Online Crypto Casino - Poker News - Card Player",
+   "summary": "UFC Head Dana White Buys Online Crypto Casino - Poker News Card Player",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSUlLa2NhazZnTGxCdUhoVUd1RWxHaGVkWU9LUTZhUnphQlplOWZyTlQteU4wNHFrMnBxMlZXYzQ3VXRlb0pSeGduZHJzNU9WWms2MmJmblk3QzJlVGhzYlMwSk9pVDJtRWJGLTZ5ekJaRWF0MTlVSTBteS1sXzhrT2YxV1lIOGNqcWxTRUZVQkVzYWcyNE1kTTluc18?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798702093
   },
   {
    "id": "30cbb652dbe47689",
@@ -126,6 +468,24 @@
    "source": "Google News",
    "kind": "news",
    "ts": 1798691580
+  },
+  {
+   "id": "7f180a9e65c85b44",
+   "title": "Ronda Rousey blasts UFC pay: Many fighters 'living in poverty level' - Yahoo Sports",
+   "summary": "Ronda Rousey blasts UFC pay: Many fighters 'living in poverty level' Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMnoyYlZlRlh2LU8ySi1NdV9PNjNFai1jYkRLQ2tSTWN6NGlsYWFOWXZYU3FhS0JNQXJKalNZWnc1UHBKbXBXbHVSRGZNNGRERzk3TmlkanJ4N2R4d1M5TXFPVWh3UWxMYy1Fa1JFMkxiR05hODF6MjFiaXdOdlRJOFBn?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798690980
+  },
+  {
+   "id": "47ae7865b0b55013",
+   "title": "UFC welterweight No. 6 Brady to face No. 5 Bonfim on Jan. 24 - 헤럴드경제",
+   "summary": "UFC welterweight No. 6 Brady to face No. 5 Bonfim on Jan. 24 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zSVB3NWx1UHNfZEk4Q0c4M0N1UXV1UzhJVm9QRGZ0Z21adTZVMVZMLXBodVE2VUxIWW10b1NpSDBNQjVtcUZrMmNjcVA0dWJqXzhFX0JfQQ?oc=5",
+   "source": "Google News",
+   "kind": "news",
+   "ts": 1798690088
   },
   {
    "id": "8d6909262cfa6496",
@@ -3240,366 +3600,6 @@
    "source": "Google News",
    "kind": "news",
    "ts": 1798421112
-  },
-  {
-   "id": "ed3dea33c6d89eae",
-   "title": "This Just In: The UFC Fight Night Weigh-Ins Are Complete - 247Sports",
-   "summary": "This Just In: The UFC Fight Night Weigh-Ins Are Complete 247Sports",
-   "link": "https://news.google.com/rss/articles/CBMioAZBVV95cUxPeGliSUlKX0cxMzdpeEVBak8wem5MR1lHT05vUUxKWUhrUUx4MzNUb2tIM3MwSThKTVhtOWJVMEVnYXVpWG5ubmQyVkt0NHJDWDFYTGFyRE9XS2VmOUF2Q2dMQXVnMllKVEd5VXFxNno2R2FFb1BsUFZrYUtxaWFna0xJQU44ZTN6VDJjSjB0ejkxQmUxODMyc3VxQWdLVVpyNVhOWWxVM2ZOWVVPX2ZUU3l4OU40djdWczRZRjNpSTJvZFlxVVhkeF9qd01ZNkE4ZWVHUDRHYjZpbFNnVE9BQXVjTmEwR3Q0LThUZXY5LUtORjRkRThOendDV3BKQk9qTnJfaXMteC1sNjIydEQ4TjlxT0VJWXE3Yi1XN19pZkxYQVZWal9QMlRBNkVTaEpGMW5NYXB2ajYyNkJQeTRwaVZYYllKVmZVWmZ2Z0pzTm0tMDJ6ZWp3Rm9wRGRVekxsWVlzVjM2SlBOaWpQZVNlOVhVVmFYVml5N2JtaG13d2poYWVKRWVzUFB1aVFGTy1oNEtPdjdYenRzYWhtUkU1TW1qVmUzb3ViWHMzVWRZaUZRNkQ1RXBGb1YyaE5TbkJVaVNJcWl3amg5endWU3huUlI5VE1hbGVheUJwQVBtck9MOS13dWw0dl9GM3dxR01oWTJsdDItbG9iNHdXdFBTTU9FeE5pUzFkR0dmNF9mMEdnQVlnb3B0OHBnclBFaWljeTg0MThuODRJaVVnclNPN1B2dlozdVl0Z0g0RmRWRUFMXzQ0YldycjFOUnFCZDAtZ0tpMndGZUg2X2hUZFhlMl9lVmN1SXd4NDc0RlBKVGVVR0RkMnh3M2tFekhSbW1fQlRvZ1dzRU9YNW03bEowTllnTzZtZC1Ed0lSdzIwWHRQb1Y0Wk5uSklRSF9XRWhweEdDbEdjOVBickp1R2loOVl6LWJldktuSWtMdG00bE5ON1lEUzBqR2dybjRLMUtXMmdtS0s0QTNueFJZVjVnWHlObnFoTGF2VUt2UzRvVWpobGJpS2tManBuTkVCQ3I5N2cyX1dqZ201dkNsYVRzbg?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798418656
-  },
-  {
-   "id": "27ad5e7b2026e58f",
-   "title": "Ian Machado Garry Pushes UFC to Sign Former Bellator Champion Jason Jackson After Impressive Knockout - MyMMANews",
-   "summary": "Ian Machado Garry Pushes UFC to Sign Former Bellator Champion Jason Jackson After Impressive Knockout MyMMANews",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13RTY5QkxEd1VXZ25CbU5FYWYtdU9VbmtEa25DbGVpSzgtVC1iSHdzZ1Z5TWptN2p1TmpDMnVCbXM2c09rOElkYjN1WDFJcUlDRUZIV3d2aF83QUVxbzc0Rm05MlljNklhNG5EMEZBWlB2dw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798418174
-  },
-  {
-   "id": "626100a31f1bfaa0",
-   "title": "Dana White blunders with online casino, sportsbook purchase | Opinion - MMA Junkie",
-   "summary": "Dana White blunders with online casino, sportsbook purchase | Opinion MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOelF4NzVrc1hnVmUyWWVYWHZZcUdMZG5rNHZiNDliQUxla2F4bGxvZi1qa3FhMEVwQWJ5Z1ZPMWJPMHRXeVN2Y19IeWEtdmxmWHlEUGgzY1ZIMVFPQUY0bDQySGJPTHczQ0lhaGU1R2lUdF90a28tOVlXVFpNYk8waTZXQWZvcE1Ld29qSVBQZ0pYWDhZbEVCUmN5UjZqakY1SVlWWGJyYmZPWmJZZVNRVVR3NkI1TmZ1MmFxeXFVNmh2T1pYWWVObWFGZVNtMWg1R2c?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798416000
-  },
-  {
-   "id": "075616f7bee5e0b2",
-   "title": "Navajo Stirling trolls Paulo Costa after \"permission\" jibe as potential UFC fight looms - MMA Sucka",
-   "summary": "Navajo Stirling trolls Paulo Costa after \"permission\" jibe as potential UFC fight looms MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFpvMDRXOVlJNktCWTdYRzVyZXZETjFoeG93S0psT3hWV2hOZjMweE5YdkdmYlp0Q3FuVGhKYzl3VHpZZnQ3S2JIWmV6MUU3Z2RIN0szb1d5OHE2LS1JdUo2S3g0dXlFODZjSk1LSDR2aE1SZXZGMnpCUW9Hd0xZbVVGSzcxajV6YjFZU3RtN2MzNEFaa0gzSFBhRThnRGpQUVlsZmhIdkxpZ2FQdk5DNld3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798414508
-  },
-  {
-   "id": "890663df23739d19",
-   "title": "Conor McGregor Reveals When He Will Know If He Can Return To The UFC In 2027 - LowKickMMA.com",
-   "summary": "Conor McGregor Reveals When He Will Know If He Can Return To The UFC In 2027 LowKickMMA.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFZtZk1oLUxUcUlUYi12SXZWbFp6SUhVcENxWHhuN3JJX0t1Z2JCVTJSb2hZTEtYTFR4emN3VjlheWQ4Zm1TQkJhM2xXc0VFMElYdXdEeU50V01zTGNtRmJmejM1VzEyRGpRSS1veXplRGJMYVFKRGJYUXhRQkJNdlpzTEt5UlZUbUZ1eHhnajBzNTJEdURPa0w2TG93YjgyWGRaRU5XQQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798412878
-  },
-  {
-   "id": "c341980c58294509",
-   "title": "Hype Armenia fight card, start time, date and location | Tsarukyan vs. Chikadze",
-   "summary": "Hype Fighting Championship (Hype FC) will close out 2026 with a return trip to Armenia this Wednesday (Dec. 30, 2026), bringing together several familiar faces from Ultimate Fighting Championship (UFC) for a night of submission-only grappling and bare-knuckle violence. UFC Light…",
-   "link": "https://www.mmamania.com/bjj-news/494318/hype-armenia-fight-card-start-time-date-and-location-tsarukyan-vs-chikadze",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1798412400
-  },
-  {
-   "id": "be76600d0ae2f89b",
-   "title": "This Date in MMA History: 'Rampage' flatlines Silva in UFC 92 trilogy fight - MMA Junkie",
-   "summary": "This Date in MMA History: 'Rampage' flatlines Silva in UFC 92 trilogy fight MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOGFOSTNtYXIxSEl0ekY4Yl93NzNXc21Jb096MjlwQVdJY0hnVHhwQV9nSy1TUXlfT2k4a2toeWVhTXBUR1dxd01DaGtzMDBLZ0NIWjN6dUNnLVA5RUw5TmNlSEFfOTdQM0NwT1VKTU05VjZ1ZXFtdGZUbVdtQTRxRDF5em04bmd6cVFPMFlIRzFjcE1jOTFncjh4aV81U2hWYXkxZndTZXlTanZKdmJaQjhNX1E0Vm05NGFSOUhaNnlOZ1doak5oR01RQjFpcDhlX3JESzc2Y19tRnR0Y0JqdWZwNkE0dzhWRGRBakxwYWV2VDB0X3hR?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798411500
-  },
-  {
-   "id": "664e4321fff31ecf",
-   "title": "Navajo Stirling says he’ll send Paulo Costa to Jake Paul as UFC star responds - Bloody Elbow",
-   "summary": "Navajo Stirling says he’ll send Paulo Costa to Jake Paul as UFC star responds Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdUxaVzJnSHlERTk1Mm55VGl1a1hRQ0RCWWNLZWRWRy1PcnNuX19QRTlURUJzVzFhSlgwaHY5ZU5HY01pUThjWXZVX2xveno2NjlFZkpQOXptd3phcXVpLVk5aVZMSm5HRWdzSzNIcGlETWtMQV9pZ3pxcXZILWtIQzJxaFp0cjhXUWJfdmpWR05wR2NvODJxMWMzT2QyRXZDTWxpdGgzeGppZHhTdzhMODlR?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798410600
-  },
-  {
-   "id": "c8539eeb6f9954bd",
-   "title": "Conor McGregor Reacts After Topping The List For Most Drug-Tested UFC Athletes Of 2026 - LowKickMMA.com",
-   "summary": "Conor McGregor Reacts After Topping The List For Most Drug-Tested UFC Athletes Of 2026 LowKickMMA.com",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nYXoxTkc0R0VzeUk5VHREM21TeVUzcVQyNjZxZDhNSTlla1ljbVR3eWRFY1hIME42c2h1UXNra2VBTDZ1QjRVdnFaanc0QUVCNVdhQ01LZm1FMGtma2p2dldMZ3dqRkFXOVMwWVlzeFdlV3RPa2tGdVh3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798408863
-  },
-  {
-   "id": "dba4b45108a92cfb",
-   "title": "Jorge Masvidal vows to out-violent Mike Perry in UFC 337 return fight: “I’m gonna hit him with everything and the kitchen sink”",
-   "summary": "More Violent",
-   "link": "https://www.bjpenn.com/mma-news/ufc/jorge-masvidal-vows-to-out-violent-mike-perry-in-ufc-337-return-fight-im-gonna-hit-him-with-everything-and-the-kitchen-sink/?utm_source=rss&utm_medium=rss&utm_campaign=jorge-masvidal-vows-to-out-violent-mike-perry-in-ufc-337-return-fight-im-gonna-hit-him-with-everything-and-the-kitchen-sink",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1798408297
-  },
-  {
-   "id": "4ce6e4c8cad2241e",
-   "title": "Rearview mirror: Look back at UFC's craziest commentary moments of 2026 - MMA Junkie",
-   "summary": "Rearview mirror: Look back at UFC's craziest commentary moments of 2026 MMA Junkie",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPM0NKNVBMb2hjdWdfNDJXdmdDeTdNOUN5MFJiSWxDUUI0QmwwTF9fYXQzNjNtakcweUJFc0tYcXZTV2JWQnd3ajYtOV9fM21UeGxJU2ttQjFueXV0ekxlMkhSZDEybGZ3eUVBdmFhYmJ3dkh6T3R6YUdKTmYzOEdqb29ETjZkZDQ1QlZOT3pWSWZobGVYbFg3aUd4MHE4cDJpYnRLdGliV1NvbFpBRV9xNVNQTy04bHg3cTR0OVJUNE9JUnNaWFVfNkM2a05VVWNKMktRbW04eUx0TUx5SFdoem9oY1hMRm9hTlJjT1pTem1OaWc3NWVKU1ZsUVp6eUU?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798407600
-  },
-  {
-   "id": "88cc7ae33fa751d3",
-   "title": "Dustin Poirier Details Emotions in Recall of Conor McGregor UFC Trilogy Win - Sports Illustrated",
-   "summary": "Dustin Poirier Details Emotions in Recall of Conor McGregor UFC Trilogy Win Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWXZzMk1Mb0M2WUxaaVc5V2cydGZyN2puVmZneDZtdnJja08wakxkVWZnd1FndFZUQWJ4c3V6TkRHM2tZMjZ2XzE5M0hiTmxnMkV0TEdUSUwyQTRpc2stYXB5c04yY25leDRlRm9Sakd0RUhUY1ZfUjFTSHFST0VzZ1IzOXZFRlJNN3BYR1F1ZDFybTdKRi1GNm0wdll1NUlzTW9mWE1IZlRmSTdFUU5wRmtWTQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798405200
-  },
-  {
-   "id": "68a9bb3eba173074",
-   "title": "Damian Pinas puts pressure on the UFC to book next fight just weeks after 4th KO win - Bloody Elbow",
-   "summary": "Damian Pinas puts pressure on the UFC to book next fight just weeks after 4th KO win Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLWVleURCVDNtVzFuUXEzcHc2dU9JMmlTYXRMVGhVQ0d0T09XM3BFWWZ0WjJXV3dtNG5NXzdlVHV0Z0d5UTFzaGZqV3lJNUxTTlNWcUZkQVppcmFuYVNjQnhKT3JCN1VRQlhPeTh6TkRvMVlseXU0WkNxbHp2NGN6T3V0ZXNyeEtCVThPQWxVX2d3clFZSWRkMjl3QTZnSUdhZzk3QkRMcG15MkFiYXJialdkU2ZoUG1HWGFXWQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798405200
-  },
-  {
-   "id": "5912a3a0aa4b11e3",
-   "title": "Paulo Costa Calls Out Josh Hokit: ‘Any Weight’",
-   "summary": "UFC light heavyweight contender Paulo Costa says he wants to fight Josh Hokit next in what would be a fun fight for the fans. The post Paulo Costa Calls Out Josh Hokit: ‘Any Weight’ appeared first on HEAVY.",
-   "link": "https://sports.yahoo.com/mma/articles/paulo-costa-calls-josh-hokit-205246464.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1798404766
-  },
-  {
-   "id": "f84bfc0296b37238",
-   "title": "Michael Morales wants two UFC title defenses before a middleweight move",
-   "summary": "Michael Morales wants to become a two-division Ultimate Fighting Championship ruler, but he plans to establish himself at welterweight before moving up.",
-   "link": "https://www.sherdog.com/news/news/Michael-Morales-wants-two-UFC-title-defenses-before-a-middleweight-move-204126",
-   "source": "Sherdog",
-   "kind": "news",
-   "ts": 1798403989
-  },
-  {
-   "id": "a18c3854c3c86db7",
-   "title": "UFC Commentator Joe Rogan Tells His Side of Josh Hokit-Michelle Obama Ordeal - Sports Illustrated",
-   "summary": "UFC Commentator Joe Rogan Tells His Side of Josh Hokit-Michelle Obama Ordeal Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmNZMFdhVkJXOUVzY2RXLVY5SVlycHVadTVlVTVMbUZXLU9DTWdPY25MQ2tacE9McVpKQ0J0c0ZnLWZzcllwNGR6UWxINjdPQUdSMy14Qk5sTWZ5RUtYNV9FdlpzQ0VsVkRRRzJGNFJjaUhnelhtYzhpbV9zT2ZkUjEyOXpua0hNNmdkclc5ZXNnLWk2b1Q3N0MzblJPUURUWU1tUjBQN1JsUkZCVW5OS1Z6TDE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798401611
-  },
-  {
-   "id": "bd5e54aec1846c8a",
-   "title": "Top 15 heavyweights plus 2 more fights added to Sean Brady vs. Gabriel Bonfim card",
-   "summary": "A trio of new fights have been added to the upcoming UFC Fight Night card at the Meta APEX scheduled for Jan. 23 including a battle of top 15 ranked heavyweights. The card is headlined by a welterweight showdown between top grapplers as Sean Brady takes on Gabriel Bonfim. One-ti…",
-   "link": "https://www.mmafighting.com/ufc/528393/top-15-heavyweights-plus-2-more-fights-added-to-sean-brady-vs-gabriel-bonfim-card",
-   "source": "MMA Fighting",
-   "kind": "news",
-   "ts": 1798401600
-  },
-  {
-   "id": "a9558e4dc7eeee7e",
-   "title": "2026 UFC Fight of the Year Winner Gets Next Fight Booked - Heavy.com",
-   "summary": "2026 UFC Fight of the Year Winner Gets Next Fight Booked Heavy.com",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhbjJZc1JCbFMtc01wdUFtcmxCWTRQTUJfWnlObHdGOUd4WDlZSElib19meTJwdVFhSTZCd3I0UmIyWTU4MURPQzhLbWhKOHpYX1pHTHdmeERBd2ZpVTZjWk03NlVxVTdjZjhZ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798399803
-  },
-  {
-   "id": "133fe8b11ff72ca1",
-   "title": "UFC star ‘John Pork’ Magomed Zaynukov taken down by overweight fan in training drill - Bloody Elbow",
-   "summary": "UFC star ‘John Pork’ Magomed Zaynukov taken down by overweight fan in training drill Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFQ2RTRvZ0lHN2lSeE52aVM5dXBoSjQzZ3lHbU9LVDdyZUlqanYwSlFBeTNxT1BkSXhSS05BUlVkS2xISWtxZ0M3aHpOZWNTUC10dHhET0l1ai0xMFljdlpRZ0FpcUhKR3pVcGM2V25tVDBkQ0l6eXJYbV9pT3hsV2ZGOEhmRFU5Vmw3OG1KVGNTSkZuRVY3UkRxU2x1WGhtajFqRHlqYzM0U3Z1SmNGVnVBVmFxNW56cXc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798399800
-  },
-  {
-   "id": "69e47f6260726b2a",
-   "title": "Jaden Ortega says he’ll face Jonny Parsons in UFC debut on March 6 - Sherdog",
-   "summary": "Jaden Ortega says he’ll face Jonny Parsons in UFC debut on March 6 Sherdog",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWw4M3JhVzBwX18taUg1RF9VVl9fYTlndFdnYlItemVCczZyVkxHN1cwelVyYnA0NEZXZFFfaEpwQklpeU40a281UmFDMEdlcV84WFlXVV9OOHpFZ3NGLUswZGFkeGw3aVVEcm9xbWlyZHJDeG4xOXBYa29heHZtaE1CZDRNOU9BcWh0VGlWLU1OZnk5OFREWmlodkQ5aGItRkFoU1lVWGhyZ9IBrwFBVV95cUxNQlpyTDdLTUlzeUs3R3J3YmMwTjZDUU44OGNpVlJOX1FublY3VEJob0pqVXNEdDZyZHVqeEhtbDZNbjJfQkxJQXdnNndzdlNIblVyM1pSdFVkNHRZZXVmcklGc2VDcVBHQnZaSlVqRVV3QmZmcC1VamRYNTNRdTM1eHpZTTNTcWhXMkE5VVlyaDZFUGVQd3R3dHRxWkxrVWtrSUN6NmxBUUN2RF92UjF3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798399100
-  },
-  {
-   "id": "e887492dc0f4e4e7",
-   "title": "KSI picked the perfect time to start building Jake Paul fight after stunning KO, says former UFC contender",
-   "summary": "Perfect Timing",
-   "link": "https://www.bjpenn.com/boxing-news/ksi-picked-the-perfect-time-to-start-building-jake-paul-fight-after-stunning-ko-says-former-ufc-contender/?utm_source=rss&utm_medium=rss&utm_campaign=ksi-picked-the-perfect-time-to-start-building-jake-paul-fight-after-stunning-ko-says-former-ufc-contender",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1798398797
-  },
-  {
-   "id": "f567672ab6f85ebd",
-   "title": "This Date in MMA: Rashad Evans vs. Forrest Griffin 'TUF' winners title fight",
-   "summary": "It's been 18 years since the first time two \"Ultimate Fighter\" winners met for a UFC title.",
-   "link": "https://sports.yahoo.com/mma/articles/date-mma-rashad-evans-vs-190041993.html",
-   "source": "Yahoo Sports",
-   "kind": "news",
-   "ts": 1798398041
-  },
-  {
-   "id": "b3d6267e33b98b10",
-   "title": "Curtis Blaydes to face Tyrell Fortune at UFC Vegas 125 on Jan. 23",
-   "summary": "Curtis Blaydes will face Tyrell Fortune at UFC Vegas 125 on Jan. 23 at the Meta Apex in Las Vegas.",
-   "link": "https://www.sherdog.com/news/news/Curtis-Blaydes-to-face-Tyrell-Fortune-at-UFC-Vegas-125-on-Jan-23-204119",
-   "source": "Sherdog",
-   "kind": "news",
-   "ts": 1798397917
-  },
-  {
-   "id": "41048a8c2d6f3c60",
-   "title": "Michael Morales is destined for gold, but Carlos Prates vows it won’t happen at UFC 336: “Not the 30th of January”",
-   "summary": "Not The Right Time",
-   "link": "https://www.bjpenn.com/mma-news/michael-morales-is-destined-for-gold-but-carlos-prates-vows-it-wont-happen-at-ufc-336-not-the-30th-of-january/?utm_source=rss&utm_medium=rss&utm_campaign=michael-morales-is-destined-for-gold-but-carlos-prates-vows-it-wont-happen-at-ufc-336-not-the-30th-of-january",
-   "source": "BJPenn.com",
-   "kind": "news",
-   "ts": 1798396780
-  },
-  {
-   "id": "47dde4a350be9de7",
-   "title": "Noche UFC Preview With Brian Campbell | HQ UFC - 247Sports",
-   "summary": "Noche UFC Preview With Brian Campbell | HQ UFC 247Sports",
-   "link": "https://news.google.com/rss/articles/CBMiiwZBVV95cUxQdWdiZXlQYk9PTEczMzhydk9lMHUwT2x4R1VBRExaaGF3NkpSa2VhTkNRZFdYeEhnUldBQlhmc2FmY0N3WU15ZVZrcjlkNjNxblgzU2JFVkZPckFCRXF6ZHg3TXVpLXhWTUlYRWtxMENGR2YwTjlkQWk4Ui0wdVRXTUNvX2lWVDMydzgySHhYcHNFTUxyRXRMaDZDX0xMV0JPVUxRWDMwb1dCSkxjS2ZVOVFhc3lvdkg0U2dsMVVabzNLMEd0T0s3OVpTSjJZN19nQXE3Y1RWQl9udHAtTWo0Rmk5TlNrRWxBNUozT1lkMjZ4RE1QYU45bXUyT2FfTGpXenRTdVBCSXFZZFlfRDNyZ0FNdFBsQUttZ3phOTFzUWU4T1NQZzVVRjlXZWJ3YVo0N1dNbXhuU2t5cUdMVmVyM09SLVlLVFhXa1lLQV9RYXNhNW51Z29RQ2w1SldQUURpQnFuellUT3FlaGI3X1RVWEowem9tdTVjanI1V0xlY044TWpaWk1McW1SbUt3b1BCNUxxZS1sTXc0STlRREMyMS1NQmhpWFA2RGF4RDY1Tm1RblZ3UHV5eHJsWHlpVjBLNmd5dW1TZU1ndGdLd0JQV2JXY3pqSnN0M3RIM0YwbWVVVUN1dEh5ejlRdy1QTkFtYU40ckgzNGJiSk1pR21CZDUwNDhqS1ktTFl1NXZXWHZjR190aU9MaE1vR09xZldDR1JjT0cwcXJVeUdlekg0Z1FqMXJ1aXJwRU8xUjhvOVUzVlpqenhmQ0hpQV9yV3JCU3F2bk1tWjFiLUpKdDFUMHJMbk54VTl1Q2lRRURJTDVZbXBjZWZIaXRfel9ocjVINUFaQ0VQbWp4dTMwMXBQdHJhS3NxSC1jeC1Ia0ZUc1c4U2Z1OHQ1aElwRXI3V2x2N2h0LU1BWENvdG42M1ZRN3NaOE9aU2pfMHBtcVRyMEFybzRNVXZiVm93R2lnQnBMYVhZM0xEOXBva1dOWXhneXNEekNqNVFfeGxjQ0hNZGQwQUNCNldEZ2xhaw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798396206
-  },
-  {
-   "id": "4cabd2b049cf0bc2",
-   "title": "Fighter Ian Machado Garry Hyped Up Wants to Join the UFC - Heavy.com",
-   "summary": "Fighter Ian Machado Garry Hyped Up Wants to Join the UFC Heavy.com",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93Y19meVZrZW95TUhsX3dneGRkc19yaXFSV1BlQTB4X25BMER4cVBIbnVTVWlieWJJWHpmY3JfVXNhd2dFRWNnbG11N2J2WmQtMktrdDl3azdlSW51cXNlVXpqZVRBTmFQQjdMRHJ2SU5mdw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798396126
-  },
-  {
-   "id": "e4ec3720c69e02f0",
-   "title": "Tsarukyan vs Chikadze, McGregor & 2027 UFC Odds - NGSC Sports -",
-   "summary": "Tsarukyan vs Chikadze, McGregor & 2027 UFC Odds NGSC Sports -",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByRUhFTzhMNGRnVW1XdElLZ3c4MFM3ZWRlZlZvRlh2QlAzNm50aXJROWZuQTBSbTMySG1OZXNpemtaUjcxVGtrREJ5NW1DRkswSGFlQ2VrcUpxTGxKMWlJTnFMYXN0VDZjaXV1aw?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798395947
-  },
-  {
-   "id": "5f7fbf6d6144232a",
-   "title": "Paddy Pimblett makes his UFC lightweight GOAT pick between Islam Makhachev and Khabib Nurmagomedov - Bloody Elbow",
-   "summary": "Paddy Pimblett makes his UFC lightweight GOAT pick between Islam Makhachev and Khabib Nurmagomedov Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMGxfUGpGVU9jaHVZOUkwOE5tWU9xNS1LbHM5UVEzUG00ZjMxYnB2MjJuVjM3Sk9EdUZaM0loNXktR2dYN1B3SzBMNDdzaExXem1KbGduQXlqUkhmbGxGejJlM3ByS21IZm9SZ1htM1g2VUg2TlpMN1BEOWlkQzIwZTJxLTBjUUdzQkdrMzl5eFVUWDFURERLUkVGdWsyV2w2eGt4V3BSVktqWEtOYkhPS29qbDBCb1RoNGRjYnV1M3VsRUc3WEhqSy1tSnlPVkU?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798394400
-  },
-  {
-   "id": "70b0404b4eac24b3",
-   "title": "Masvidal Vows Relentless Violence Against Perry at UFC 337 - MMA Sucka",
-   "summary": "Masvidal Vows Relentless Violence Against Perry at UFC 337 MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ3NuSnk2cklqdXhpZ0NwalRubUFIcHdkbzlvaXBZTlNaeC1iWEFnZXJwUm5MN05OSGp3WTd1dWYtakRiSEYzeFlKMHZ0RnkxNmVWUk5SSkFnbXdzWWZVb1BsSG1hMnByeWJQeFZMZk5lRXFIdVI5cTU1YVJ0dFJvTU5UN0ZySEYwS0pOVFVmVl9YOS1SS0xwRldzbm9iSV9LajlISUV3?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798392995
-  },
-  {
-   "id": "08396f4e44376527",
-   "title": "Diego Lopes' Manager Recalls Fighter's 2023 UFC Debut - MMA Sucka",
-   "summary": "Diego Lopes' Manager Recalls Fighter's 2023 UFC Debut MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS1VUak92OFN1eG43dFdpWUVGWHFBWi1meG9VTGo3eUVpNTBzYUlCRW1vMHVtZXNaTzZMdS0wQmNZZjRnUG1ZQkQ1Tk5qTjVId0N5ZjRVNDRDXzFWZ1NoWUFmSTRQSVFyT3VTSkFKT0lTNlJ6dDU5LWpRMGZIN3QxSDZCeEpTY0UzV1lvV05wOWZnNDRTNWw3VFNVVVdLVkRfNjV0U0tJWGNSeFMyWHk2WEI1ZGRiV2R4STRIQlRXZkNoZXFhQnc?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798392898
-  },
-  {
-   "id": "4b5b6d8dc93dc51f",
-   "title": "Curtis Blaydes vs Tyrell Fortune Added to UFC Vegas 125 Card - MMA Sucka",
-   "summary": "Curtis Blaydes vs Tyrell Fortune Added to UFC Vegas 125 Card MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEVmYk0yMEMwcmpiVUdLNWxoakxVUTA0X001ZThuUnYxNklYenJVcWRLSnlUb3lWdThRMHRiNGxGVjNUSTVtaWN1bk90ZTRlV3pNT3p5cTBlLUtyT21rSEtWT2dMVEVaRkZDV202dWdnelNIYjBGaWl6N3hRT1cyVFBNdnp6aDJ3cjdOVkxTUnFqY2dDNGt2VmJwdUtVVGw4SGdiMkpOR0pwd3Z1Yng3SWh6VQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798392298
-  },
-  {
-   "id": "6db325c032a8bcb8",
-   "title": "Jason Jackson Tells UFC He's Ready Right Now - Yardbarker",
-   "summary": "Jason Jackson Tells UFC He's Ready Right Now Yardbarker",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGVNVnJUTkxnWDBkTDNCLWpRMVVhaXM0N29qLWpaQjg3SFFKcnZJbzc3RzBkNGdyZFIzTHE3T1lQcU81OWVuU3N6MTZ5QVVOMzE1U0NwM244UHA2d01fc2RfUVRSb3FFcDl1dWxMa3EwaUtESnA5c25XaWZKT1lPYnJmWFhYU2FNc1ZpdVhBSWxTOUd2WEhDc1lMS2NPX1NsWUww?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798391752
-  },
-  {
-   "id": "a2eb0957d605ffae",
-   "title": "Road FC’s Kim Tae-in: “I Hope to Face a UFC Top-15 Fighter” - 매일경제",
-   "summary": "Road FC’s Kim Tae-in: “I Hope to Face a UFC Top-15 Fighter” 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQ3dNSUZtR1c3cU1tWE9ZZHJxU1NTQUxqTnVjWG5iSnBQUS1fbDFWUUl2VFlVcVNjNG9xWHZxb3Vwakw3bW9JUGRqdldRZzZx?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798391191
-  },
-  {
-   "id": "c979afd09b97afa3",
-   "title": "Zuffa Boxing | Best Knockouts Of 2026",
-   "summary": "The Zuffa Boxing Ring Has Been The Stage For A Host Of Memorable Knockouts In 2026. Here’s A Selection Of The Best Finishes Of The Year. Read the Full Article Here",
-   "link": "https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026",
-   "source": "UFC.com",
-   "kind": "news",
-   "ts": 1798390800
-  },
-  {
-   "id": "1ea62961b1755563",
-   "title": "Tallison Teixeira: The worst of the UFC heavyweight division - MMA Sucka",
-   "summary": "Tallison Teixeira: The worst of the UFC heavyweight division MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2wzeEN5VktwTjl4RkNaeGg5Yy1BcXJ1SzBIaWZsV04tbW9TeG9Bd3dvRVppVVBIQmNUcUdacmdCT2NuSXp4Y1hlSGhBNUNpY3h3aVN1enA4aUxFMXBIYU1hSDBXMXdMYXpCYU1nOEt1dUFtd1JRbjdsb0dlMEJ6WkJUMjFGeUJzTUVFX3hxSTE?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798390500
-  },
-  {
-   "id": "e9edc6289ba569c2",
-   "title": "Carlos Prates Calls Out Islam Makhachev Ahead of UFC 336 - MMA Sucka",
-   "summary": "Carlos Prates Calls Out Islam Makhachev Ahead of UFC 336 MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlqTzBPWEdzU2pYRFBsUUtjbnQyal9UUlFCX0IzX3ZaUktYZmd6bVBnZldTSURmNVBpU3JLb2xhckcyamhpTl80aE9XOEVsSGVjblFyYTN6dDJxRk1xRFZUUkZBRDlKRkRGNmluYkI0NXNfOVJiSW56RzAtVmQxQUdEMzBvY1gtTFhrOWdB?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798390498
-  },
-  {
-   "id": "1232b7341daed863",
-   "title": "Knockout Threat Damian Pinas Wants His Next UFC Fight Pronto - MMA Sucka",
-   "summary": "Knockout Threat Damian Pinas Wants His Next UFC Fight Pronto MMA Sucka",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPanQ1Sko3QzVHZWpCaF8wc1pDUWstRWMwNWMzUXpFV04tTHh2a2I0RlNienFfdDB6UVo3X3M5S3lhRk1zYnpVZ29IUElyOVJrZV9XVzlLbnQ0ME0yTUY3bXBKcVBrbUJsTG1yek82Tm43elRMc2dHcVBEak9VdW5jRnZTS0FWZW1mVzBMMktYdFVSY0poT1VVWXpIUQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798390351
-  },
-  {
-   "id": "c0a886b7db8a8331",
-   "title": "Jake Paul gets defended by UFC veteran after his knockout loss, ‘He took on a challenge’ - Yahoo",
-   "summary": "Jake Paul gets defended by UFC veteran after his knockout loss, ‘He took on a challenge’ Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW9yRXhjbEVlQmxHanl6Y3o5N3VQazRoejhzanlfSXQzUWh5Y00xQ29DcVhrcUdzSWl6UzQ3aC1HczQ0eEttV2JPTl9qSFNBeVJtcnh0S19USUZLTjdkeHhOVEVBb3dGRV9MMVR3VVlVcEJxemxSRTZnS1FoT0drZQ?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798389427
-  },
-  {
-   "id": "8866a41ffb20527b",
-   "title": "UFC fans unhappy as Curtis Blaydes’ next fight is announced against unranked heavyweight - Bloody Elbow",
-   "summary": "UFC fans unhappy as Curtis Blaydes’ next fight is announced against unranked heavyweight Bloody Elbow",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2xJT3U5ZjVXdml1Rm1zLWl2Y2RKNzg4NXhCUVduMVVtQ0pQekFxaF9vVkVBZ0IycGhnR0VkSEltRHBKQS0yQjJMSFZBSXhwaG1kS21vNVlEeDZtd1JiTlNQNjV2U3JNT3M5Y1hrbWlFLXFnQUFQSVVQbUZfWXRVU19NbW5yVGFzTXMwRnY5U3NXXzg1WEl3UUtPWnNSdUhNRWFjWlRXd3ZDU1czTF8yU21ndTFNaFpIWWpXQjZxUWU?oc=5",
-   "source": "Google News",
-   "kind": "news",
-   "ts": 1798389000
-  },
-  {
-   "id": "8ed0aae260637b9f",
-   "title": "Heavyweight hopeful Jamahal Hill ‘held his own’ against Francis Ngannou",
-   "summary": "Former UFC light heavyweight champion Jamahal Hill plans to return to action in 2027 as a heavyweight, and his coach has all the confidence that his fighter can succeed in his new weight class. Hill exploded to the top of the 205 pound division between 2021 and 2023, earning a t…",
-   "link": "https://www.mmamania.com/ufc-news/494352/heavyweight-hopeful-jamahal-hill-held-his-own-against-francis-ngannou",
-   "source": "MMA Mania",
-   "kind": "news",
-   "ts": 1798387200
   }
  ]
 }
